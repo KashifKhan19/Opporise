@@ -1,0 +1,33 @@
+[
+  {
+    "id": "1",
+    "title": "Fall 2026 Admissions - Computer Science & AI",
+    "organization": "Technical University of Munich (TUM)",
+    "category": "admissions",
+    "country": "Germany",
+    "funding": "No Tuition Fees (State Funded)",
+    "deadline": "2026-07-15",
+    "featured": false,
+    "verified": true,
+    "level": "Master of Science",
+    "thumbnail": "https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&q=80&w=1000",
+    "link": "https://www.tum.de",
+    "description": "Applications are open for international students applying for the Master's in Computer Science and Artificial Intelligence program at TUM.",
+    "benefits": [
+      "Zero tuition fees for standard degree programs",
+      "Access to state-of-the-art research labs and industry partners",
+      "Option to work part-time on student visa"
+    ],
+    "requirements": [
+      "Bachelor's degree in Computer Science or related STEM field",
+      "Proof of English proficiency (TOEFL or IELTS)",
+      "Basic knowledge of German (recommended)"
+    ],
+    "documents": [
+      "Bachelor's Degree Certificate and Transcripts",
+      "GRE Scores (if applicable)",
+      "Statement of Purpose (SOP)",
+      "Language Proficiency Certificate"
+    ]
+  }
+]

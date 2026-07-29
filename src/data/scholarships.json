@@ -1,0 +1,337 @@
+[
+  {
+    "id": "1",
+    "title": "Chevening Scholarships 2027",
+    "organization": "UK Government",
+    "category": "scholarships",
+    "country": "United Kingdom",
+    "funding": "Fully Funded",
+    "deadline": "2026-10-06",
+    "featured": true,
+    "verified": true,
+    "level": "Master's",
+    "thumbnail": "https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&q=80&w=1000",
+    "link": "https://www.chevening.org/",
+    "description": "Chevening Scholarships enable outstanding emerging leaders from all over the world to pursue one-year master's degrees at top UK universities.",
+    "benefits": [
+      "Full university tuition fees covered",
+      "Monthly living allowance / stipend",
+      "Economy class return flights to and from the UK",
+      "Arrival and homeward departure allowances",
+      "Visa application cost coverage"
+    ],
+    "requirements": [
+      "Be a citizen of a Chevening-eligible country",
+      "Return to your country of citizenship for at least two years after your scholarship ends",
+      "Have an undergraduate degree that enables entry to a UK postgraduate program",
+      "Have at least two years (equivalent to 2,800 hours) of work experience"
+    ],
+    "documents": [
+      "Valid Passport / ID Card",
+      "University Transcripts and Degree Certificates",
+      "Two Reference Letters",
+      "Unconditional UK University Offer Letter"
+    ]
+  },
+  {
+    "id": "2",
+    "title": "Gates Cambridge Scholarship 2027",
+    "organization": "Gates Cambridge Trust",
+    "category": "scholarships",
+    "country": "United Kingdom",
+    "funding": "Fully Funded",
+    "deadline": "2026-12-03",
+    "featured": true,
+    "verified": true,
+    "level": "Master's / PhD",
+    "thumbnail": "https://images.unsplash.com/photo-1564981797816-1043664bf78d?auto=format&fit=crop&q=80&w=1000",
+    "link": "https://www.gatescambridge.org/",
+    "description": "Gates Cambridge Scholarships are awarded to outstanding applicants from countries outside the UK to pursue a full-time postgraduate degree at the University of Cambridge.",
+    "benefits": [
+      "Full University Composition Fee covered",
+      "Maintenance allowance of £21,000 per year",
+      "Economy single airfare at the beginning and end of the course",
+      "Inbound visa costs & Immigration Health Surcharge",
+      "Academic development funding up to £2,000"
+    ],
+    "requirements": [
+      "Be a citizen of any country outside the United Kingdom",
+      "Applying to pursue a full-time MPhil, MLitt, or PhD at Cambridge",
+      "Demonstrate outstanding intellectual ability and leadership capacity",
+      "Show a strong commitment to improving the lives of others"
+    ],
+    "documents": [
+      "Gates Cambridge Statement (500 words)",
+      "Academic Transcripts & Certificates",
+      "Two Academic References",
+      "One Personal Reference (specifically for the Gates scholarship)"
+    ]
+  },
+  {
+    "id": "3",
+    "title": "DAAD EPOS Postgraduate Scholarship 2027/2028",
+    "organization": "DAAD (German Academic Exchange Service)",
+    "category": "scholarships",
+    "country": "Germany",
+    "funding": "Fully Funded",
+    "deadline": "2026-10-15",
+    "featured": true,
+    "verified": true,
+    "level": "Master's / PhD",
+    "thumbnail": "https://images.unsplash.com/photo-1467269204594-9661b134dd2b?auto=format&fit=crop&q=80&w=1000",
+    "link": "https://www.daad.de/en/study-and-research-in-germany/scholarships/",
+    "description": "The DAAD EPOS program offers scholarships for development-related postgraduate courses at state or state-recognized German universities for young professionals from developing countries.",
+    "benefits": [
+      "Monthly stipend of €992 for Master's or €1,300 for Doctoral candidates",
+      "Health, accident, and personal liability insurance coverage",
+      "Travel allowance and round-trip airfare",
+      "Rent subsidy and monthly family allowance (where applicable)"
+    ],
+    "requirements": [
+      "Be a national of a DAC-listed developing country",
+      "Hold an undergraduate degree (not older than 6 years at application time)",
+      "Have at least 2 years of professional work experience post-Bachelor's",
+      "Meet the language requirements (English or German) for your chosen program"
+    ],
+    "documents": [
+      "Signed DAAD Application Form",
+      "Europass format Curriculum Vitae (CV)",
+      "Letter of Motivation (hand-signed)",
+      "Proof of 2+ years of professional work experience",
+      "Official Transcripts and Degree Certificate"
+    ]
+  },
+  {
+    "id": "4",
+    "title": "Fulbright Foreign Student Program 2027",
+    "organization": "U.S. Department of State",
+    "category": "scholarships",
+    "country": "United States",
+    "funding": "Fully Funded",
+    "deadline": "2026-10-06",
+    "featured": false,
+    "verified": true,
+    "level": "Master's / PhD",
+    "thumbnail": "https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&q=80&w=1000",
+    "link": "https://fulbrightopenstudy.org/",
+    "description": "The Fulbright Foreign Student Program enables graduate students, young professionals, and artists from abroad to study and conduct research in the United States.",
+    "benefits": [
+      "Full university tuition and fee waiver",
+      "Monthly living stipend for the duration of the study program",
+      "Health and accident insurance (ASPE)",
+      "Round-trip international airfare",
+      "Pre-academic orientation programs in the US"
+    ],
+    "requirements": [
+      "Must be a citizen of a participating Fulbright country",
+      "Completed undergraduate degree prior to application",
+      "Strong academic background and proficiency in English",
+      "Return to home country upon completion of the program"
+    ],
+    "documents": [
+      "Online Application Form",
+      "Statement of Purpose & Personal Statement",
+      "Three Letters of Recommendation",
+      "Official Academic Transcripts and Diplomas",
+      "GRE / TOEFL Scores (if required by host country commission)"
+    ]
+  },
+  {
+    "id": "5",
+    "title": "Swiss Government Excellence Scholarships 2027",
+    "organization": "State Secretariat for Education, Research and Innovation (SERI)",
+    "category": "scholarships",
+    "country": "Switzerland",
+    "funding": "Fully Funded",
+    "deadline": "2026-11-30",
+    "featured": false,
+    "verified": true,
+    "level": "PhD / Postdoctoral",
+    "thumbnail": "https://images.unsplash.com/photo-1530122037265-a5f1f91d3b99?auto=format&fit=crop&q=80&w=1000",
+    "link": "https://www.sbfi.admin.ch/scholarships_eng",
+    "description": "The Swiss Government Excellence Scholarships target young researchers from abroad who have completed a Master's degree or PhD to undertake research or academic study in Switzerland.",
+    "benefits": [
+      "Monthly stipend of CHF 1,920 to CHF 3,500 depending on research level",
+      "Exemption from tuition fees at Swiss universities",
+      "Mandatory Swiss health insurance provided",
+      "Flight allowance / return airfare",
+      "Housing allowance / housing support"
+    ],
+    "requirements": [
+      "Master's degree or equivalent completed before September 2027",
+      "Under 35 years of age (for PhD candidates)",
+      "Academic research proposal supported by a host professor in Switzerland",
+      "High academic standing and research capacity"
+    ],
+    "documents": [
+      "Official Swiss Government Application Form",
+      "Detailed Research Proposal (max 5 pages)",
+      "Letter of Support from a Swiss Host Professor",
+      "Two Confidential Letters of Recommendation",
+      "Certified Transcripts & Diplomas"
+    ]
+  },
+  {
+    "id": "6",
+    "title": "Rhodes Scholarship at Oxford University 2027",
+    "organization": "Rhodes Trust",
+    "category": "scholarships",
+    "country": "United Kingdom",
+    "funding": "Fully Funded",
+    "deadline": "2026-10-01",
+    "featured": true,
+    "verified": true,
+    "level": "Master's / PhD",
+    "thumbnail": "https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&q=80&w=1000",
+    "link": "https://www.rhodeshouse.ox.ac.uk/scholarships/applications/",
+    "description": "The Rhodes Scholarship is a fully-funded postgraduate award which enables exceptional young people from around the world to study at the University of Oxford.",
+    "benefits": [
+      "Full University of Oxford tuition fees covered",
+      "Annual living stipend of £19,000+",
+      "Economy class flight to and from Oxford",
+      "UK Student Visa fee and International Health Surcharge reimbursement"
+    ],
+    "requirements": [
+      "Meet citizenship/residency criteria for your specific Rhodes constituency",
+      "Completed an undergraduate degree with first-class honors or equivalent",
+      "Age limit between 18-24 (or up to 27 for mature applicants with recent degrees)",
+      "Demonstrate high academic achievement, character, and leadership potential"
+    ],
+    "documents": [
+      "Personal Statement detailing your academic aspirations",
+      "Official University Academic Transcripts",
+      "Proof of English Proficiency",
+      "Five to Eight References from academic/professional referees"
+    ]
+  },
+  {
+    "id": "7",
+    "title": "Japanese Government (MEXT) University Recommendation Scholarship 2027",
+    "organization": "MEXT / Government of Japan",
+    "category": "scholarships",
+    "country": "Japan",
+    "funding": "Fully Funded",
+    "deadline": "2026-11-20",
+    "featured": false,
+    "verified": true,
+    "level": "Master's / PhD",
+    "thumbnail": "https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&q=80&w=1000",
+    "link": "https://www.mext.go.jp/a_menu/koutou/ryugaku/06082818.htm",
+    "description": "MEXT scholarships allow international students from diplomatic-relation countries to undertake postgraduate studies and research in Japanese universities.",
+    "benefits": [
+      "100% tuition waiver for research, master's, or doctoral programs",
+      "Monthly allowance of 144,000 JPY to 145,000 JPY",
+      "Round-trip airfare ticket to and from Japan",
+      "Preparatory Japanese language course funding"
+    ],
+    "requirements": [
+      "Nationality of a country that has diplomatic relations with Japan",
+      "Born on or after April 2, 1992",
+      "Completed 16 years of schooling outside Japan for Master's programs",
+      "Good mental and physical health certified by a medical doctor"
+    ],
+    "documents": [
+      "MEXT Application Form",
+      "Field of Study and Research Plan",
+      "Academic Transcripts from all attended universities",
+      "Recommendation letter from Dean or supervising professor",
+      "Certificate of Health"
+    ]
+  },
+  {
+    "id": "8",
+    "title": "KTH Royal Institute of Technology Waiver Scholarship 2027",
+    "organization": "KTH Royal Institute of Technology",
+    "category": "scholarships",
+    "country": "Sweden",
+    "funding": "Tuition Waiver",
+    "deadline": "2027-01-15",
+    "featured": false,
+    "verified": true,
+    "level": "Master's",
+    "thumbnail": "https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&q=80&w=1000",
+    "link": "https://www.kth.se/en/studies/master/scholarships/kth-scholarship",
+    "description": "The KTH Scholarship covers the full tuition fee for a master's program at KTH Royal Institute of Technology for academically outstanding non-EU/EEA students.",
+    "benefits": [
+      "Full tuition fee waiver for 1 or 2 years of Master's studies",
+      "Access to KTH global alumni Network and industry connection events"
+    ],
+    "requirements": [
+      "Fee-paying applicant required to pay tuition in Sweden (non-EU/EEA/Switzerland)",
+      "Applied for a KTH Master's program as first priority via University Admissions Sweden",
+      "Outstanding academic performance in Bachelor's degree"
+    ],
+    "documents": [
+      "KTH Scholarship Application Form",
+      "Motivation Letter & Academic CV",
+      "Bachelor's Degree Transcripts",
+      "Proof of English Proficiency (IELTS / TOEFL)"
+    ]
+  },
+  {
+    "id": "9",
+    "title": "Australia Awards Scholarships 2027 Intake",
+    "organization": "Department of Foreign Affairs and Trade (DFAT)",
+    "category": "scholarships",
+    "country": "Australia",
+    "funding": "Fully Funded",
+    "deadline": "2027-04-30",
+    "featured": true,
+    "verified": true,
+    "level": "Undergraduate / Master's / PhD",
+    "thumbnail": "https://images.unsplash.com/photo-1523482580672-f109ba8cb9be?auto=format&fit=crop&q=80&w=1000",
+    "link": "https://www.dfat.gov.au/people-to-people/australia-awards",
+    "description": "Australia Awards Scholarships are long-term awards administered by DFAT aimed at contributing to the development needs of Australia's partner countries.",
+    "benefits": [
+      "Full tuition fees covered",
+      "Return economy airfare to Australia",
+      "Establishment allowance to assist with accommodation and textbooks",
+      "Contribution to Living Expenses (CLE) paid fortnightly",
+      "Overseas Student Health Cover (OSHC)"
+    ],
+    "requirements": [
+      "Minimum 18 years of age on April 1 of the application year",
+      "Citizen of an eligible Australia Awards partner country in Asia, Pacific, or Africa",
+      "Not currently serving military personnel",
+      "Meet minimum academic score and IELTS/TOEFL requirements specified for your home country"
+    ],
+    "documents": [
+      "Certified copies of Academic Transcripts and Certificates",
+      "Curriculum Vitae (CV) highlighting work and community experience",
+      "Official English language test result (IELTS, TOEFL, or PTE)",
+      "Re-entry Development Plan"
+    ]
+  },
+  {
+    "id": "10",
+    "title": "Singa PhD Award (Singapore International Graduate Award) 2027",
+    "organization": "A*STAR (Agency for Science, Technology and Research)",
+    "category": "scholarships",
+    "country": "Singapore",
+    "funding": "Fully Funded",
+    "deadline": "2026-12-01",
+    "featured": false,
+    "verified": true,
+    "level": "PhD",
+    "thumbnail": "https://images.unsplash.com/photo-1565967511849-76a61a516170?auto=format&fit=crop&q=80&w=1000",
+    "link": "https://www.a-star.edu.sg/Scholarships/for-graduate-studies/singapore-international-graduate-award-singa",
+    "description": "SINGA is a collaboration between A*STAR, NTU, NUS, SUTD, and SMU for international students to conduct doctoral research in science and engineering in Singapore.",
+    "benefits": [
+      "Full coverage of tuition fees for 4 years of PhD study",
+      "Monthly stipend of SGD 2,700 to SGD 3,200",
+      "One-time airfare grant of up to SGD 1,500",
+      "One-time settling-in allowance of SGD 1,000"
+    ],
+    "requirements": [
+      "Open to all international graduates with a passion for research",
+      "Excellent academic results in Bachelor's and/or Master's programs",
+      "Good skills in written and spoken English"
+    ],
+    "documents": [
+      "Copy of Passport",
+      "Academic Transcripts (translated into English)",
+      "Two Recommendation Reports from academic referees",
+      "Research proposal / statement of interest"
+    ]
+  }
+]

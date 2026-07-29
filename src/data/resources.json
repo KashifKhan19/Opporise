@@ -1,0 +1,28 @@
+[
+  {
+    "id": "1",
+    "title": "Complete Guide to Winning Fully Funded Scholarships",
+    "organization": "OpportunityHub Team",
+    "category": "resources",
+    "country": "Global",
+    "funding": "Free Download",
+    "deadline": "Ongoing",
+    "featured": false,
+    "verified": true,
+    "level": "All Students",
+    "thumbnail": "https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&q=80&w=1000",
+    "link": "#",
+    "description": "A comprehensive PDF guide covering SOP writing, requesting recommendation letters, and acing scholarship interviews.",
+    "benefits": [
+      "10+ proven Motivation Letter templates",
+      "Cold emailing templates for professor outreach",
+      "Step-by-step document checklist"
+    ],
+    "requirements": [
+      "No requirements — completely free resource"
+    ],
+    "documents": [
+      "Direct PDF Download"
+    ]
+  }
+]

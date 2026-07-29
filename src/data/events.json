@@ -1,0 +1,30 @@
+[
+  {
+    "id": "1",
+    "title": "Global Youth Leadership Summit 2026",
+    "organization": "World Youth Forum",
+    "category": "events",
+    "country": "Tokyo, Japan",
+    "funding": "Partially Funded / Travel Grant Available",
+    "deadline": "2026-09-01",
+    "featured": true,
+    "verified": true,
+    "level": "Open to All Youth (Ages 18-35)",
+    "thumbnail": "https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&q=80&w=1000",
+    "link": "https://worldyouthforum.example.com",
+    "description": "A 3-day international summit bringing together young innovators, policy makers, and climate advocates to address global sustainable development goals.",
+    "benefits": [
+      "Hotel accommodation for event duration",
+      "Conference pass and workshop entry",
+      "Certificate of Participation and networking sessions"
+    ],
+    "requirements": [
+      "Aged between 18 and 35 at the time of the event",
+      "Demonstrated interest in leadership, community work, or social impact"
+    ],
+    "documents": [
+      "Valid Passport",
+      "Short Application Video or Essay"
+    ]
+  }
+]
