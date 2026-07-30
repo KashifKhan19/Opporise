@@ -1,8 +1,13 @@
 import Router from "./router/Router";
-import { Analytics } from "@vercel/analytics/next"
+import { Analytics } from "@vercel/analytics/react";
 
 function App() {
-    return <Router />;
+  return (
+    <>
+      <Router />
+      <Analytics />
+    </>
+  );
 }
 
 export default App;
