@@ -4,6 +4,8 @@ import CategorySection from "../components/home/CategorySection";
 import LatestSection from "../components/home/LatestSection";
 import Newsletter from "../components/sections/Newsletter";
 import CountryExplorer from "../components/home/CountryExplorer";
+import SEO, { SITE_URL } from "../components/seo/SEO";
+import { filterActive, sortByDeadline } from "../utils/dateUtils";
 
 import scholarships from "../data/scholarships.json";
 import admissions from "../data/admissions.json";
@@ -11,17 +13,42 @@ import internships from "../data/internships.json";
 import jobs from "../data/jobs.json";
 import events from "../data/events.json";
 
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  name: "Opporise",
+  url: SITE_URL,
+  potentialAction: {
+    "@type": "SearchAction",
+    target: `${SITE_URL}/search?search={search_term_string}`,
+    "query-input": "required name=search_term_string",
+  },
+};
+
 export default function Home() {
+  // "Latest" sections should only ever show things people can still apply to.
+  const activeScholarships = sortByDeadline(filterActive(scholarships));
+  const activeAdmissions = sortByDeadline(filterActive(admissions));
+  const activeInternships = sortByDeadline(filterActive(internships));
+  const activeJobs = sortByDeadline(filterActive(jobs));
+  const activeEvents = sortByDeadline(filterActive(events));
+
   return (
     <main className="bg-slate-50">
+      <SEO
+        title="Global Fully Funded Scholarships, Internships & Admissions"
+        description="Discover verified fully funded scholarships, global internships, summer research programs, and university admissions worldwide with active deadlines."
+        path="/"
+        jsonLd={jsonLd}
+      />
 
       <Hero />
 
       <Stats
-        scholarships={scholarships}
-        admissions={admissions}
-        internships={internships}
-        jobs={jobs}
+        scholarships={activeScholarships}
+        admissions={activeAdmissions}
+        internships={activeInternships}
+        jobs={activeJobs}
       />
 
       <CategorySection />
@@ -31,40 +58,39 @@ export default function Home() {
       <LatestSection
         title="Latest Events"
         description="Conferences, workshops and competitions."
-        data={events.slice(0, 4)}
+        data={activeEvents.slice(0, 4)}
         link="/events"
       />
 
       <LatestSection
         title="Latest Scholarships"
         description="Verified scholarships from trusted universities and organizations."
-        data={scholarships.slice(0, 4)}
+        data={activeScholarships.slice(0, 4)}
         link="/scholarships"
       />
 
       <LatestSection
         title="Latest Admissions"
         description="Admissions currently open around the world."
-        data={admissions.slice(0, 4)}
+        data={activeAdmissions.slice(0, 4)}
         link="/admissions"
       />
 
       <LatestSection
         title="Latest Internships"
         description="Internships for students and fresh graduates."
-        data={internships.slice(0, 4)}
+        data={activeInternships.slice(0, 4)}
         link="/internships"
       />
 
       <LatestSection
         title="Latest Jobs"
         description="Graduate jobs and entry-level opportunities."
-        data={jobs.slice(0, 4)}
+        data={activeJobs.slice(0, 4)}
         link="/jobs"
       />
 
       <Newsletter />
-
     </main>
   );
 }

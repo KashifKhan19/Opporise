@@ -1,33 +1,33 @@
 [
   {
-    "id": "1",
-    "title": "Fall 2026 Admissions - Computer Science & AI",
+    "id": "tum-summer-2027",
+    "title": "Summer Semester 2027 Admissions — Master's Programmes",
     "organization": "Technical University of Munich (TUM)",
     "category": "admissions",
     "country": "Germany",
     "funding": "No Tuition Fees (State Funded)",
-    "deadline": "2026-07-15",
-    "featured": false,
+    "deadline": "2026-11-30",
+    "featured": true,
     "verified": true,
     "level": "Master of Science",
     "thumbnail": "https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&q=80&w=1000",
-    "link": "https://www.tum.de",
-    "description": "Applications are open for international students applying for the Master's in Computer Science and Artificial Intelligence program at TUM.",
+    "link": "https://www.tum.de/en/studies/application/master/application-master",
+    "description": "TUM's Summer Semester 2027 application window for most master's programmes opens 1 October 2026 and closes 30 November 2026. Individual programmes may set earlier deadlines, so check your specific course page on TUM's site before relying on this date.",
     "benefits": [
-      "Zero tuition fees for standard degree programs",
-      "Access to state-of-the-art research labs and industry partners",
-      "Option to work part-time on student visa"
+      "No tuition fees for standard degree programmes at German public universities",
+      "Access to research labs and industry partners",
+      "Option to work part-time on a student visa"
     ],
     "requirements": [
-      "Bachelor's degree in Computer Science or related STEM field",
-      "Proof of English proficiency (TOEFL or IELTS)",
-      "Basic knowledge of German (recommended)"
+      "Bachelor's degree in a relevant field",
+      "Proof of English or German proficiency depending on the programme",
+      "Preliminary Documentation (VPD) via uni-assist for degrees earned outside Germany"
     ],
     "documents": [
-      "Bachelor's Degree Certificate and Transcripts",
-      "GRE Scores (if applicable)",
+      "Bachelor's degree certificate and transcripts",
       "Statement of Purpose (SOP)",
-      "Language Proficiency Certificate"
+      "Language proficiency certificate",
+      "uni-assist VPD (if applicable)"
     ]
   }
 ]

@@ -1,65 +1,60 @@
+import { Link, useSearchParams } from "react-router-dom";
 import SearchBar from "./SearchBar";
 import FilterBar from "./FilterBar";
 import OpportunityGrid from "./OpportunityGrid";
 import useOpportunities from "../../hooks/useOpportunities";
-import { useSearchParams } from "react-router-dom";
 
-export default function OpportunityPage({
-  title,
-  description,
-  data,
-}) {
+export default function OpportunityPage({ title, description, data }) {
   const [searchParams] = useSearchParams();
-  const {
-    search,
-    setSearch,
-    filter,
-    setFilter,
-    filtered,
-  } = useOpportunities(data, searchParams.get("search") || "");
+  const { search, setSearch, filter, setFilter, filtered } = useOpportunities(
+    data,
+    searchParams.get("search") || ""
+  );
 
   return (
     <main className="bg-slate-50 min-h-screen">
-
       <section className="relative overflow-hidden bg-slate-950 py-20 text-white">
-
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,_rgba(59,130,246,.38),_transparent_34%),radial-gradient(circle_at_bottom_left,_rgba(99,102,241,.35),_transparent_32%)]" />
 
         <div className="relative mx-auto max-w-7xl px-6">
+          <span className="inline-flex rounded-full border border-white/20 bg-white/10 px-3 py-1 text-sm font-semibold text-blue-100">
+            Curated opportunities
+          </span>
 
-          <span className="inline-flex rounded-full border border-white/20 bg-white/10 px-3 py-1 text-sm font-semibold text-blue-100">Curated opportunities</span>
+          <h1 className="mt-5 text-4xl font-bold tracking-tight md:text-6xl">{title}</h1>
 
-          <h1 className="mt-5 text-4xl font-bold tracking-tight md:text-6xl">
-            {title}
-          </h1>
-
-          <p className="mt-4 max-w-3xl text-lg text-blue-100">
-            {description}
-          </p>
-
+          <p className="mt-4 max-w-3xl text-lg text-blue-100">{description}</p>
         </div>
-
       </section>
 
       <section className="mx-auto max-w-7xl px-6 py-14">
-
-        <SearchBar
-          value={search}
-          onChange={setSearch}
-        />
+        <SearchBar value={search} onChange={setSearch} />
 
         <div className="mt-6">
           <FilterBar value={filter} onChange={setFilter} />
         </div>
 
-        <p className="mt-7 text-sm font-medium text-slate-500">{filtered.length} {filtered.length === 1 ? "opportunity" : "opportunities"} found</p>
+        <p className="mt-7 text-sm font-medium text-slate-500">
+          {filtered.length} {filtered.length === 1 ? "opportunity" : "opportunities"} found
+          <span className="text-slate-400"> (expired deadlines are hidden automatically)</span>
+        </p>
 
         <div className="mt-10">
-          <OpportunityGrid data={filtered} />
+          {filtered.length === 0 ? (
+            <div className="rounded-2xl border border-dashed border-slate-300 py-20 text-center">
+              <h3 className="text-xl font-semibold text-slate-700">Nothing open right now</h3>
+              <p className="mt-2 text-slate-500">
+                Every listing we had for this category has closed.{" "}
+                <Link to="/submit-opportunity" className="font-semibold text-blue-600 hover:underline">
+                  Know one that's still open? Submit it →
+                </Link>
+              </p>
+            </div>
+          ) : (
+            <OpportunityGrid data={filtered} />
+          )}
         </div>
-
       </section>
-
     </main>
   );
 }

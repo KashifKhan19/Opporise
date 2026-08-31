@@ -1,10 +1,20 @@
 import events from "../data/events.json";
 import OpportunityGrid from "../components/common/OpportunityGrid";
 import EventsFeed from "../components/common/EventsFeed";
+import SEO from "../components/seo/SEO";
+import { filterActive, sortByDeadline } from "../utils/dateUtils";
 
 export default function Events() {
+  const activeEvents = sortByDeadline(filterActive(events));
+
   return (
     <div className="bg-slate-50 min-h-screen pb-16">
+      <SEO
+        title="Global Events, Hackathons & Summits"
+        description="Live competitions, webinars, hackathons and global summits for students — curated and updated regularly."
+        path="/events"
+      />
+
       {/* Full-width Hero Header */}
       <section className="relative overflow-hidden bg-slate-950 py-16 md:py-24 text-white">
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,_rgba(59,130,246,.38),_transparent_34%),radial-gradient(circle_at_bottom_left,_rgba(99,102,241,.35),_transparent_32%)] pointer-events-none" />
@@ -29,7 +39,7 @@ export default function Events() {
             <h2 className="text-2xl font-bold text-slate-900">Featured Events</h2>
             <p className="text-slate-500 text-sm">Hand-picked conferences, webinars, and hackathons.</p>
           </div>
-          <OpportunityGrid data={events} category="events" />
+          <OpportunityGrid data={activeEvents} category="events" />
         </section>
 
         {/* Dynamic Live API Feed */}

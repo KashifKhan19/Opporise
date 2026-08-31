@@ -7,11 +7,11 @@ import {
   Building2,
   ArrowRight,
   BadgeCheck,
-  Briefcase,
 } from "lucide-react";
+import { getDeadlineStatus } from "../../utils/dateUtils";
 
-// Attractive default fallback image (High quality, neutral cover)
-const DEFAULT_THUMBNAIL = "https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&q=80&w=1000";
+const DEFAULT_THUMBNAIL =
+  "https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&q=80&w=1000";
 
 export default function OpportunityCard({
   id,
@@ -22,39 +22,53 @@ export default function OpportunityCard({
   funding,
   salary,
   level,
-  category = "scholarships", // Default category if not passed
+  category = "scholarships",
   featured,
   thumbnail,
 }) {
   const [imgSrc, setImgSrc] = useState(thumbnail || DEFAULT_THUMBNAIL);
 
-  // Normalize category key to lower-case for routing (e.g. "Scholarships" -> "scholarships")
-  const catSlug = category.toLowerCase().trim();
+  const catSlug = (category || "scholarships").toLowerCase().trim();
   const detailUrl = `/opportunity/${catSlug}/${id}`;
+  const status = getDeadlineStatus(deadline);
 
   return (
-    <article className="group relative flex h-full flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-blue-200 hover:shadow-xl">
-      
-      {/* Whole Card Link */}
+    <article
+      className={`group relative flex h-full flex-col overflow-hidden rounded-2xl border bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl ${
+        status.expired ? "border-slate-200 opacity-70" : "border-slate-200 hover:border-blue-200"
+      }`}
+    >
       <Link to={detailUrl} className="absolute inset-0 z-0 focus:outline-none" aria-label={title} />
 
-      {/* Image Banner */}
       <div className="relative h-36 w-full overflow-hidden bg-slate-900">
         <img
           src={imgSrc}
           alt={title}
           onError={() => setImgSrc(DEFAULT_THUMBNAIL)}
-          className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+          className={`h-full w-full object-cover transition-transform duration-500 group-hover:scale-105 ${
+            status.expired ? "grayscale" : ""
+          }`}
         />
 
-        {featured && (
+        {featured && !status.expired && (
           <span className="absolute left-4 top-4 z-10 rounded-full bg-blue-600 px-3 py-1 text-xs font-semibold text-white shadow">
             Featured
           </span>
         )}
+
+        {status.expired && (
+          <span className="absolute left-4 top-4 z-10 rounded-full bg-slate-700 px-3 py-1 text-xs font-semibold text-white shadow">
+            Deadline passed
+          </span>
+        )}
+
+        {status.urgent && (
+          <span className="absolute left-4 top-4 z-10 rounded-full bg-red-600 px-3 py-1 text-xs font-semibold text-white shadow animate-pulse">
+            {status.label}
+          </span>
+        )}
       </div>
 
-      {/* Body */}
       <div className="flex flex-1 flex-col space-y-4 p-6">
         <div>
           <h3 className="line-clamp-2 text-xl font-bold text-slate-900 group-hover:text-blue-600 transition-colors">
@@ -78,9 +92,9 @@ export default function OpportunityCard({
             {level || "Open to all applicants"}
           </div>
 
-          <div className="flex items-center gap-2">
+          <div className={`flex items-center gap-2 ${status.expired ? "text-slate-400" : status.urgent ? "text-red-600 font-semibold" : ""}`}>
             <Calendar size={16} />
-            Deadline: {deadline || "Ongoing"}
+            {status.expired ? "Deadline passed" : `Deadline: ${deadline || "Ongoing"}`}
           </div>
         </div>
 
