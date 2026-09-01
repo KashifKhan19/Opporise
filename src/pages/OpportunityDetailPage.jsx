@@ -104,6 +104,8 @@ function ReportButton({ itemId, itemTitle, category }) {
         </>
     );
 }
+
+function buildJsonLd(item, categoryKey) {
     if (categoryKey === "jobs") {
         return {
             "@context": "https://schema.org",
