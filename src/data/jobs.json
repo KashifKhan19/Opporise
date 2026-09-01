@@ -1,34 +1,14 @@
 [
-  {
-    "id": "1",
-    "title": "Software Engineer - Full Stack",
-    "organization": "TechCorp Global",
-    "category": "jobs",
-    "country": "Remote / USA",
-    "funding": "$80,000 - $110,000 / year",
-    "salary": "$80,000 - $110,000 / year",
-    "deadline": "2026-09-30",
-    "featured": true,
-    "verified": true,
-    "level": "Mid to Senior Level",
-    "thumbnail": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&q=80&w=1000",
-    "link": "https://careers.techcorp.example.com",
-    "description": "We are seeking an experienced Full Stack Engineer proficient in React, Node.js, and PostgreSQL to work on scalable web applications.",
-    "benefits": [
-      "Competitive annual salary and performance bonuses",
-      "100% remote work flexibility",
-      "Health, dental, and vision insurance",
-      "Paid time off and flexible holiday schedule"
-    ],
-    "requirements": [
-      "3+ years of professional experience in React and Node.js",
-      "Strong understanding of RESTful APIs and database architecture",
-      "Experience with Git version control and CI/CD pipelines"
-    ],
-    "documents": [
-      "Updated Resume / CV",
-      "Portfolio or GitHub Repository Links",
-      "Cover Letter (Optional)"
-    ]
-  }
+  {"id":"un-careers","title":"United Nations Careers","organization":"United Nations","category":"jobs","country":"Global","funding":"Paid","salary":"Varies by role","deadline":"Varies","featured":true,"verified":true,"level":"Entry-level to experienced","link":"https://careers.un.org/jobopenings","description":"Official UN job-opening portal for professional, general service and field roles."},
+  {"id":"undp-jobs","title":"UNDP Careers","organization":"United Nations Development Programme","category":"jobs","country":"Global","funding":"Paid","salary":"Varies by role","deadline":"Varies","featured":true,"verified":true,"level":"Early-career to experienced","link":"https://www.undp.org/careers","description":"Official UNDP portal for current vacancies, fellowships and early-career programmes."},
+  {"id":"unicef-careers","title":"UNICEF Careers","organization":"UNICEF","category":"jobs","country":"Global","funding":"Paid","salary":"Varies by role","deadline":"Varies","featured":true,"verified":true,"level":"Entry-level to experienced","link":"https://jobs.unicef.org/","description":"Official UNICEF recruitment portal with country-office and global vacancies."},
+  {"id":"world-bank-jobs","title":"World Bank Group Careers","organization":"World Bank Group","category":"jobs","country":"Global","funding":"Paid","salary":"Varies by role","deadline":"Varies","featured":true,"verified":true,"level":"Students to experienced professionals","link":"https://www.worldbank.org/en/about/careers","description":"Official World Bank Group career portal, including young-professional and current vacancy routes."},
+  {"id":"who-jobs","title":"World Health Organization Careers","organization":"World Health Organization","category":"jobs","country":"Global","funding":"Paid","salary":"Varies by role","deadline":"Varies","featured":false,"verified":true,"level":"Entry-level to experienced","link":"https://www.who.int/careers","description":"Official WHO careers and recruitment information."},
+  {"id":"iom-careers","title":"International Organization for Migration Careers","organization":"International Organization for Migration","category":"jobs","country":"Global","funding":"Paid","salary":"Varies by role","deadline":"Varies","featured":false,"verified":true,"level":"Entry-level to experienced","link":"https://www.iom.int/careers","description":"Official IOM careers portal for international and local vacancies."},
+  {"id":"eu-careers","title":"EU Careers","organization":"European Personnel Selection Office","category":"jobs","country":"Europe","funding":"Paid","salary":"Varies by role","deadline":"Varies","featured":true,"verified":true,"level":"Graduates and professionals","link":"https://eu-careers.europa.eu/en","description":"Official recruitment portal for EU institutions, agencies and bodies."},
+  {"id":"nato-careers","title":"NATO Careers","organization":"North Atlantic Treaty Organization","category":"jobs","country":"Europe / North America","funding":"Paid","salary":"Varies by role","deadline":"Varies","featured":false,"verified":true,"level":"Graduates and professionals","link":"https://www.nato.int/cps/en/natohq/recruit-wide.htm","description":"Official NATO recruitment information and current vacancies."},
+  {"id":"oecd-jobs","title":"OECD Careers","organization":"Organisation for Economic Co-operation and Development","category":"jobs","country":"France / Global","funding":"Paid","salary":"Varies by role","deadline":"Varies","featured":false,"verified":true,"level":"Graduates and professionals","link":"https://www.oecd.org/en/about/careers.html","description":"Official OECD recruitment, internship and young-associate programme information."},
+  {"id":"unesco-careers","title":"UNESCO Careers","organization":"UNESCO","category":"jobs","country":"France / Global","funding":"Paid","salary":"Varies by role","deadline":"Varies","featured":false,"verified":true,"level":"Graduates and professionals","link":"https://careers.unesco.org/","description":"Official UNESCO careers portal for professional and support roles."},
+  {"id":"google-students","title":"Google Students and Graduates","organization":"Google","category":"jobs","country":"Global","funding":"Paid","salary":"Varies by location","deadline":"Varies","featured":false,"verified":true,"level":"Students and graduates","link":"https://www.google.com/about/careers/applications/students/","description":"Official Google entry-level, internship and graduate opportunity portal."},
+  {"id":"microsoft-students","title":"Microsoft University Careers","organization":"Microsoft","category":"jobs","country":"Global","funding":"Paid","salary":"Varies by location","deadline":"Varies","featured":false,"verified":true,"level":"Students and graduates","link":"https://careers.microsoft.com/v2/global/en/universityinternship","description":"Official Microsoft student, graduate and early-in-profession hiring routes."}
 ]

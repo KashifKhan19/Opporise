@@ -67,7 +67,7 @@ export default function Hero() {
 
             {/* Category Tags */}
             <div className="mt-5 flex flex-wrap justify-center gap-2">
-              {["Scholarships", "Admissions", "Internships", "Jobs"].map((category) => (
+              {["Scholarships", "Admissions", "Internships", "Jobs", "Events", "Fellowships"].map((category) => (
                 <Link 
                   key={category} 
                   to={`/${category.toLowerCase()}`} 

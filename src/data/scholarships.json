@@ -23,7 +23,7 @@
       "Citizen of a Chevening-eligible country or territory",
       "Return to your home country for at least 2 years after the award",
       "Minimum 2 years (2,800 hours) of work experience",
-      "An undergraduate degree that qualifies you for a UK master's — completed at least 2 years before the deadline",
+      "An undergraduate degree that qualifies you for a UK master's, completed at least 2 years before the deadline",
       "Apply to 3 different eligible UK university courses"
     ],
     "documents": [
@@ -81,7 +81,7 @@
     "link": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/",
     "description": "DAAD's flagship master's scholarship, open to graduates from almost every country to pursue a full master's degree at any German university, starting October 2027.",
     "benefits": [
-      "Monthly stipend (approx. \u20ac992)",
+      "Monthly stipend (approx. €992)",
       "Health, accident and personal liability insurance cover",
       "Travel allowance",
       "German public universities charge no tuition fees for most programmes"
@@ -90,7 +90,7 @@
       "Completed first degree (bachelor's or equivalent), generally no more than 6 years old",
       "Not resident in Germany for more than 15 months at the application deadline",
       "Above-average academic performance",
-      "Specific language requirements depend on whether the programme is taught in English or German"
+      "Language requirements depend on whether the programme is taught in English or German"
     ],
     "documents": [
       "Letter of motivation",
@@ -112,10 +112,10 @@
     "level": "Master's or PhD",
     "thumbnail": "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&q=80&w=1000",
     "link": "https://www.gatescambridge.org/apply/",
-    "description": "Full-cost postgraduate scholarship for study at the University of Cambridge in any subject. This is the earlier application round, specifically for US citizens resident in the United States \u2014 all other eligible applicants (from any country outside the UK) apply in a later round with a December 2026/January 2027 deadline, so check the official site for your applicable date.",
+    "description": "Full-cost postgraduate scholarship for study at the University of Cambridge in any subject. This is the earlier round, specifically for US citizens resident in the United States — all other eligible applicants (any country outside the UK) apply in a later round with a December 2026/January 2027 deadline, so check the official site for your applicable date.",
     "benefits": [
       "Full University Composition Fee",
-      "Maintenance allowance (\u00a322,050/year for a single student, pro-rated)",
+      "Maintenance allowance (£22,050/year for a single student, pro-rated)",
       "One return economy airfare",
       "Immigration Health Surcharge and visa costs covered"
     ],
@@ -130,6 +130,163 @@
       "Gates Cambridge Statement (approx. 500 words)",
       "Two academic references plus one Gates Cambridge-specific reference",
       "Research proposal (for research degrees)"
+    ]
+  },
+  {
+    "id": "swiss-government-excellence-2027-pk",
+    "title": "Swiss Government Excellence Scholarship 2027-28 — Pakistan Deadline",
+    "organization": "Federal Commission for Scholarships for Foreign Students (FCS/ESKAS), Switzerland",
+    "category": "scholarships",
+    "country": "Switzerland",
+    "funding": "Fully Funded",
+    "deadline": "2026-09-29",
+    "featured": true,
+    "verified": true,
+    "level": "PhD or Postdoctoral Research",
+    "thumbnail": "https://images.unsplash.com/photo-1530122037265-a5f1f91d3b99?auto=format&fit=crop&q=80&w=1000",
+    "link": "https://www.sbfi.admin.ch/sbfi/en/home/education/scholarships-and-grants/swiss-government-excellence-scholarships.html",
+    "description": "Fully funded research scholarship from the Swiss Confederation for international researchers to pursue a PhD or postdoctoral research at a Swiss university. This scholarship is open to citizens of 183 countries with country-specific deadlines — the deadline shown here is confirmed for Pakistani applicants; other nationalities should check the official country list for their own date, typically falling between September and December 2026.",
+    "benefits": [
+      "Monthly stipend (CHF 2,450 for PhD, CHF 3,500 for postdoctoral)",
+      "Tuition fee exemption",
+      "Health insurance for non-EU/EFTA grantees",
+      "Half-fare Swiss travel card and housing allowance"
+    ],
+    "requirements": [
+      "Completed master's degree or equivalent by the deadline",
+      "Born after 31 December 1991 (age requirement for this cycle)",
+      "Must identify and secure a Swiss academic supervisor before applying",
+      "Detailed research plan required"
+    ],
+    "documents": [
+      "Research proposal",
+      "Letter of support from Swiss academic supervisor",
+      "Degree certificates and transcripts",
+      "CV and publication list"
+    ]
+  },
+  {
+    "id": "eth-zurich-esop-2027",
+    "title": "ETH Zurich Excellence Scholarship & Opportunity Programme (ESOP) 2027",
+    "organization": "ETH Zurich",
+    "category": "scholarships",
+    "country": "Switzerland",
+    "funding": "Fully Funded",
+    "deadline": "2026-11-30",
+    "featured": false,
+    "verified": true,
+    "level": "Master's Degree",
+    "thumbnail": "https://images.unsplash.com/photo-1519452575417-564c1401ecc0?auto=format&fit=crop&q=80&w=1000",
+    "link": "https://ethz.ch/students/en/studies/financial/scholarships/excellencescholarship.html",
+    "description": "A merit-based scholarship covering full study and living costs for outstanding master's applicants at ETH Zurich, one of the world's top-ranked technical universities. Applications only open during the international Master's application window, 1-30 November 2026.",
+    "benefits": [
+      "CHF 12,000+ per semester for living and study expenses",
+      "Full tuition fee waiver for the standard programme duration",
+      "Mentorship and access to the ETH Foundation network"
+    ],
+    "requirements": [
+      "Top 10% result in your bachelor's degree programme",
+      "Applying for a new master's programme at ETH Zurich (not currently enrolled)",
+      "Must apply within the first application window (1-30 November) to qualify"
+    ],
+    "documents": [
+      "Master's application via ETH's eApply portal",
+      "Master's thesis pre-proposal",
+      "Two references (if not already required for admission)"
+    ]
+  },
+  {
+    "id": "mccall-macbain-2027-ca-us",
+    "title": "McCall MacBain Scholarship 2027 — Canada/US Applicant Round",
+    "organization": "McCall MacBain Scholarships, McGill University",
+    "category": "scholarships",
+    "country": "Canada",
+    "funding": "Fully Funded",
+    "deadline": "2026-09-23",
+    "featured": false,
+    "verified": true,
+    "level": "Master's or Professional Degree",
+    "thumbnail": "https://images.unsplash.com/photo-1541829070764-84a7d30dd3f3?auto=format&fit=crop&q=80&w=1000",
+    "link": "https://www.mcgill.ca/gradapplicants/funding/external/mccall-macbain-scholarship",
+    "description": "Canada's flagship leadership-driven graduate scholarship at McGill University. Note: the deadline for international applicants (all other countries) was 19 August 2026 and has already passed for this cohort. This later deadline applies specifically to students and graduates of Canadian or US universities, and to Canadians studying abroad.",
+    "benefits": [
+      "Full tuition and fees for the normal programme duration",
+      "Living stipend of CAD 2,300/month during academic terms",
+      "One-time relocation grant to Montréal",
+      "French language courses included"
+    ],
+    "requirements": [
+      "Student or graduate of a Canadian or US university, or a Canadian citizen studying abroad",
+      "On track for, or holding, a first bachelor's degree per the programme's eligibility windows",
+      "Must separately meet McGill's graduate admission requirements"
+    ],
+    "documents": [
+      "McCall MacBain online application",
+      "Two reference forms",
+      "Separate McGill graduate programme application"
+    ]
+  },
+  {
+    "id": "knight-hennessy-2027",
+    "title": "Knight-Hennessy Scholars 2027",
+    "organization": "Stanford University",
+    "category": "scholarships",
+    "country": "United States",
+    "funding": "Fully Funded",
+    "deadline": "2026-10-06",
+    "featured": true,
+    "verified": true,
+    "level": "Any full-time Stanford graduate degree (Master's, PhD, MBA, JD, MD, MFA)",
+    "thumbnail": "https://images.unsplash.com/photo-1498243691581-b145c3f54a5a?auto=format&fit=crop&q=80&w=1000",
+    "link": "https://knight-hennessy.stanford.edu/admission",
+    "description": "Stanford's flagship, fully funded graduate leadership programme, open to applicants of all nationalities pursuing any eligible full-time graduate degree at Stanford. Requires a separate concurrent application to a Stanford graduate degree programme.",
+    "benefits": [
+      "Up to 3 years of funding for tuition and living expenses",
+      "Annual travel stipend and one-time relocation allowance",
+      "Structured multidisciplinary leadership development programme"
+    ],
+    "requirements": [
+      "Open to applicants from all countries",
+      "Must also apply to, and be admitted by, an eligible Stanford graduate programme",
+      "Bachelor's degree completed within programme-specific eligibility windows"
+    ],
+    "documents": [
+      "Knight-Hennessy Scholars application",
+      "Separate Stanford graduate degree programme application (by 1 December 2026 or the programme's earlier deadline)",
+      "Video statement (by invitation)"
+    ]
+  },
+  {
+    "id": "rhodes-2027-us",
+    "title": "Rhodes Scholarship 2027 — US Constituency",
+    "organization": "Rhodes Trust",
+    "category": "scholarships",
+    "country": "United Kingdom",
+    "funding": "Fully Funded",
+    "deadline": "2026-10-07",
+    "featured": true,
+    "verified": true,
+    "level": "Postgraduate (Master's or DPhil/PhD)",
+    "thumbnail": "https://images.unsplash.com/photo-1580537659466-0a9bfa916a54?auto=format&fit=crop&q=80&w=1000",
+    "link": "https://www.rhodeshouse.ox.ac.uk/scholarships/the-rhodes-scholarship/",
+    "description": "The world's oldest international scholarship, funding full-time postgraduate study at the University of Oxford. This is the US constituency deadline — every other country sets its own date (most between August and October 2026), so non-US applicants should check the official constituency page for their exact deadline.",
+    "benefits": [
+      "Full Oxford tuition and college fees",
+      "Living stipend for the duration of study",
+      "Economy return airfare at the start and end of the scholarship",
+      "Immigration Health Surcharge covered"
+    ],
+    "requirements": [
+      "Undergraduate degree with First Class Honours or a GPA around 3.7/4.0 or higher",
+      "Generally aged 18-24 (varies slightly by constituency)",
+      "Strong evidence of leadership, character and commitment to service",
+      "High-level English proficiency"
+    ],
+    "documents": [
+      "Personal statement",
+      "Academic transcripts",
+      "4-5 letters of recommendation",
+      "Proof of citizenship / constituency eligibility"
     ]
   }
 ]

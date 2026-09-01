@@ -11,6 +11,8 @@ import {
     ExternalLink,
     ArrowLeft,
     AlertTriangle,
+    Flag,
+    X,
 } from "lucide-react";
 
 import scholarships from "../data/scholarships.json";
@@ -22,6 +24,7 @@ import resources from "../data/resources.json";
 import CurrencyConverter from "../components/common/CurrencyConverter";
 import SEO from "../components/seo/SEO";
 import { getDeadlineStatus } from "../utils/dateUtils";
+import { addReport } from "../services/submissionsService";
 
 const dataMap = { scholarships, jobs, internships, admissions, events, resources };
 
@@ -34,7 +37,73 @@ const FALLBACK_IMAGES = {
     resources: "https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&q=80&w=1200",
 };
 
-function buildJsonLd(item, categoryKey) {
+function ReportButton({ itemId, itemTitle, category }) {
+    const [open, setOpen] = useState(false);
+    const [reason, setReason] = useState("Deadline has passed");
+    const [status, setStatus] = useState("idle");
+
+    async function handleSubmit(e) {
+        e.preventDefault();
+        setStatus("submitting");
+        try {
+            await addReport({ itemId, itemTitle, category, reason });
+            setStatus("success");
+        } catch {
+            setStatus("error");
+        }
+    }
+
+    return (
+        <>
+            <button
+                type="button"
+                onClick={() => setOpen(true)}
+                className="mt-3 w-full flex items-center justify-center gap-2 text-sm text-slate-500 hover:text-red-600 transition py-2"
+            >
+                <Flag size={14} /> Report a problem with this listing
+            </button>
+
+            {open && (
+                <div className="fixed inset-0 z-50 flex items-center justify-center bg-slate-900/50 p-4" onClick={() => setOpen(false)}>
+                    <div className="bg-white rounded-2xl p-6 max-w-sm w-full" onClick={(e) => e.stopPropagation()}>
+                        <div className="flex items-center justify-between mb-4">
+                            <h3 className="font-bold text-slate-900">Report this listing</h3>
+                            <button onClick={() => setOpen(false)} aria-label="Close">
+                                <X size={20} className="text-slate-400" />
+                            </button>
+                        </div>
+
+                        {status === "success" ? (
+                            <p className="text-sm text-green-700">Thanks — we'll take a look.</p>
+                        ) : (
+                            <form onSubmit={handleSubmit} className="space-y-4">
+                                <select
+                                    value={reason}
+                                    onChange={(e) => setReason(e.target.value)}
+                                    className="w-full rounded-xl border border-slate-200 px-3 py-2 text-sm"
+                                >
+                                    <option>Deadline has passed</option>
+                                    <option>Link is broken</option>
+                                    <option>Looks like a scam / asks for payment</option>
+                                    <option>Information is incorrect</option>
+                                    <option>Other</option>
+                                </select>
+                                <button
+                                    type="submit"
+                                    disabled={status === "submitting"}
+                                    className="w-full rounded-xl bg-red-600 hover:bg-red-700 text-white font-semibold py-2.5 transition disabled:opacity-60"
+                                >
+                                    {status === "submitting" ? "Sending..." : "Submit Report"}
+                                </button>
+                                {status === "error" && <p className="text-xs text-red-600">Something went wrong — try again.</p>}
+                            </form>
+                        )}
+                    </div>
+                </div>
+            )}
+        </>
+    );
+}
     if (categoryKey === "jobs") {
         return {
             "@context": "https://schema.org",
@@ -288,6 +357,8 @@ export default function OpportunityDetailPage() {
                                 Official Link / Apply
                                 <ExternalLink size={18} />
                             </a>
+
+                            <ReportButton itemId={item.id} itemTitle={item.title} category={categoryKey} />
                         </div>
 
                         <CurrencyConverter />

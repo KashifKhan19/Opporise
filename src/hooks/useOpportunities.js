@@ -4,17 +4,23 @@ import { filterActive, sortByDeadline } from "../utils/dateUtils";
 export default function useOpportunities(data = [], initialSearch = "") {
   const [search, setSearch] = useState(initialSearch);
   const [filter, setFilter] = useState("All");
+  const [country, setCountry] = useState("All");
   const [showExpired, setShowExpired] = useState(false);
 
   useEffect(() => {
     setSearch(initialSearch);
   }, [initialSearch]);
 
+  // Distinct countries present in the active dataset, for the country filter dropdown.
+  const countries = useMemo(() => {
+    const set = new Set(data.map((item) => item.country).filter(Boolean));
+    return Array.from(set).sort();
+  }, [data]);
+
   const filtered = useMemo(() => {
     const active = filterActive(data, { includeExpired: showExpired });
 
     const searched = active.filter((item) => {
-      // Guard every field — a missing country/organization used to crash this page.
       const haystack = [item.title, item.country, item.organization]
         .filter(Boolean)
         .join(" ")
@@ -27,11 +33,24 @@ export default function useOpportunities(data = [], initialSearch = "") {
         (item.funding || "").toLowerCase().includes(filter.toLowerCase()) ||
         (item.level || "").toLowerCase().includes(filter.toLowerCase());
 
-      return matchesSearch && matchesFilter;
+      const matchesCountry = country === "All" || item.country === country;
+
+      return matchesSearch && matchesFilter && matchesCountry;
     });
 
     return sortByDeadline(searched);
-  }, [search, data, filter, showExpired]);
+  }, [search, data, filter, country, showExpired]);
 
-  return { search, setSearch, filter, setFilter, filtered, showExpired, setShowExpired };
+  return {
+    search,
+    setSearch,
+    filter,
+    setFilter,
+    country,
+    setCountry,
+    countries,
+    filtered,
+    showExpired,
+    setShowExpired,
+  };
 }

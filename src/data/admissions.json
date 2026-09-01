@@ -29,5 +29,128 @@
       "Language proficiency certificate",
       "uni-assist VPD (if applicable)"
     ]
+  },
+  {
+    "id": "uoft-fall-2027-ug",
+    "title": "Fall 2027 Undergraduate Admissions",
+    "organization": "University of Toronto",
+    "category": "admissions",
+    "country": "Canada",
+    "funding": "Self-funded (merit scholarships available separately)",
+    "deadline": "2027-01-15",
+    "featured": true,
+    "verified": true,
+    "level": "Undergraduate (Bachelor's)",
+    "thumbnail": "https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&q=80&w=1000",
+    "link": "https://future.utoronto.ca/deadlines",
+    "description": "University of Toronto's main undergraduate application deadline for Fall 2027 entry is 15 January 2027. Applicants who submit by 7 November 2026 and complete required steps by 2 December 2026 are eligible for early consideration. Some programmes (e.g. Rotman Commerce, Architecture) have earlier or additional supplementary deadlines — check your specific programme.",
+    "benefits": [
+      "Access to 700+ undergraduate programmes across three campuses",
+      "Strong international student support services",
+      "Automatic consideration for many entrance scholarships"
+    ],
+    "requirements": [
+      "Completed secondary education meeting U of T's admission average for your programme",
+      "English proficiency test (IELTS/TOEFL/PTE/DET) unless exempt",
+      "Programme-specific supplementary applications for some faculties"
+    ],
+    "documents": [
+      "OUAC application (non-Ontario applicants) or direct U of T application",
+      "Official transcripts",
+      "English proficiency test results",
+      "Supplementary application materials (programme-dependent)"
+    ]
+  },
+  {
+    "id": "ucas-2027-entry",
+    "title": "UCAS 2027 Entry — UK Undergraduate Applications",
+    "organization": "UCAS (UK universities, joint system)",
+    "category": "admissions",
+    "country": "United Kingdom",
+    "funding": "Self-funded (loans/scholarships vary by institution)",
+    "deadline": "2027-01-13",
+    "featured": false,
+    "verified": true,
+    "level": "Undergraduate (Bachelor's)",
+    "thumbnail": "https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&q=80&w=1000",
+    "link": "https://www.ucas.com/",
+    "description": "The 'equal consideration' deadline for most UK undergraduate courses starting in 2027 is 18:00 UK time on 13 January 2027 — all applications received by then are considered equally by universities. Oxford, Cambridge, and most medicine, dentistry and veterinary science courses have an earlier deadline of 15 October 2026.",
+    "benefits": [
+      "Single application system covering all UK universities",
+      "Applicants can apply to up to 5 courses at once",
+      "Extensive course-comparison and clearing support"
+    ],
+    "requirements": [
+      "Meets the entry requirements of chosen course(s)",
+      "Personal statement and academic reference",
+      "English language proficiency for international applicants"
+    ],
+    "documents": [
+      "UCAS application (personal statement, reference, qualifications)",
+      "English proficiency test results (international applicants)",
+      "Portfolio (for relevant creative courses)"
+    ]
+  },
+  {
+    "id": "oxford-ucas-2027",
+    "title": "Oxford Undergraduate Admissions 2027 Entry",
+    "organization": "University of Oxford",
+    "category": "admissions",
+    "country": "United Kingdom",
+    "funding": "Bursaries available (need-based)",
+    "deadline": "2026-10-15",
+    "featured": true,
+    "verified": true,
+    "level": "Undergraduate (Bachelor's)",
+    "thumbnail": "https://images.unsplash.com/photo-1607237138185-eedd9c632b0b?auto=format&fit=crop&q=80&w=1000",
+    "link": "https://www.ox.ac.uk/admissions/undergraduate/applying-to-oxford/admissions-timeline",
+    "description": "Strict UCAS submission deadline of 6pm UK time on 15 October 2026 for entry in 2027. Applies to all Oxford undergraduate courses, plus most UK Medicine, Dentistry and Veterinary Medicine courses at other universities under the same early UCAS deadline.",
+    "benefits": [
+      "Need-based bursaries and Crankstart Scholarships for UK students from lower-income households",
+      "World-leading tutorial teaching system",
+      "Some offers include a place on the Opportunity Oxford programme"
+    ],
+    "requirements": [
+      "Strong academic record meeting course-specific entry requirements",
+      "May require an admissions test (UAT-UK, UCAT for Medicine, or LNAT for Law) depending on course",
+      "One UCAS course choice at Oxford per cycle (cannot apply to both Oxford and Cambridge in the same year)"
+    ],
+    "documents": [
+      "UCAS application with personal statement",
+      "Academic reference",
+      "Written work sample (course-dependent, due 10 November)",
+      "Admissions test registration (where applicable)"
+    ]
+  },
+  {
+    "id": "common-app-rd-2027",
+    "title": "Common Application — Regular Decision, Fall 2027 Intake",
+    "organization": "Common Application (1,000+ member US universities)",
+    "category": "admissions",
+    "country": "United States",
+    "funding": "Varies by university (need-based and merit aid available)",
+    "deadline": "2027-01-15",
+    "featured": false,
+    "verified": true,
+    "level": "Undergraduate (Bachelor's)",
+    "thumbnail": "https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&q=80&w=1000",
+    "link": "https://www.commonapp.org/",
+    "description": "Most Regular Decision deadlines across Common App member schools fall between 1 and 15 January 2027 (some Ivy League schools close as early as 1-2 January; a handful of public flagships extend to February). Always confirm the exact date on your target school's own admissions page — this listing reflects the general window, not a single university's exact date.",
+    "benefits": [
+      "One application, submitted to any of 1,000+ member colleges and universities",
+      "Non-binding — you are not obligated to enroll if accepted",
+      "Need-based and merit financial aid available at most member schools"
+    ],
+    "requirements": [
+      "Academic transcripts and school report",
+      "Standardized test scores (policy varies by school — many are test-optional)",
+      "Varies by institution; check each school's specific requirements"
+    ],
+    "documents": [
+      "Common App essay",
+      "School-specific supplemental essays",
+      "Letters of recommendation",
+      "Official transcripts"
+    ]
   }
 ]

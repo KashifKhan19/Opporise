@@ -1,15 +1,7 @@
-import { useState } from "react";
-import { Send, CheckCircle2 } from "lucide-react";
+import { useState, useEffect } from "react";
+import { Send, CheckCircle2, Clock } from "lucide-react";
 import SEO from "../components/seo/SEO";
-
-// SETUP REQUIRED (free, 5 minutes):
-// 1. Go to https://formspree.io and create a free account.
-// 2. Create a new form — Formspree gives you an endpoint like
-//    https://formspree.io/f/abc123xy
-// 3. Paste that URL below, replacing the placeholder.
-// Submissions will land in your Formspree inbox/email — review them,
-// then add the good ones to the right file in src/data/*.json.
-const FORMSPREE_ENDPOINT = "https://formspree.io/f/YOUR_FORM_ID";
+import { addSubmission, getSubmissions } from "../services/submissionsService";
 
 const CATEGORIES = ["Scholarship", "Admission", "Internship", "Job", "Event"];
 
@@ -21,21 +13,12 @@ export default function SubmitOpportunity() {
     setStatus("submitting");
 
     const form = event.target;
-    const data = new FormData(form);
+    const data = Object.fromEntries(new FormData(form).entries());
 
     try {
-      const response = await fetch(FORMSPREE_ENDPOINT, {
-        method: "POST",
-        body: data,
-        headers: { Accept: "application/json" },
-      });
-
-      if (response.ok) {
-        setStatus("success");
-        form.reset();
-      } else {
-        setStatus("error");
-      }
+      await addSubmission(data);
+      setStatus("success");
+      form.reset();
     } catch {
       setStatus("error");
     }
@@ -53,15 +36,21 @@ export default function SubmitOpportunity() {
         <h1 className="text-4xl font-bold text-slate-900">Submit an Opportunity</h1>
         <p className="mt-4 text-slate-600">
           Know a real, currently open scholarship, internship, job, admission or event? Share it
-          below — every submission is reviewed before it goes live, so please only submit verified,
-          official listings.
+          below. It appears immediately in{" "}
+          <a href="#recent" className="text-blue-600 font-semibold hover:underline">
+            Recently Submitted
+          </a>{" "}
+          marked "Pending Review," and we'll verify and move it into the main listings once checked.
         </p>
 
         {status === "success" ? (
           <div className="mt-10 rounded-2xl border border-green-200 bg-green-50 p-8 text-center">
             <CheckCircle2 className="mx-auto text-green-600" size={40} />
             <h2 className="mt-4 text-xl font-bold text-slate-900">Thanks — got it!</h2>
-            <p className="mt-2 text-slate-600">We'll review your submission and publish it if it checks out.</p>
+            <p className="mt-2 text-slate-600">
+              It's live below under "Pending Review." We'll verify it and add it to the main
+              listings if it checks out.
+            </p>
           </div>
         ) : (
           <form onSubmit={handleSubmit} className="mt-10 space-y-5 rounded-2xl border border-slate-200 bg-white p-6 sm:p-8 shadow-sm">
@@ -145,7 +134,56 @@ export default function SubmitOpportunity() {
             </button>
           </form>
         )}
+
+        <div id="recent" className="mt-16 scroll-mt-24">
+          <h2 className="text-xl font-bold text-slate-900 mb-1 flex items-center gap-2">
+            <Clock size={20} className="text-blue-600" /> Recently Submitted
+          </h2>
+          <p className="text-sm text-slate-500 mb-6">Community-submitted opportunities, pending review.</p>
+          <RecentSubmissions />
+        </div>
       </div>
     </section>
+  );
+}
+
+function RecentSubmissions() {
+  const [items, setItems] = useState(null);
+  const [error, setError] = useState(false);
+
+  useEffect(() => {
+    getSubmissions()
+      .then((data) => setItems(data.slice(0, 10)))
+      .catch(() => setError(true));
+  }, []);
+
+  if (error) return null;
+  if (items === null) return <p className="text-sm text-slate-400">Loading...</p>;
+  if (items.length === 0) return <p className="text-sm text-slate-400">Nothing submitted yet — be the first!</p>;
+
+  return (
+    <div className="space-y-3">
+      {items.map((item) => (
+        <div key={item.id} className="rounded-xl border border-slate-200 bg-white p-4 flex items-start justify-between gap-4">
+          <div>
+            <div className="flex items-center gap-2">
+              <span className="text-xs font-semibold uppercase tracking-wide text-amber-600 bg-amber-50 px-2 py-0.5 rounded-full">
+                Pending Review
+              </span>
+              <span className="text-xs text-slate-400">{item.category}</span>
+            </div>
+            <h3 className="font-semibold text-slate-900 mt-1.5">{item.title}</h3>
+            <p className="text-sm text-slate-500">
+              {item.organization} — {item.country}
+            </p>
+          </div>
+          {item.link && (
+            <a href={item.link} target="_blank" rel="noopener noreferrer" className="text-xs text-blue-600 font-semibold shrink-0 hover:underline">
+              View source
+            </a>
+          )}
+        </div>
+      ))}
+    </div>
   );
 }

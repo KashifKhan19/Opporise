@@ -43,6 +43,13 @@ const categories = [
     color: "bg-pink-500",
     link: "/events",
   },
+  {
+    title: "Fellowships",
+    description: "Research and leadership programmes worldwide.",
+    icon: GraduationCap,
+    color: "bg-cyan-500",
+    link: "/fellowships",
+  },
 ];
 
 export default function CategorySection() {
@@ -60,7 +67,7 @@ export default function CategorySection() {
           </p>
         </div>
 
-        <div className="grid gap-8 md:grid-cols-2 xl:grid-cols-5">
+        <div className="grid gap-8 md:grid-cols-2 xl:grid-cols-3">
           {categories.map((category) => {
             const Icon = category.icon;
 

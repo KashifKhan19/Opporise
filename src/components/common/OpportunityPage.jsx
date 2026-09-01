@@ -6,7 +6,7 @@ import useOpportunities from "../../hooks/useOpportunities";
 
 export default function OpportunityPage({ title, description, data }) {
   const [searchParams] = useSearchParams();
-  const { search, setSearch, filter, setFilter, filtered } = useOpportunities(
+  const { search, setSearch, filter, setFilter, country, setCountry, countries, filtered } = useOpportunities(
     data,
     searchParams.get("search") || ""
   );
@@ -31,7 +31,13 @@ export default function OpportunityPage({ title, description, data }) {
         <SearchBar value={search} onChange={setSearch} />
 
         <div className="mt-6">
-          <FilterBar value={filter} onChange={setFilter} />
+          <FilterBar
+            value={filter}
+            onChange={setFilter}
+            countries={countries}
+            countryValue={country}
+            onCountryChange={setCountry}
+          />
         </div>
 
         <p className="mt-7 text-sm font-medium text-slate-500">
@@ -42,11 +48,11 @@ export default function OpportunityPage({ title, description, data }) {
         <div className="mt-10">
           {filtered.length === 0 ? (
             <div className="rounded-2xl border border-dashed border-slate-300 py-20 text-center">
-              <h3 className="text-xl font-semibold text-slate-700">Nothing open right now</h3>
+              <h3 className="text-xl font-semibold text-slate-700">Nothing matches right now</h3>
               <p className="mt-2 text-slate-500">
-                Every listing we had for this category has closed.{" "}
+                Try clearing a filter, or{" "}
                 <Link to="/submit-opportunity" className="font-semibold text-blue-600 hover:underline">
-                  Know one that's still open? Submit it →
+                  submit an opportunity you know about →
                 </Link>
               </p>
             </div>

@@ -1,11 +1,19 @@
+import { useSearchParams } from "react-router-dom";
+import { Link } from "react-router-dom";
 import events from "../data/events.json";
 import OpportunityGrid from "../components/common/OpportunityGrid";
 import EventsFeed from "../components/common/EventsFeed";
+import SearchBar from "../components/common/SearchBar";
+import FilterBar from "../components/common/FilterBar";
 import SEO from "../components/seo/SEO";
-import { filterActive, sortByDeadline } from "../utils/dateUtils";
+import useOpportunities from "../hooks/useOpportunities";
 
 export default function Events() {
-  const activeEvents = sortByDeadline(filterActive(events));
+  const [searchParams] = useSearchParams();
+  const { search, setSearch, filter, setFilter, country, setCountry, countries, filtered } = useOpportunities(
+    events,
+    searchParams.get("search") || ""
+  );
 
   return (
     <div className="bg-slate-50 min-h-screen pb-16">
@@ -15,7 +23,6 @@ export default function Events() {
         path="/events"
       />
 
-      {/* Full-width Hero Header */}
       <section className="relative overflow-hidden bg-slate-950 py-16 md:py-24 text-white">
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,_rgba(59,130,246,.38),_transparent_34%),radial-gradient(circle_at_bottom_left,_rgba(99,102,241,.35),_transparent_32%)] pointer-events-none" />
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -31,18 +38,35 @@ export default function Events() {
         </div>
       </section>
 
-      {/* Main Content Area */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12 mt-12">
-        {/* Curated Events Grid */}
         <section>
           <div className="mb-6">
             <h2 className="text-2xl font-bold text-slate-900">Featured Events</h2>
             <p className="text-slate-500 text-sm">Hand-picked conferences, webinars, and hackathons.</p>
           </div>
-          <OpportunityGrid data={activeEvents} category="events" />
+
+          <SearchBar value={search} onChange={setSearch} />
+          <div className="mt-6">
+            <FilterBar value={filter} onChange={setFilter} countries={countries} countryValue={country} onCountryChange={setCountry} />
+          </div>
+          <p className="mt-7 mb-6 text-sm font-medium text-slate-500">
+            {filtered.length} {filtered.length === 1 ? "event" : "events"} found
+          </p>
+
+          {filtered.length === 0 ? (
+            <div className="rounded-2xl border border-dashed border-slate-300 py-16 text-center bg-white">
+              <h3 className="text-xl font-semibold text-slate-700">Nothing open right now</h3>
+              <p className="mt-2 text-slate-500">
+                <Link to="/submit-opportunity" className="text-blue-600 font-semibold hover:underline">
+                  Know an event we're missing? Submit it →
+                </Link>
+              </p>
+            </div>
+          ) : (
+            <OpportunityGrid data={filtered} category="events" />
+          )}
         </section>
 
-        {/* Dynamic Live API Feed */}
         <section>
           <EventsFeed />
         </section>

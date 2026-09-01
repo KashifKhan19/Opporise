@@ -1,32 +1,14 @@
 [
-  {
-    "id": "1",
-    "title": "Global Communications Intern 2026",
-    "organization": "United Nations Development Programme (UNDP)",
-    "category": "internships",
-    "country": "Geneva, Switzerland",
-    "funding": "Stipend Provided",
-    "deadline": "2026-08-25",
-    "featured": true,
-    "verified": true,
-    "level": "Undergraduate / Graduate Students",
-    "thumbnail": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&q=80&w=1000",
-    "link": "https://undp.org/careers",
-    "description": "An international internship opportunity focusing on digital media strategy, content creation, and public relations for humanitarian programs.",
-    "benefits": [
-      "Monthly living stipend provided",
-      "Mentorship from senior diplomacy and communications experts",
-      "Official UNDP certificate upon successful completion"
-    ],
-    "requirements": [
-      "Currently enrolled in or recent graduate of a Bachelor's or Master's degree",
-      "Fluency in English (working knowledge of French or Spanish is a plus)",
-      "Strong written and verbal communication skills"
-    ],
-    "documents": [
-      "Curriculum Vitae (CV)",
-      "Letter of Motivation",
-      "Proof of University Enrollment"
-    ]
-  }
+  {"id":"un-internships","title":"United Nations Internships","organization":"United Nations Careers","category":"internships","country":"Global","funding":"Varies by agency","deadline":"Varies","featured":true,"verified":true,"level":"Students and recent graduates","link":"https://careers.un.org/jobopenings","description":"Search official UN internship openings across departments and duty stations."},
+  {"id":"undp-internships","title":"UNDP Internships","organization":"United Nations Development Programme","category":"internships","country":"Global","funding":"Stipend Provided / Varies","deadline":"Varies","featured":true,"verified":true,"level":"Students and recent graduates","link":"https://www.undp.org/careers","description":"Official UNDP careers portal with current internship and early-career opportunities."},
+  {"id":"unicef-internships","title":"UNICEF Internship Programme","organization":"UNICEF","category":"internships","country":"Global","funding":"Stipend Provided","deadline":"Varies","featured":true,"verified":true,"level":"Undergraduate, graduate and recent graduates","link":"https://www.unicef.org/careers/internships","description":"Official UNICEF internship programme and current vacancies."},
+  {"id":"world-bank-internships","title":"World Bank Group Internship Program","organization":"World Bank Group","category":"internships","country":"United States / Global","funding":"Paid","deadline":"See official website","featured":true,"verified":true,"level":"Graduate students","link":"https://www.worldbank.org/en/about/careers/programs-and-internships","description":"Official World Bank Group programmes and internships information."},
+  {"id":"imf-fip","title":"IMF Fund Internship Program","organization":"International Monetary Fund","category":"internships","country":"United States","funding":"Paid","deadline":"See official website","featured":false,"verified":true,"level":"PhD and master's students","link":"https://www.imf.org/en/About/Recruitment/working-at-the-imf/fund-internship-program","description":"Research-focused paid internship programme at the International Monetary Fund."},
+  {"id":"oecd-internships","title":"OECD Internship Programme","organization":"Organisation for Economic Co-operation and Development","category":"internships","country":"France / Global","funding":"Paid","deadline":"Ongoing","featured":false,"verified":true,"level":"Students","link":"https://www.oecd.org/en/about/careers/internships.html","description":"Internship opportunities for students enrolled in fields related to the OECD's work."},
+  {"id":"cern-students","title":"CERN Student Opportunities","organization":"CERN","category":"internships","country":"Switzerland / France","funding":"Paid","deadline":"Varies","featured":true,"verified":true,"level":"Undergraduate to PhD","link":"https://careers.cern/students","description":"Technical, administrative and research student opportunities at CERN."},
+  {"id":"esa-internships","title":"European Space Agency Student Internships","organization":"European Space Agency","category":"internships","country":"Europe","funding":"Allowance provided","deadline":"See official website","featured":false,"verified":true,"level":"Master's students","link":"https://www.esa.int/About_Us/Careers_at_ESA/Student_Internships2","description":"Student internship opportunities at ESA establishments for eligible applicants."},
+  {"id":"who-internships","title":"WHO Internship Programme","organization":"World Health Organization","category":"internships","country":"Global","funding":"Varies","deadline":"Varies","featured":false,"verified":true,"level":"Students and recent graduates","link":"https://www.who.int/careers/internship-programme","description":"Official WHO internship programme information and vacancy access."},
+  {"id":"unesco-internships","title":"UNESCO Internships","organization":"UNESCO","category":"internships","country":"France / Global","funding":"Unpaid / Varies","deadline":"Varies","featured":false,"verified":true,"level":"Students and recent graduates","link":"https://careers.unesco.org/","description":"Official UNESCO careers portal for internships and professional opportunities."},
+  {"id":"iaeste","title":"IAESTE International Internships","organization":"IAESTE","category":"internships","country":"Global","funding":"Paid / Varies","deadline":"Varies by committee","featured":false,"verified":true,"level":"STEM students","link":"https://iaeste.org/","description":"International work-experience exchanges for students in technical fields through national committees."},
+  {"id":"aiesec-global-talent","title":"AIESEC Global Talent","organization":"AIESEC","category":"internships","country":"Global","funding":"Paid / Varies","deadline":"Ongoing","featured":false,"verified":true,"level":"Students and graduates","link":"https://aiesec.org/search?programmes=5","description":"International internship and trainee opportunities hosted through AIESEC."}
 ]
