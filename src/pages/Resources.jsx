@@ -47,7 +47,11 @@ export default function Resources() {
 
         {resources.length > 0 && (
           <div className="mt-16">
-            <h2 className="text-2xl font-bold text-slate-900 mb-6">Downloadable Resources</h2>
+            <h2 className="text-2xl font-bold text-slate-900 mb-6">Recommended Tools & Resources</h2>
+            <p className="text-slate-500 max-w-2xl -mt-4 mb-6">
+              Real, official tools and platforms — test prep, application systems, CV builders and free courses —
+              that come up again and again in strong applications.
+            </p>
             <OpportunityGrid data={resources} category="resources" />
           </div>
         )}

@@ -53,10 +53,11 @@ const MONTHS = {
 // CLI args
 // ---------------------------------------------------------------------------
 function parseArgs(argv) {
-  const args = { dryRun: false, includeExpired: false, categories: null, limit: null };
+  const args = { dryRun: false, includeExpired: false, categories: null, limit: null, regenerateDescriptions: false };
   for (const arg of argv) {
     if (arg === "--dry-run") args.dryRun = true;
     else if (arg === "--include-expired") args.includeExpired = true;
+    else if (arg === "--regenerate-descriptions") args.regenerateDescriptions = true;
     else if (arg.startsWith("--category=")) args.categories = arg.split("=")[1].split(",").map((s) => s.trim());
     else if (arg.startsWith("--limit=")) args.limit = Number(arg.split("=")[1]);
   }
@@ -142,7 +143,11 @@ function extractListAfterHeading(html, keywordRegex) {
     if (!listMatch) continue;
     const items = [...listMatch[1].matchAll(/<li[^>]*>([\s\S]*?)<\/li>/gi)]
       .map((li) => stripTagsInline(li[1]))
-      .filter(Boolean);
+      // Drop "Click here"-style leftover link text (the href is gone once tags
+      // are stripped, so it reads as a dangling non-sequitur) and FAQ-prompt
+      // items ("Is any more paperwork needed?") that aren't real list content.
+      .map((text) => text.replace(/\s*(click here\.?|read more\.?|learn more\.?)\s*$/i, "").trim())
+      .filter((text) => Boolean(text) && !/\?\s*$/.test(text));
     if (items.length) return items;
   }
   return [];
@@ -192,14 +197,101 @@ function isoDate(year, month, day) {
   return d.toISOString().slice(0, 10);
 }
 
-function cleanDescription(excerptHtml) {
-  let text = stripTagsInline(excerptHtml);
-  text = text.replace(/\[[….]+\]\s*$/, "…").trim();
-  // Strip filler intros like "KTH Scholarships Overview:", "XYZ Details:", "Hello Friends!"
-  text = text
-    .replace(/^[A-Za-z0-9\s'’.-]{0,80}\b(overview|details)\s*:\s*/i, "")
-    .replace(/^(hello friends!?\s*)/i, "");
-  return text.trim();
+// A source posted a "Deadline" field, but not one of the standard date formats
+// parseDeadlineToISO understands. Rather than discard a real listing just
+// because it has a rolling/ongoing cycle, map the common phrasings onto the
+// same free-text deadline conventions already used elsewhere in this app's
+// data (see e.g. internships.json's "Varies"/"Ongoing" entries) — getDeadlineStatus()
+// in src/utils/dateUtils.js already treats these as always-open. Genuinely
+// unrecognized text ("TBA", "coming soon" — i.e. not actually open yet) still
+// returns null so the listing is skipped rather than guessed at.
+function normalizeVagueDeadline(raw) {
+  const text = String(raw || "").toLowerCase();
+  if (/roll/.test(text)) return "Rolling";
+  if (/ongoing|open all year|no deadline|until filled|not applicable/.test(text)) return "Ongoing";
+  if (/vary|varies|multiple round|different (deadline|date)/.test(text)) return "Varies";
+  if (/(tba|to be (confirmed|announced)|coming soon|announced soon|not disclosed)/.test(text)) return null;
+  return null;
+}
+
+const ISO_DATE = /^\d{4}-\d{2}-\d{2}$/;
+
+function formatDeadlineHuman(iso) {
+  const d = new Date(`${iso}T00:00:00Z`);
+  return d.toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+}
+
+// Category-flavoured phrasing used when synthesizing an original description
+// from plain facts (org/country/level/funding/deadline) — see
+// buildOriginalDescription(). Nothing here is derived from the source site's
+// wording; it's assembled fresh per listing from the structured table fields.
+const CATEGORY_PHRASING = {
+  scholarships: { verb: "apply" },
+  admissions: { verb: "submit an application" },
+  internships: { verb: "apply for the internship" },
+  jobs: { verb: "apply for the role" },
+  events: { verb: "register" },
+  fellowships: { verb: "apply for the fellowship" },
+};
+
+function closingSentence(deadline, verb) {
+  if (ISO_DATE.test(deadline)) return `The deadline to ${verb} is ${formatDeadlineHuman(deadline)}.`;
+  const text = deadline.toLowerCase();
+  if (text === "rolling") return "Applications are accepted on a rolling basis.";
+  if (text === "varies") return "Deadlines vary by round — check the official page for the current one.";
+  return "This one accepts applications on an ongoing basis — check the official page for the current cycle.";
+}
+
+function isMeaningful(value) {
+  return Boolean(value) && !/see official website/i.test(value);
+}
+
+// The raw WP title is full of SEO bait ("| Apply Online", "[Fully Funded]")
+// that reads as broken/redundant when embedded mid-sentence — strip it for
+// use inside generated prose (the card/heading still shows the full title).
+function shortTitleForProse(title) {
+  return title
+    .replace(/\s*\|.*$/, "")
+    .replace(/\s*\[[^\]]*\]\s*$/, "")
+    .trim();
+}
+
+const DESCRIPTION_TEMPLATES = [
+  (c) => `${c.organization} is inviting ${c.levelPhrase} to apply for ${c.title}${c.countryClause}${c.fundingSuffix}. ${c.closing}`,
+  (c) => `${c.title} is currently open through ${c.organization}${c.countryClause}, for ${c.levelPhrase}${c.fundingSuffix}. ${c.closing}`,
+  (c) => `Hosted by ${c.organization}${c.countryClause}, ${c.title} is open to ${c.levelPhrase}${c.fundingSuffix}. ${c.closing}`,
+  (c) => `${c.organization} has opened ${c.title} to ${c.levelPhrase}${c.fundingSuffix}.${c.countryClause ? ` It's based${c.countryClause}.` : ""} ${c.closing}`,
+  (c) => `Now open: ${c.title}, run by ${c.organization} for ${c.levelPhrase}${c.countryClause ? ` with ties${c.countryClause}` : ""}${c.fundingSuffix}. ${c.closing}`,
+  (c) => `${c.title} offers ${c.levelPhrase} the chance to take part through ${c.organization}${c.countryClause}${c.fundingSuffix}. ${c.closing}`,
+];
+
+function hashString(str) {
+  let hash = 0;
+  for (let i = 0; i < str.length; i += 1) hash = (hash * 31 + str.charCodeAt(i)) | 0;
+  return Math.abs(hash);
+}
+
+// Builds a description from plain facts rather than the source's own
+// sentences — same real program, original wording. Deliberately template-
+// based (not one bespoke sentence per listing) so it scales to hundreds of
+// listings without manual writing, while still varying by hashing the id
+// against several templates so entries don't all read identically.
+function buildOriginalDescription({ id, title, organization, country, level, funding, deadline, category }) {
+  const phrasing = CATEGORY_PHRASING[category] || CATEGORY_PHRASING.scholarships;
+  const shortTitle = shortTitleForProse(title);
+  const countryKnown = isMeaningful(country) ? country : "multiple countries";
+  // Skip repeating the country if the title already names it (e.g. "... in Canada")
+  const countryClause = shortTitle.toLowerCase().includes(countryKnown.toLowerCase()) ? "" : ` in ${countryKnown}`;
+  const ctx = {
+    title: shortTitle,
+    organization: isMeaningful(organization) ? organization : "The program host",
+    countryClause,
+    levelPhrase: isMeaningful(level) ? `${level} applicants` : "students worldwide",
+    fundingSuffix: isMeaningful(funding) ? `, offered on a ${funding.toLowerCase()} basis` : "",
+    closing: closingSentence(deadline, phrasing.verb),
+  };
+  const template = DESCRIPTION_TEMPLATES[hashString(id) % DESCRIPTION_TEMPLATES.length];
+  return template(ctx).replace(/\s+/g, " ").trim();
 }
 
 // ---------------------------------------------------------------------------
@@ -229,27 +321,39 @@ async function fetchAllPosts(wpId, limit) {
 function toListing(post, categoryKey) {
   const html = post.content?.rendered || "";
   const table = extractTableFields(html);
-  const deadline = parseDeadlineToISO(table.deadlineRaw);
-  if (!deadline) return null; // no parseable deadline -> not an actionable listing
+  if (!table.deadlineRaw) return null; // no deadline field at all -> not an opportunity posting (e.g. a listicle article)
+  const deadline = parseDeadlineToISO(table.deadlineRaw) || normalizeVagueDeadline(table.deadlineRaw);
+  if (!deadline) return null; // couldn't confidently parse a date or a recognizable rolling/ongoing pattern
 
   const benefits = extractListAfterHeading(html, /benefit/i);
   const documents = extractListAfterHeading(html, /document/i);
   let requirements = extractListAfterHeading(html, /eligib|requirement/i);
   if (!requirements.length && table.eligibleWho) requirements = [`Open to: ${table.eligibleWho}`];
 
+  const title = decodeEntities(post.title?.rendered || "").trim();
+  // Roundup/listicle articles ("Top 10 Fully Funded Scholarships...", "Best
+  // Paying Masters Degrees") sometimes carry a loose "Deadline: Varies" line
+  // even though they're not a single, applicable opportunity — filter by
+  // title pattern rather than trust the deadline field alone for these.
+  if (/(^|\|\s*)(top\s*\d+|best\s*\d+|\d+\s*(best|top)\b)|^(how to|guide to|highest paid)/i.test(title)) return null;
+  const organization = table.organization || "Opportunities Info";
+  const country = table.country || "Global";
+  const funding = table.funding || "See official website";
+  const level = table.level || "See official website";
+
   const listing = {
     id: post.slug,
-    title: decodeEntities(post.title?.rendered || "").trim(),
-    organization: table.organization || "Opportunities Info",
+    title,
+    organization,
     category: categoryKey,
-    country: table.country || "Global",
-    funding: table.funding || "See official website",
+    country,
+    funding,
     deadline,
     featured: false,
     verified: true,
-    level: table.level || "See official website",
+    level,
     link: extractOfficialLink(html, post.link),
-    description: cleanDescription(post.excerpt?.rendered || ""),
+    description: buildOriginalDescription({ id: post.slug, title, organization, country, level, funding, deadline, category: categoryKey }),
     source: "opportunitiesinfo.com",
     sourceUrl: post.link,
   };
@@ -285,10 +389,53 @@ function mergeIntoFile(file, newItems) {
 // ---------------------------------------------------------------------------
 // Main
 // ---------------------------------------------------------------------------
+// Rewrites the `description` of every already-saved listing that came from
+// this scraper (source === "opportunitiesinfo.com") using the current
+// buildOriginalDescription() templates, from the facts already stored on the
+// item — no network access needed. Useful whenever the templates change, or
+// (as originally written) to fix descriptions that were still built from the
+// source site's own excerpt text before this generator existed.
+function regenerateDescriptions(categoryKeys) {
+  let updated = 0;
+  for (const key of categoryKeys) {
+    const config = CATEGORY_MAP[key];
+    const filePath = path.join(DATA_DIR, config.file);
+    if (!fs.existsSync(filePath)) continue;
+    const items = JSON.parse(fs.readFileSync(filePath, "utf8"));
+    let changed = false;
+    for (const item of items) {
+      if (item.source !== "opportunitiesinfo.com") continue;
+      const next = buildOriginalDescription({
+        id: item.id,
+        title: item.title,
+        organization: item.organization,
+        country: item.country,
+        level: item.level,
+        funding: item.funding,
+        deadline: item.deadline,
+        category: key,
+      });
+      if (next !== item.description) {
+        item.description = next;
+        changed = true;
+        updated += 1;
+      }
+    }
+    if (changed) fs.writeFileSync(filePath, JSON.stringify(items, null, 2) + "\n", "utf8");
+  }
+  console.log(`[regenerate] Rewrote ${updated} description(s).`);
+}
+
 async function main() {
   const args = parseArgs(process.argv.slice(2));
-  const todayISO = new Date().toISOString().slice(0, 10);
   const categoryKeys = args.categories && args.categories.length ? args.categories : Object.keys(CATEGORY_MAP);
+
+  if (args.regenerateDescriptions) {
+    regenerateDescriptions(categoryKeys);
+    return;
+  }
+
+  const todayISO = new Date().toISOString().slice(0, 10);
 
   console.log(`Fetching from ${SITE} — categories: ${categoryKeys.join(", ")}${args.dryRun ? " (dry run)" : ""}\n`);
 
@@ -311,7 +458,8 @@ async function main() {
         totalSkippedNoDeadline += 1;
         continue;
       }
-      if (!args.includeExpired && listing.deadline < todayISO) {
+      const isFixedDeadline = ISO_DATE.test(listing.deadline);
+      if (!args.includeExpired && isFixedDeadline && listing.deadline < todayISO) {
         totalSkippedExpired += 1;
         continue;
       }

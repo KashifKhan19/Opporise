@@ -1,28 +1,395 @@
 [
   {
-    "id": "1",
-    "title": "Complete Guide to Winning Fully Funded Scholarships",
-    "organization": "OpportunityHub Team",
+    "id": "ielts-official",
+    "title": "IELTS — International English Language Testing System",
+    "organization": "British Council / IDP / Cambridge",
     "category": "resources",
     "country": "Global",
-    "funding": "Free Download",
+    "funding": "Paid test (fee varies by country)",
+    "deadline": "Ongoing",
+    "featured": true,
+    "verified": true,
+    "level": "All applicants needing English proficiency proof",
+    "thumbnail": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&q=80&w=1000",
+    "link": "https://www.ielts.org/",
+    "description": "The official IELTS site for booking a test, finding a test center, and accessing free preparation materials. Most UK, Australian and Canadian universities accept IELTS Academic for admission.",
+    "benefits": [
+      "Accepted by thousands of universities and immigration authorities worldwide",
+      "Free official practice materials and sample tests",
+      "Paper-based and computer-delivered test options in most countries"
+    ],
+    "requirements": [
+      "Valid passport or national ID for test-day registration"
+    ],
+    "documents": [
+      "Test booking confirmation",
+      "Valid photo ID matching your registration"
+    ]
+  },
+  {
+    "id": "toefl-official",
+    "title": "TOEFL iBT",
+    "organization": "ETS",
+    "category": "resources",
+    "country": "Global",
+    "funding": "Paid test (fee varies by country)",
     "deadline": "Ongoing",
     "featured": false,
     "verified": true,
-    "level": "All Students",
-    "thumbnail": "https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&q=80&w=1000",
-    "link": "#",
-    "description": "A comprehensive PDF guide covering SOP writing, requesting recommendation letters, and acing scholarship interviews.",
+    "level": "All applicants needing English proficiency proof",
+    "thumbnail": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&q=80&w=1000",
+    "link": "https://www.ets.org/toefl.html",
+    "description": "The official TOEFL iBT site, widely accepted by US universities and many programmes elsewhere. Includes free sample questions and paid official practice tests.",
     "benefits": [
-      "10+ proven Motivation Letter templates",
-      "Cold emailing templates for professor outreach",
-      "Step-by-step document checklist"
+      "Widely accepted for US and international admissions",
+      "At-home testing option available in most countries",
+      "Score reports can be sent directly to universities"
     ],
     "requirements": [
-      "No requirements — completely free resource"
+      "Valid passport for test-day registration"
     ],
     "documents": [
-      "Direct PDF Download"
+      "Test booking confirmation",
+      "Valid photo ID matching your registration"
+    ]
+  },
+  {
+    "id": "duolingo-english-test",
+    "title": "Duolingo English Test",
+    "organization": "Duolingo",
+    "category": "resources",
+    "country": "Global",
+    "funding": "Paid test (lower cost than IELTS/TOEFL)",
+    "deadline": "Ongoing",
+    "featured": false,
+    "verified": true,
+    "level": "All applicants needing English proficiency proof",
+    "thumbnail": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&q=80&w=1000",
+    "link": "https://englishtest.duolingo.com/",
+    "description": "A lower-cost, fully online English proficiency test accepted by a growing number of universities worldwide, with results typically available within two days.",
+    "benefits": [
+      "Take the test from home at any time, results in about 48 hours",
+      "Lower cost than IELTS or TOEFL",
+      "Accepted by thousands of institutions, including many in the US, UK and Canada"
+    ],
+    "requirements": [
+      "Computer with a working webcam and microphone",
+      "Valid government-issued photo ID"
+    ],
+    "documents": [
+      "Government-issued photo ID for identity verification"
+    ]
+  },
+  {
+    "id": "educationusa",
+    "title": "EducationUSA Advising Centers",
+    "organization": "U.S. Department of State",
+    "category": "resources",
+    "country": "Global",
+    "funding": "Free advising",
+    "deadline": "Ongoing",
+    "featured": true,
+    "verified": true,
+    "level": "Prospective international students applying to the US",
+    "thumbnail": "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&q=80&w=1000",
+    "link": "https://educationusa.state.gov/",
+    "description": "The U.S. government's official, free advising network for students worldwide considering study in the United States, with in-person advising centers in most countries.",
+    "benefits": [
+      "Free, unbiased advising — not affiliated with any single university",
+      "In-person centers in most countries plus extensive online resources",
+      "Guidance on the full US application process, visas and financial aid"
+    ],
+    "requirements": [
+      "None — open to any prospective applicant"
+    ],
+    "documents": [
+      "None required to use the advising service"
+    ]
+  },
+  {
+    "id": "daad-scholarship-database",
+    "title": "DAAD Scholarship Database",
+    "organization": "German Academic Exchange Service (DAAD)",
+    "category": "resources",
+    "country": "Germany",
+    "funding": "Free to search",
+    "deadline": "Ongoing",
+    "featured": true,
+    "verified": true,
+    "level": "All levels",
+    "thumbnail": "https://images.unsplash.com/photo-1467269204594-9661b134dd2b?auto=format&fit=crop&q=80&w=1000",
+    "link": "https://www2.daad.de/deutschland/stipendium/datenbank/en/",
+    "description": "DAAD's official, searchable database of scholarships for studying, researching or teaching in Germany, filterable by academic level, subject and home country.",
+    "benefits": [
+      "Free, official, regularly updated database",
+      "Covers hundreds of German scholarship and funding programmes",
+      "Filter by degree level, field of study and nationality"
+    ],
+    "requirements": [
+      "None to search — individual scholarships set their own eligibility"
+    ],
+    "documents": [
+      "Varies by the specific scholarship selected"
+    ]
+  },
+  {
+    "id": "profellow",
+    "title": "ProFellow Fellowship Directory",
+    "organization": "ProFellow",
+    "category": "resources",
+    "country": "Global",
+    "funding": "Free directory (premium database subscription available)",
+    "deadline": "Ongoing",
+    "featured": false,
+    "verified": true,
+    "level": "Graduate students and professionals",
+    "thumbnail": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&q=80&w=1000",
+    "link": "https://www.profellow.com/",
+    "description": "A directory and community focused specifically on fellowships — funded, non-degree opportunities for professional and academic development — with articles on how to apply competitively.",
+    "benefits": [
+      "Specializes in fellowships rather than general scholarships",
+      "Application tips and applicant interviews for many listed fellowships",
+      "Free newsletter highlighting new fellowship deadlines"
+    ],
+    "requirements": [
+      "None to browse — individual fellowships set their own eligibility"
+    ],
+    "documents": [
+      "Varies by the specific fellowship selected"
+    ]
+  },
+  {
+    "id": "overleaf",
+    "title": "Overleaf — Online LaTeX CV & Document Editor",
+    "organization": "Overleaf",
+    "category": "resources",
+    "country": "Global",
+    "funding": "Free (paid tiers for extra features)",
+    "deadline": "Ongoing",
+    "featured": false,
+    "verified": true,
+    "level": "All applicants, especially academic/research CVs",
+    "thumbnail": "https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&q=80&w=1000",
+    "link": "https://www.overleaf.com/",
+    "description": "A free, browser-based LaTeX editor with hundreds of ready-made CV, resume and academic document templates — popular for research-focused scholarship and fellowship applications.",
+    "benefits": [
+      "Free tier covers most student needs",
+      "Large gallery of free CV and academic CV templates",
+      "Real-time collaboration for co-authored documents (e.g. research proposals)"
+    ],
+    "requirements": [
+      "Free account registration"
+    ],
+    "documents": [
+      "None — it's the tool used to produce your documents"
+    ]
+  },
+  {
+    "id": "canva-resume",
+    "title": "Canva Resume & CV Templates",
+    "organization": "Canva",
+    "category": "resources",
+    "country": "Global",
+    "funding": "Free (paid Pro tier optional)",
+    "deadline": "Ongoing",
+    "featured": false,
+    "verified": true,
+    "level": "All applicants",
+    "thumbnail": "https://images.unsplash.com/photo-1586281380349-632531db7ed4?auto=format&fit=crop&q=80&w=1000",
+    "link": "https://www.canva.com/resumes/templates/",
+    "description": "Free, easy-to-edit resume and CV templates for applicants who want a clean, non-LaTeX design tool for job, internship and scholarship applications.",
+    "benefits": [
+      "Free templates with drag-and-drop editing",
+      "Export directly to PDF for applications",
+      "Wide range of styles for different industries"
+    ],
+    "requirements": [
+      "Free account registration"
+    ],
+    "documents": [
+      "None — it's the tool used to produce your documents"
+    ]
+  },
+  {
+    "id": "coursera",
+    "title": "Coursera — Free Audit & Financial Aid Courses",
+    "organization": "Coursera",
+    "category": "resources",
+    "country": "Global",
+    "funding": "Free to audit (paid certificates; financial aid available)",
+    "deadline": "Ongoing",
+    "featured": false,
+    "verified": true,
+    "level": "All levels",
+    "thumbnail": "https://images.unsplash.com/photo-1501504905252-473c47e087f8?auto=format&fit=crop&q=80&w=1000",
+    "link": "https://www.coursera.org/",
+    "description": "University-partnered courses that can be audited for free, useful for building the skills or credentials many scholarship and job applications ask for. Financial aid is available for paid certificates.",
+    "benefits": [
+      "Free auditing of most courses",
+      "Courses from real universities and companies",
+      "Financial aid programme for learners who can't afford certificates"
+    ],
+    "requirements": [
+      "Free account registration"
+    ],
+    "documents": [
+      "Financial aid application form (only if requesting fee assistance)"
+    ]
+  },
+  {
+    "id": "edx",
+    "title": "edX — Free University Courses",
+    "organization": "edX (2U)",
+    "category": "resources",
+    "country": "Global",
+    "funding": "Free to audit (paid verified certificates)",
+    "deadline": "Ongoing",
+    "featured": false,
+    "verified": true,
+    "level": "All levels",
+    "thumbnail": "https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&q=80&w=1000",
+    "link": "https://www.edx.org/",
+    "description": "Free-to-audit courses from universities including Harvard, MIT and Berkeley — useful for demonstrating initiative and subject knowledge in competitive applications.",
+    "benefits": [
+      "Free auditing of most courses",
+      "Courses directly from top global universities",
+      "Self-paced options fit around application deadlines"
+    ],
+    "requirements": [
+      "Free account registration"
+    ],
+    "documents": [
+      "None to audit a course"
+    ]
+  },
+  {
+    "id": "khan-academy",
+    "title": "Khan Academy — Free Test Prep",
+    "organization": "Khan Academy",
+    "category": "resources",
+    "country": "Global",
+    "funding": "Completely free",
+    "deadline": "Ongoing",
+    "featured": false,
+    "verified": true,
+    "level": "High school and undergraduate applicants",
+    "thumbnail": "https://images.unsplash.com/photo-1509228468518-180dd4864904?auto=format&fit=crop&q=80&w=1000",
+    "link": "https://www.khanacademy.org/",
+    "description": "A completely free platform with full SAT preparation (built with the College Board) and broad subject coverage, useful for undergraduate admissions test prep.",
+    "benefits": [
+      "100% free, no ads or paywalls",
+      "Official SAT practice built directly with the College Board",
+      "Personalized practice based on diagnostic results"
+    ],
+    "requirements": [
+      "Free account registration"
+    ],
+    "documents": [
+      "None"
+    ]
+  },
+  {
+    "id": "linkedin-learning",
+    "title": "LinkedIn Learning",
+    "organization": "LinkedIn",
+    "category": "resources",
+    "country": "Global",
+    "funding": "Paid subscription (often free via library/university/One Month Free)",
+    "deadline": "Ongoing",
+    "featured": false,
+    "verified": true,
+    "level": "All levels",
+    "thumbnail": "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&q=80&w=1000",
+    "link": "https://www.linkedin.com/learning/",
+    "description": "Professional skills courses often bundled free with a university or public library card — useful for building the CV-ready skills many internship and scholarship applications look for.",
+    "benefits": [
+      "Often included free through a university or public library membership",
+      "Courses cover both technical and soft skills",
+      "Certificates can be added directly to a LinkedIn profile"
+    ],
+    "requirements": [
+      "LinkedIn account (free tier available)"
+    ],
+    "documents": [
+      "None"
+    ]
+  },
+  {
+    "id": "harvard-college-essay-guide",
+    "title": "Harvard College Writing Center — Essay Guidance",
+    "organization": "Harvard College Writing Center",
+    "category": "resources",
+    "country": "Global",
+    "funding": "Free",
+    "deadline": "Ongoing",
+    "featured": false,
+    "verified": true,
+    "level": "Applicants writing a Statement of Purpose or admissions essay",
+    "thumbnail": "https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&q=80&w=1000",
+    "link": "https://writingcenter.fas.harvard.edu/pages/writing-personal-statement",
+    "description": "Harvard's own writing center guide to drafting a personal statement, published free and openly for any applicant — one of the most cited university writing-center resources for essay structure and tone.",
+    "benefits": [
+      "Free, published directly by a university writing center",
+      "Covers structure, tone and common pitfalls",
+      "Applicable to scholarship, fellowship and admissions essays alike"
+    ],
+    "requirements": [
+      "None"
+    ],
+    "documents": [
+      "None"
+    ]
+  },
+  {
+    "id": "grammarly",
+    "title": "Grammarly — Writing & Grammar Checker",
+    "organization": "Grammarly",
+    "category": "resources",
+    "country": "Global",
+    "funding": "Free (paid Premium tier optional)",
+    "deadline": "Ongoing",
+    "featured": false,
+    "verified": true,
+    "level": "All applicants",
+    "thumbnail": "https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&q=80&w=1000",
+    "link": "https://www.grammarly.com/",
+    "description": "A free browser extension and web editor that checks grammar, clarity and tone — widely used for proofreading personal statements, cover letters and emails to professors before submission.",
+    "benefits": [
+      "Free tier catches most grammar and clarity issues",
+      "Works inside Google Docs, email and most browsers",
+      "Tone detection helps keep formal application writing professional"
+    ],
+    "requirements": [
+      "Free account registration"
+    ],
+    "documents": [
+      "None"
+    ]
+  },
+  {
+    "id": "who-global-health-careers",
+    "title": "WHO Global Health Careers Resource Hub",
+    "organization": "World Health Organization",
+    "category": "resources",
+    "country": "Global",
+    "funding": "Free",
+    "deadline": "Ongoing",
+    "featured": false,
+    "verified": true,
+    "level": "Public health and global health students",
+    "thumbnail": "https://images.unsplash.com/photo-1584515933487-779824d29309?auto=format&fit=crop&q=80&w=1000",
+    "link": "https://www.who.int/careers",
+    "description": "WHO's official careers and internship information hub — a useful reference point for students exploring global health-focused scholarships, fellowships and internships.",
+    "benefits": [
+      "Free, official information directly from WHO",
+      "Covers internships, consultancy and staff career paths",
+      "Useful context for shaping global-health-focused applications"
+    ],
+    "requirements": [
+      "None to browse"
+    ],
+    "documents": [
+      "Varies by the specific role or programme"
     ]
   }
 ]

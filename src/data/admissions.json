@@ -152,5 +152,133 @@
       "Letters of recommendation",
       "Official transcripts"
     ]
+  },
+  {
+    "id": "uni-assist-germany",
+    "title": "uni-assist Application Portal — German Universities",
+    "organization": "uni-assist e.V.",
+    "category": "admissions",
+    "country": "Germany",
+    "funding": "Self-funded (most German public universities charge no tuition)",
+    "deadline": "Varies by university",
+    "featured": false,
+    "verified": true,
+    "level": "Undergraduate and postgraduate",
+    "thumbnail": "https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&q=80&w=1000",
+    "link": "https://www.uni-assist.de/en/",
+    "description": "uni-assist is the centralized application service used by over 180 German universities to evaluate international applicants' foreign qualifications before they apply directly to a programme. Each member university sets its own deadlines, so check your target programme's page.",
+    "requirements": [
+      "Secondary or higher-education certificate recognized as equivalent for German admission",
+      "Proof of German or English language proficiency depending on the programme",
+      "Some universities require the assessment before you can submit a direct application"
+    ],
+    "documents": [
+      "Certified copies of academic certificates and transcripts",
+      "Language proficiency certificate",
+      "Passport copy",
+      "uni-assist application form and fee payment"
+    ]
+  },
+  {
+    "id": "studielink-netherlands",
+    "title": "Studielink — Dutch University Applications",
+    "organization": "Studielink",
+    "category": "admissions",
+    "country": "Netherlands",
+    "funding": "Self-funded (loans and scholarships vary by institution)",
+    "deadline": "2027-05-01",
+    "featured": false,
+    "verified": true,
+    "level": "Undergraduate and postgraduate",
+    "thumbnail": "https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&q=80&w=1000",
+    "link": "https://www.studielink.nl/en/",
+    "description": "Studielink is the national portal every applicant uses to enroll at a Dutch research university or university of applied sciences. Most numerus fixus (capped) programmes require registration by 15 January; the general enrolment deadline for most other bachelor's programmes is 1 May.",
+    "requirements": [
+      "Secondary education qualifying for higher education in your home country",
+      "Proof of Dutch or English proficiency depending on the programme",
+      "DigiD or equivalent verification for non-EU applicants varies by institution"
+    ],
+    "documents": [
+      "Studielink registration",
+      "Academic transcripts and diploma",
+      "Language proficiency certificate",
+      "Institution-specific supplementary application (where required)"
+    ]
+  },
+  {
+    "id": "ouac-ontario",
+    "title": "OUAC — Ontario Universities' Application Centre",
+    "organization": "Ontario Universities' Application Centre",
+    "category": "admissions",
+    "country": "Canada",
+    "funding": "Self-funded (merit scholarships available separately)",
+    "deadline": "2027-01-15",
+    "featured": false,
+    "verified": true,
+    "level": "Undergraduate (Bachelor's)",
+    "thumbnail": "https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&q=80&w=1000",
+    "link": "https://www.ouac.on.ca/",
+    "description": "OUAC is the centralized application system for undergraduate admission to Ontario's universities. Most institutions set their main equal-consideration deadline in mid-January for the following September intake, though some programmes close earlier.",
+    "requirements": [
+      "Secondary school transcripts meeting the target university's admission average",
+      "English proficiency test for applicants from non-English-medium schools",
+      "Programme-specific supplementary applications for some faculties"
+    ],
+    "documents": [
+      "OUAC 105 (international) or 101 (Ontario high school) application",
+      "Official transcripts",
+      "English proficiency test results (if applicable)"
+    ]
+  },
+  {
+    "id": "vtac-australia",
+    "title": "VTAC — Victorian Tertiary Admissions Centre",
+    "organization": "Victorian Tertiary Admissions Centre",
+    "category": "admissions",
+    "country": "Australia",
+    "funding": "Self-funded (Commonwealth-supported places available for eligible students)",
+    "deadline": "Varies by round",
+    "featured": false,
+    "verified": true,
+    "level": "Undergraduate (Bachelor's)",
+    "thumbnail": "https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&q=80&w=1000",
+    "link": "https://www.vtac.edu.au/",
+    "description": "VTAC is the centralized application service for undergraduate admission to universities and TAFEs in Victoria, Australia. It runs multiple application rounds each year, with the main round typically closing in early October for the following academic year.",
+    "requirements": [
+      "Secondary education meeting the ATAR or equivalent entry requirement for your course",
+      "English proficiency test for international applicants",
+      "Selection task or portfolio for some creative or health-related courses"
+    ],
+    "documents": [
+      "VTAC application and course preferences",
+      "Academic transcripts",
+      "English proficiency test results (if applicable)"
+    ]
+  },
+  {
+    "id": "parcoursup-france",
+    "title": "Parcoursup — French Undergraduate Admissions",
+    "organization": "Ministère de l'Enseignement Supérieur (France)",
+    "category": "admissions",
+    "country": "France",
+    "funding": "Self-funded (low tuition at French public universities)",
+    "deadline": "Varies by year",
+    "featured": false,
+    "verified": true,
+    "level": "Undergraduate (Bachelor's / Licence)",
+    "thumbnail": "https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&q=80&w=1000",
+    "link": "https://www.parcoursup.gouv.fr/",
+    "description": "Parcoursup is France's national platform for first-year undergraduate admissions, covering public universities, engineering and business schools, and preparatory classes. Registration typically opens in January with the main choice-submission phase closing in March.",
+    "requirements": [
+      "Baccalauréat or a recognized equivalent secondary qualification",
+      "Proof of French proficiency for programmes taught in French",
+      "Motivation letter for each course choice"
+    ],
+    "documents": [
+      "Parcoursup application with course preferences",
+      "Academic transcripts",
+      "Motivation statement per programme",
+      "Language proficiency certificate (if applicable)"
+    ]
   }
 ]

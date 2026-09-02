@@ -41,7 +41,7 @@
     "verified": true,
     "level": "Globe Leadership Summit",
     "link": "https://www.oneyoungworld.com/scholarship/leading-scholarship-2026",
-    "description": "Young leaders can attend the One Young World Scholarships 2027 in Cape Town, South Africa, with complete funding, thanks to the One Young World Leading Scholarships 2027. A multinational healthcare corporation is offering this award to help people who are developing solutions for global Health issues. The One Young…",
+    "description": "Now open: One Young World Leading Scholarships 2027 in South Africa, run by One Young World for Globe Leadership Summit applicants with ties in Cape Town, South Africa, offered on a fully funded basis. The deadline to register is 31 October 2026.",
     "source": "opportunitiesinfo.com",
     "sourceUrl": "https://opportunitiesinfo.com/one-young-world-leading-scholarships-2026/",
     "thumbnail": "https://opportunitiesinfo.com/wp-content/uploads/2026/03/One-Young-World-Roche-Scholarship-in-Cape-Town-South-Africa.jpg",
@@ -64,12 +64,128 @@
     ],
     "documents": [
       "Fill out the online application.",
-      "Curriculum vitae (CV/Resume) updated. Click here",
-      "Motivational essay or a personal statement. Click here",
+      "Curriculum vitae (CV/Resume) updated.",
+      "Motivational essay or a personal statement.",
       "Evidence of social impact or leadership experience.",
       "A copy of your passport (a legitimate travel document).",
-      "Referee/recommendation contact information. Click here",
-      "Is any more paperwork needed for the formal application?"
+      "Referee/recommendation contact information."
+    ]
+  },
+  {
+    "id": "hult-prize",
+    "title": "Hult Prize Global Student Competition",
+    "organization": "Hult Prize Foundation",
+    "category": "events",
+    "country": "Global (campus rounds + international final)",
+    "funding": "Free to enter — winning team receives $1 million in seed funding",
+    "deadline": "Varies by round",
+    "featured": false,
+    "verified": true,
+    "level": "University students (undergraduate and graduate)",
+    "thumbnail": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&q=80&w=1000",
+    "link": "https://www.hultprize.org/",
+    "description": "An annual global student startup competition run through campus and regional rounds before an international final, challenging teams to pitch a for-good business idea. Entry is free; each stage runs on its own regional schedule, so check your campus or region's current dates on the official site.",
+    "benefits": [
+      "Free to enter at every stage",
+      "Mentorship and accelerator support for regional finalists",
+      "Winning team receives $1 million in seed funding for their venture"
+    ],
+    "requirements": [
+      "Open to current university students forming a team",
+      "A pitch addressing that year's social-impact challenge theme",
+      "Team must be available to advance through regional and (if selected) global rounds"
+    ],
+    "documents": [
+      "Team registration on the Hult Prize platform",
+      "Pitch deck or written submission for the campus/regional round"
+    ]
+  },
+  {
+    "id": "google-solution-challenge",
+    "title": "Google Solution Challenge",
+    "organization": "Google Developer Groups on Campus",
+    "category": "events",
+    "country": "Global (virtual)",
+    "funding": "Free to participate",
+    "deadline": "Varies by year",
+    "featured": false,
+    "verified": true,
+    "level": "University students",
+    "thumbnail": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&q=80&w=1000",
+    "link": "https://developers.google.com/community/gdsc-solution-challenge",
+    "description": "An annual global hackathon organized through Google Developer Groups on Campus, where student teams build a solution using Google technologies for one of the UN's Sustainable Development Goals. Runs fully online with no entry fee; check the official page for the current year's opening and submission dates.",
+    "benefits": [
+      "Free to enter, fully virtual",
+      "Mentorship sessions from Google Developer experts",
+      "Top teams present at a global demo day and can win prizes"
+    ],
+    "requirements": [
+      "Team of 1-4 current university students",
+      "Solution must use at least one Google technology or platform",
+      "Project must address a UN Sustainable Development Goal"
+    ],
+    "documents": [
+      "Team registration on the official Solution Challenge site",
+      "Project submission (demo video and code repository) by the round deadline"
+    ]
+  },
+  {
+    "id": "james-dyson-award",
+    "title": "James Dyson Award",
+    "organization": "James Dyson Foundation",
+    "category": "events",
+    "country": "Global",
+    "funding": "Free to enter — international winner receives £30,000",
+    "deadline": "Varies by year",
+    "featured": false,
+    "verified": true,
+    "level": "Design, engineering and STEM students and recent graduates",
+    "thumbnail": "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&q=80&w=1000",
+    "link": "https://www.jamesdysonaward.org/",
+    "description": "An international student design award for a single invention that solves a real problem, run annually across participating countries before a global final. Free to enter; the submission window typically opens in the first half of the year — check the official site for exact current dates.",
+    "benefits": [
+      "Free to enter",
+      "National winners receive prize money and international recognition",
+      "International winner receives £30,000 in prize money"
+    ],
+    "requirements": [
+      "Currently studying or graduated within the last 4 years in design or engineering",
+      "Invention must be your own original work",
+      "Entry from a participating country (most major countries are included)"
+    ],
+    "documents": [
+      "Online entry form with project description",
+      "Photos or renders of the invention",
+      "A short video demonstrating how it works"
+    ]
+  },
+  {
+    "id": "world-scholars-cup",
+    "title": "World Scholar's Cup",
+    "organization": "World Scholar's Cup",
+    "category": "events",
+    "country": "Global (regional rounds + international final in the USA)",
+    "funding": "Paid entry (team registration fee)",
+    "deadline": "Varies by regional round",
+    "featured": false,
+    "verified": true,
+    "level": "Secondary school students (teams of 3)",
+    "thumbnail": "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&q=80&w=1000",
+    "link": "https://www.scholarscup.org/",
+    "description": "An academic team competition for secondary school students covering debate, writing, quizzes and collaborative challenges on an interdisciplinary annual theme, held through regional rounds worldwide before a global final. Team registration fees and round dates vary by host city — check the official site for the current season's schedule.",
+    "benefits": [
+      "Team-based format across debate, writing, quiz and collaborative rounds",
+      "Regional round winners advance to the global final",
+      "International trip and networking opportunity for finalists"
+    ],
+    "requirements": [
+      "Teams of 3 secondary school students",
+      "Preparation on that season's official reading list and theme",
+      "Registration through a host regional round"
+    ],
+    "documents": [
+      "Team registration and fee payment",
+      "Student and guardian consent forms (for minors)"
     ]
   }
 ]
