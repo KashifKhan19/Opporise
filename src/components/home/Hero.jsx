@@ -1,13 +1,17 @@
-import { useState } from "react";
-import { Search, ArrowRight, GraduationCap, Briefcase, Globe } from "lucide-react";
+import { useMemo, useState } from "react";
+import { Search, Layers, GraduationCap, Briefcase, Globe } from "lucide-react";
 import { Link, useNavigate } from "react-router-dom";
 
 import EventsFeed from "../common/EventsFeed";
 import NewsFeed from "../common/NewsFeed";
+import { getOpportunityStats } from "../../services/dataService";
 
 export default function Hero() {
   const [query, setQuery] = useState("");
   const navigate = useNavigate();
+  // Real counts from the live catalogue, not hardcoded guesses — these grow
+  // on their own as scripts/fetch-opportunities.js adds new listings.
+  const stats = useMemo(() => getOpportunityStats(), []);
 
   function handleSearch(event) {
     event.preventDefault();
@@ -31,7 +35,7 @@ export default function Hero() {
           <div className="order-1 xl:order-2 xl:col-span-6 flex flex-col items-center text-center">
             
             <div className="mb-5 rounded-full border border-blue-200 bg-blue-100/80 px-4 py-1.5 text-xs font-semibold text-blue-700 backdrop-blur-sm">
-              Trusted opportunities from 100+ countries
+              Trusted opportunities from {stats.countries}+ countries
             </div>
 
             <h1 className="text-3xl sm:text-5xl xl:text-5xl font-extrabold leading-tight tracking-tight text-slate-900">
@@ -81,10 +85,10 @@ export default function Hero() {
             {/* Stats Row */}
             <div className="mt-10 grid w-full grid-cols-2 gap-3 sm:grid-cols-4">
               {[
-                [GraduationCap, "5000+", "Scholarships", "text-blue-600"],
-                [Globe, "100+", "Countries", "text-emerald-600"],
-                [Briefcase, "2500+", "Internships", "text-violet-600"],
-                [ArrowRight, "Daily", "Fresh updates", "text-orange-600"],
+                [GraduationCap, `${stats.scholarships}+`, "Scholarships", "text-blue-600"],
+                [Globe, `${stats.countries}+`, "Countries", "text-emerald-600"],
+                [Briefcase, `${stats.internships}+`, "Internships", "text-violet-600"],
+                [Layers, `${stats.total}+`, "Total Opportunities", "text-orange-600"],
               ].map(([Icon, value, label, color]) => (
                 <div key={label} className="rounded-2xl border border-white/80 bg-white/90 p-3.5 shadow-sm backdrop-blur">
                   <Icon className={`mx-auto mb-1.5 ${color}`} size={24} />

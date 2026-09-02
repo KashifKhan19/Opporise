@@ -1,10 +1,6 @@
-import { Mail } from "lucide-react";
+import { Mail, Flag, Send } from "lucide-react";
+import { Link } from "react-router-dom";
 import SEO from "../components/seo/SEO";
-
-// TODO: replace with your real contact email once you set one up
-// (a free option: create hello@yourdomain when you get a domain,
-// or use a free Gmail alias in the meantime).
-const CONTACT_EMAIL = "hello@opporise.example.com";
 
 export default function Contact() {
   return (
@@ -20,22 +16,27 @@ export default function Contact() {
         </div>
         <h1 className="mt-6 text-4xl font-bold text-slate-900">Get in Touch</h1>
         <p className="mt-4 text-slate-600">
-          Spotted an outdated listing, have a correction, or want to reach us for anything else?
+          A direct contact email is coming soon. In the meantime, here's the fastest way to reach us:
         </p>
 
-        <a
-          href={`mailto:${CONTACT_EMAIL}`}
-          className="mt-8 inline-flex items-center gap-2 rounded-xl bg-blue-600 px-8 py-4 font-semibold text-white transition hover:bg-blue-700"
-        >
-          {CONTACT_EMAIL}
-        </a>
-
-        <p className="mt-10 text-sm text-slate-500">
-          Want to list an opportunity instead?{" "}
-          <a href="/submit-opportunity" className="text-blue-600 font-semibold hover:underline">
-            Use the submission form →
-          </a>
-        </p>
+        <div className="mt-8 grid gap-4 sm:grid-cols-2">
+          <div className="flex flex-col items-center gap-3 rounded-2xl border border-slate-200 bg-white p-6">
+            <Flag size={22} className="text-red-600" />
+            <p className="text-sm text-slate-600">
+              Spotted an outdated or broken listing? Use the <strong>Report a problem</strong> button on that
+              listing's page — it goes straight to us.
+            </p>
+          </div>
+          <div className="flex flex-col items-center gap-3 rounded-2xl border border-slate-200 bg-white p-6">
+            <Send size={22} className="text-blue-600" />
+            <p className="text-sm text-slate-600">
+              Have an opportunity to add?{" "}
+              <Link to="/submit-opportunity" className="font-semibold text-blue-600 hover:underline">
+                Use the submission form →
+              </Link>
+            </p>
+          </div>
+        </div>
       </div>
     </section>
   );

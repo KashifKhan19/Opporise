@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { Mail, Heart } from "lucide-react";
+import { Heart } from "lucide-react";
 
 import { FaFacebook, FaLinkedin, FaGithub } from "react-icons/fa";
 
@@ -19,9 +19,6 @@ const companyLinks = [
   { name: "Privacy Policy", path: "/privacy-policy" },
   { name: "Terms of Use", path: "/terms" },
 ];
-
-// TODO: replace with your real contact email once set up
-const CONTACT_EMAIL = "hello@opporise.example.com";
 
 export default function Footer() {
   return (
@@ -72,21 +69,26 @@ export default function Footer() {
           <div>
             <h3 className="mb-5 font-semibold">Connect</h3>
             <div className="space-y-4">
-              <a href={`mailto:${CONTACT_EMAIL}`} className="flex items-center gap-3 text-slate-400 hover:text-white transition">
-                <Mail size={18} />
-                {CONTACT_EMAIL}
-              </a>
+              <p className="text-slate-400">
+                Direct contact & social channels — coming soon.
+                <br />
+                For now, use{" "}
+                <Link to="/contact" className="text-white underline hover:text-blue-400">
+                  Contact
+                </Link>{" "}
+                on any listing to report an issue.
+              </p>
 
-              <div className="mt-6 flex gap-4">
-                <button className="rounded-xl bg-slate-800 p-3 hover:bg-blue-600">
+              <div className="mt-6 flex gap-4 opacity-40" aria-hidden="true" title="Coming soon">
+                <span className="rounded-xl bg-slate-800 p-3">
                   <FaFacebook size={18} />
-                </button>
-                <button className="rounded-xl bg-slate-800 p-3 hover:bg-blue-600">
+                </span>
+                <span className="rounded-xl bg-slate-800 p-3">
                   <FaLinkedin size={18} />
-                </button>
-                <button className="rounded-xl bg-slate-800 p-3 hover:bg-blue-600">
+                </span>
+                <span className="rounded-xl bg-slate-800 p-3">
                   <FaGithub size={18} />
-                </button>
+                </span>
               </div>
             </div>
           </div>

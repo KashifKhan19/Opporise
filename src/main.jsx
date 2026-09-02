@@ -7,7 +7,8 @@ import App from "./App";
 
 import "./index.css";
 
-ReactDOM.createRoot(document.getElementById("root")).render(
+const rootElement = document.getElementById("root");
+const app = (
   <React.StrictMode>
     <HelmetProvider>
       <BrowserRouter>
@@ -16,3 +17,17 @@ ReactDOM.createRoot(document.getElementById("root")).render(
     </HelmetProvider>
   </React.StrictMode>
 );
+
+// scripts/prerender.js ships real markup inside #root for every route, tagged
+// with the exact path it was generated for. Hydrate onto it only when that
+// tag matches where we actually are — vercel.json's SPA-fallback rewrite
+// serves dist/index.html (prerendered for "/") for any unmatched path too
+// (e.g. a mistyped or removed opportunity URL), and hydrating the homepage's
+// markup onto a different route would either mismatch or show the wrong page.
+const prerenderedFor = rootElement.getAttribute("data-prerendered-route");
+if (prerenderedFor && prerenderedFor === window.location.pathname) {
+  ReactDOM.hydrateRoot(rootElement, app);
+} else {
+  rootElement.innerHTML = "";
+  ReactDOM.createRoot(rootElement).render(app);
+}

@@ -40,3 +40,17 @@ export const getAllOpportunities = () => [
   ...getEvents(),
   ...getFellowships(),
 ];
+
+// Real counts computed from the live catalogue — used for homepage stats so
+// they never drift from what's actually in src/data/*.json (and grow on
+// their own as scripts/fetch-opportunities.js adds new listings).
+export const getOpportunityStats = () => {
+  const all = getAllOpportunities();
+  const countries = new Set(all.map((item) => item.country).filter(Boolean));
+  return {
+    total: all.length,
+    scholarships: getScholarships().length,
+    internships: getInternships().length,
+    countries: countries.size,
+  };
+};
