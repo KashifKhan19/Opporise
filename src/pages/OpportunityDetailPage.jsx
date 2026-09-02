@@ -22,7 +22,8 @@ import events from "../data/events.json";
 import fellowships from "../data/fellowships.json";
 import resources from "../data/resources.json";
 import CurrencyConverter from "../components/common/CurrencyConverter";
-import SEO from "../components/seo/SEO";
+import ShareButtons from "../components/common/ShareButtons";
+import SEO, { SITE_URL } from "../components/seo/SEO";
 import { getDeadlineStatus } from "../utils/dateUtils";
 import { addReport } from "../services/submissionsService";
 
@@ -365,6 +366,12 @@ export default function OpportunityDetailPage() {
                                 Official Link / Apply
                                 <ExternalLink size={18} />
                             </a>
+
+                            <ShareButtons
+                                url={`${SITE_URL}/opportunity/${categoryKey}/${item.id}`}
+                                title={item.title}
+                                deadline={status.expired ? undefined : item.deadline}
+                            />
 
                             <ReportButton itemId={item.id} itemTitle={item.title} category={categoryKey} />
                         </div>
