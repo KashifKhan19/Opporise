@@ -10,7 +10,7 @@ const ROOT = path.join(__dirname, "..");
 // TODO: update once you have a custom domain
 const SITE_URL = process.env.SITE_URL || "https://opporise.vercel.app";
 
-const CATEGORIES = ["scholarships", "admissions", "internships", "jobs", "events", "resources"];
+const CATEGORIES = ["scholarships", "admissions", "internships", "jobs", "events", "fellowships", "resources"];
 
 const STATIC_ROUTES = [
   "/",
@@ -19,6 +19,7 @@ const STATIC_ROUTES = [
   "/internships",
   "/jobs",
   "/events",
+  "/fellowships",
   "/resources",
   "/about",
   "/contact",

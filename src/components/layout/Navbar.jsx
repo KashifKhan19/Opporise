@@ -8,6 +8,7 @@ const navLinks = [
   { title: "Internships", path: "/internships" },
   { title: "Jobs", path: "/jobs" },
   { title: "Events", path: "/events" },
+  { title: "Fellowships", path: "/fellowships" },
   { title: "Resources", path: "/resources" },
 ];
 
@@ -21,7 +22,7 @@ export default function Navbar() {
         <Link to="/" className="flex items-center gap-3">
           <img src="/OpporiseLogo.png" alt="Opporise Logo" className="h-20 w-auto object-contain" />
           <div>
-            <h1 className="text-xl font-bold text-slate-900">Opporise</h1>
+            <span className="text-xl font-bold text-slate-900">Opporise</span>
             <p className="text-xs text-slate-500">Verified Opportunities</p>
           </div>
         </Link>

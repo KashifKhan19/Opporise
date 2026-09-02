@@ -3,7 +3,6 @@ import { useParams, Link } from "react-router-dom";
 import {
     Calendar,
     Globe,
-    GraduationCap,
     Building2,
     BadgeCheck,
     CheckCircle2,
@@ -20,13 +19,14 @@ import jobs from "../data/jobs.json";
 import internships from "../data/internships.json";
 import admissions from "../data/admissions.json";
 import events from "../data/events.json";
+import fellowships from "../data/fellowships.json";
 import resources from "../data/resources.json";
 import CurrencyConverter from "../components/common/CurrencyConverter";
 import SEO from "../components/seo/SEO";
 import { getDeadlineStatus } from "../utils/dateUtils";
 import { addReport } from "../services/submissionsService";
 
-const dataMap = { scholarships, jobs, internships, admissions, events, resources };
+const dataMap = { scholarships, jobs, internships, admissions, events, fellowships, resources };
 
 const FALLBACK_IMAGES = {
     scholarships: "https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&q=80&w=1200",
@@ -34,6 +34,7 @@ const FALLBACK_IMAGES = {
     internships: "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&q=80&w=1200",
     admissions: "https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&q=80&w=1200",
     events: "https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&q=80&w=1200",
+    fellowships: "https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&q=80&w=1200",
     resources: "https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&q=80&w=1200",
 };
 
@@ -106,13 +107,18 @@ function ReportButton({ itemId, itemTitle, category }) {
 }
 
 function buildJsonLd(item, categoryKey) {
-    if (categoryKey === "jobs") {
+    // Google requires `datePosted` for JobPosting rich results, and most of our
+    // "jobs" listings link to a general careers portal rather than one specific
+    // vacancy — using JobPosting for those risks a Search Console structured-data
+    // error (or a manual action for misuse). Only emit it when we actually have
+    // a real posting date to back it up.
+    if (categoryKey === "jobs" && item.datePosted) {
         return {
             "@context": "https://schema.org",
             "@type": "JobPosting",
             title: item.title,
             description: item.description || item.title,
-            datePosted: undefined,
+            datePosted: item.datePosted,
             validThrough: item.deadline && item.deadline.toLowerCase() !== "ongoing" ? item.deadline : undefined,
             employmentType: "FULL_TIME",
             hiringOrganization: {
@@ -155,8 +161,8 @@ function buildJsonLd(item, categoryKey) {
 export default function OpportunityDetailPage() {
     const { category = "scholarships", id } = useParams();
     const categoryKey = category.toLowerCase();
-    const dataset = dataMap[categoryKey] || dataMap.scholarships;
-    const item = dataset.find((item) => String(item.id) === String(id)) || dataset[0];
+    const dataset = dataMap[categoryKey];
+    const item = dataset?.find((item) => String(item.id) === String(id));
 
     const defaultImage = FALLBACK_IMAGES[categoryKey] || FALLBACK_IMAGES.scholarships;
     const [bannerImg, setBannerImg] = useState(item?.thumbnail || defaultImage);

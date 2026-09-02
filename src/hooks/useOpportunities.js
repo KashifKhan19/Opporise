@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from "react";
+import { useMemo, useState } from "react";
 import { filterActive, sortByDeadline } from "../utils/dateUtils";
 
 export default function useOpportunities(data = [], initialSearch = "") {
@@ -7,9 +7,15 @@ export default function useOpportunities(data = [], initialSearch = "") {
   const [country, setCountry] = useState("All");
   const [showExpired, setShowExpired] = useState(false);
 
-  useEffect(() => {
+  // Re-sync `search` when the incoming initialSearch prop itself changes (e.g.
+  // navigating to a new /search?q= URL), without fighting the user's own typing
+  // in between. Adjusting state during render — rather than in an effect — avoids
+  // an extra render pass. See https://react.dev/learn/you-might-not-need-an-effect
+  const [prevInitialSearch, setPrevInitialSearch] = useState(initialSearch);
+  if (initialSearch !== prevInitialSearch) {
+    setPrevInitialSearch(initialSearch);
     setSearch(initialSearch);
-  }, [initialSearch]);
+  }
 
   // Distinct countries present in the active dataset, for the country filter dropdown.
   const countries = useMemo(() => {

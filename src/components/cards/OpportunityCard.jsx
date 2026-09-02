@@ -44,6 +44,8 @@ export default function OpportunityCard({
         <img
           src={imgSrc}
           alt={title}
+          loading="lazy"
+          decoding="async"
           onError={() => setImgSrc(DEFAULT_THUMBNAIL)}
           className={`h-full w-full object-cover transition-transform duration-500 group-hover:scale-105 ${
             status.expired ? "grayscale" : ""

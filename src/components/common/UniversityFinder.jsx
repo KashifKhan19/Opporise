@@ -10,6 +10,9 @@ export default function UniversityFinder() {
   const [loading, setLoading] = useState(false);
 
   useEffect(() => {
+    // Setting loading true here (rather than deriving it) is intentional so
+    // the list clears to a loading state immediately when the country changes.
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     setLoading(true);
     fetch(`https://universities.hipolabs.com/search?country=${encodeURIComponent(selectedCountry)}`)
       .then((res) => res.json())

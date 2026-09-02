@@ -195,7 +195,10 @@ function isoDate(year, month, day) {
 function cleanDescription(excerptHtml) {
   let text = stripTagsInline(excerptHtml);
   text = text.replace(/\[[….]+\]\s*$/, "…").trim();
-  text = text.replace(/^(scholarships?\s*overview:\s*)/i, "").replace(/^(hello friends!?\s*)/i, "");
+  // Strip filler intros like "KTH Scholarships Overview:", "XYZ Details:", "Hello Friends!"
+  text = text
+    .replace(/^[A-Za-z0-9\s'’.-]{0,80}\b(overview|details)\s*:\s*/i, "")
+    .replace(/^(hello friends!?\s*)/i, "");
   return text.trim();
 }
 

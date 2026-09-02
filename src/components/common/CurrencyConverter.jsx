@@ -1,5 +1,5 @@
 import { useState, useEffect } from "react";
-import { DollarSign, ArrowRightLeft } from "lucide-react";
+import { DollarSign } from "lucide-react";
 
 export default function CurrencyConverter() {
   const [amount, setAmount] = useState(1000);
@@ -9,6 +9,10 @@ export default function CurrencyConverter() {
   const [loading, setLoading] = useState(false);
 
   useEffect(() => {
+    // Fetching a new rate on every keystroke/currency change — setting loading
+    // true here (rather than deriving it) is intentional so the UI flips back
+    // to "Calculating..." immediately instead of showing a stale amount.
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     setLoading(true);
     fetch(`https://open.er-api.com/v6/latest/${fromCurrency}`)
       .then((res) => res.json())
