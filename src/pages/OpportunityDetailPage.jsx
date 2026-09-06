@@ -24,9 +24,10 @@ import resources from "../data/resources.json";
 import CurrencyConverter from "../components/common/CurrencyConverter";
 import ShareButtons from "../components/common/ShareButtons";
 import AdSlot from "../components/ads/AdSlot";
+import OpportunityGrid from "../components/common/OpportunityGrid";
 import { AD_SLOTS } from "../config/ads";
 import SEO, { SITE_URL } from "../components/seo/SEO";
-import { getDeadlineStatus } from "../utils/dateUtils";
+import { getDeadlineStatus, filterActive } from "../utils/dateUtils";
 import { addReport } from "../services/submissionsService";
 
 const dataMap = { scholarships, jobs, internships, admissions, events, fellowships, resources };
@@ -201,6 +202,11 @@ export default function OpportunityDetailPage() {
 
     const status = getDeadlineStatus(item.deadline);
 
+    // Same-category, still-open listings (excluding this one) — real internal
+    // linking instead of a static 3-category list, so visitors who land on one
+    // expired or niche posting have somewhere relevant to go next.
+    const related = filterActive(dataset.filter((other) => other.id !== item.id)).slice(0, 4);
+
     return (
         <div className="min-h-screen bg-slate-50 text-slate-800 pb-12">
             <SEO
@@ -242,7 +248,9 @@ export default function OpportunityDetailPage() {
                         <ArrowLeft size={16} /> Back to {categoryKey.charAt(0).toUpperCase() + categoryKey.slice(1)}
                     </Link>
 
-                    <span className="counter inline-block mb-3 capitalize">{item.category || categoryKey}</span>
+                    <span className="inline-block mb-3 rounded-full border border-blue-400/40 bg-blue-500/20 px-3 py-1 text-sm font-semibold capitalize text-blue-100">
+                        {item.category || categoryKey}
+                    </span>
 
                     <h1 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-white mb-4">{item.title}</h1>
 
@@ -296,7 +304,7 @@ export default function OpportunityDetailPage() {
                             </p>
                         </section>
 
-                        <div className="ticks my-6" />
+                        <hr className="my-6 border-slate-200" />
 
                         <section>
                             <h2 className="text-2xl font-bold text-slate-900 mb-4">
@@ -316,7 +324,7 @@ export default function OpportunityDetailPage() {
                             </ul>
                         </section>
 
-                        <div className="ticks my-6" />
+                        <hr className="my-6 border-slate-200" />
 
                         <section>
                             <h2 className="text-2xl font-bold text-slate-900 mb-4">Requirements & Eligibility</h2>
@@ -333,7 +341,7 @@ export default function OpportunityDetailPage() {
                             </ul>
                         </section>
 
-                        <div className="ticks my-6" />
+                        <hr className="my-6 border-slate-200" />
 
                         <section>
                             <h2 className="text-2xl font-bold text-slate-900 mb-4">Required Documents</h2>
@@ -355,25 +363,25 @@ export default function OpportunityDetailPage() {
                             <h3 className="text-lg font-bold text-slate-900 mb-4">Quick Summary</h3>
 
                             <div className="space-y-4 text-sm mb-6">
-                                <div className="flex justify-between py-2 border-b border-slate-100">
-                                    <span className="text-slate-500">Category</span>
-                                    <span className="font-semibold capitalize">{categoryKey}</span>
+                                <div className="flex justify-between gap-4 py-2 border-b border-slate-100">
+                                    <span className="shrink-0 text-slate-500">Category</span>
+                                    <span className="font-semibold capitalize text-right">{categoryKey}</span>
                                 </div>
                                 {item.level && (
-                                    <div className="flex justify-between py-2 border-b border-slate-100">
-                                        <span className="text-slate-500">Level</span>
-                                        <span className="font-semibold">{item.level}</span>
+                                    <div className="flex justify-between gap-4 py-2 border-b border-slate-100">
+                                        <span className="shrink-0 text-slate-500">Level</span>
+                                        <span className="font-semibold text-right">{item.level}</span>
                                     </div>
                                 )}
                                 {item.country && (
-                                    <div className="flex justify-between py-2 border-b border-slate-100">
-                                        <span className="text-slate-500">Location</span>
-                                        <span className="font-semibold">{item.country}</span>
+                                    <div className="flex justify-between gap-4 py-2 border-b border-slate-100">
+                                        <span className="shrink-0 text-slate-500">Location</span>
+                                        <span className="font-semibold text-right">{item.country}</span>
                                     </div>
                                 )}
-                                <div className="flex justify-between py-2 border-b border-slate-100">
-                                    <span className="text-slate-500">Deadline</span>
-                                    <span className={`font-semibold ${status.expired ? "text-slate-400" : "text-red-600"}`}>
+                                <div className="flex justify-between gap-4 py-2 border-b border-slate-100">
+                                    <span className="shrink-0 text-slate-500">Deadline</span>
+                                    <span className={`font-semibold text-right ${status.expired ? "text-slate-400" : "text-red-600"}`}>
                                         {status.expired ? "Passed" : item.deadline || "Open"}
                                     </span>
                                 </div>
@@ -405,25 +413,26 @@ export default function OpportunityDetailPage() {
                 </div>
             </div>
 
-            <div id="next-steps" className="max-w-4xl mx-auto mt-16">
-                <div id="docs">
-                    <h4 className="font-bold text-slate-900 text-lg">Explore More Opportunities</h4>
-                    <p className="text-slate-600 text-sm mt-1">Browse active listings across all categories.</p>
+            {related.length > 0 && (
+                <div className="max-w-6xl mx-auto mt-16 px-4 sm:px-6 lg:px-8">
+                    <div className="flex items-center justify-between gap-4 mb-6">
+                        <div>
+                            <h2 className="font-bold text-slate-900 text-xl sm:text-2xl">
+                                More {categoryKey.charAt(0).toUpperCase() + categoryKey.slice(1)} You Might Like
+                            </h2>
+                            <p className="text-slate-600 text-sm mt-1">Other open listings in the same category, picked for you.</p>
+                        </div>
+                        <Link
+                            to={`/${categoryKey}`}
+                            className="hidden sm:inline-flex shrink-0 items-center gap-1 font-semibold text-blue-600 hover:text-blue-700"
+                        >
+                            View all <ArrowLeft size={16} className="rotate-180" />
+                        </Link>
+                    </div>
+
+                    <OpportunityGrid data={related} />
                 </div>
-                <div>
-                    <ul>
-                        <li>
-                            <Link to="/scholarships">Scholarships</Link>
-                        </li>
-                        <li>
-                            <Link to="/jobs">Jobs</Link>
-                        </li>
-                        <li>
-                            <Link to="/internships">Internships</Link>
-                        </li>
-                    </ul>
-                </div>
-            </div>
+            )}
         </div>
     );
 }

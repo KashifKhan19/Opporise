@@ -5,8 +5,12 @@ import OpportunityGrid from "../components/common/OpportunityGrid";
 import EventsFeed from "../components/common/EventsFeed";
 import SearchBar from "../components/common/SearchBar";
 import FilterBar from "../components/common/FilterBar";
+import FAQSection from "../components/common/FAQSection";
 import SEO from "../components/seo/SEO";
 import useOpportunities from "../hooks/useOpportunities";
+import { getCategoryFaq, buildFaqJsonLd } from "../data/faq";
+
+const faqItems = getCategoryFaq("events");
 
 export default function Events() {
   const [searchParams] = useSearchParams();
@@ -21,6 +25,7 @@ export default function Events() {
         title="Global Events, Hackathons & Summits"
         description="Live competitions, webinars, hackathons and global summits for students — curated and updated regularly."
         path="/events"
+        jsonLd={buildFaqJsonLd(faqItems)}
       />
 
       <section className="relative overflow-hidden bg-slate-950 py-16 md:py-24 text-white">
@@ -69,6 +74,10 @@ export default function Events() {
 
         <section>
           <EventsFeed />
+        </section>
+
+        <section className="border-t border-slate-200 pt-12">
+          <FAQSection title="Events FAQs" items={faqItems} />
         </section>
       </div>
     </div>

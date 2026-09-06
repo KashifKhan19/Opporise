@@ -5,19 +5,26 @@
 //
 // SETUP (5 minutes, free):
 // 1. Create a free account at https://jsonbin.io
-// 2. Create two bins (Create Bin): one starting value `[]` for submissions,
-//    one starting value `[]` for reports.
+// 2. Create three bins (Create Bin), each starting value `[]`: submissions,
+//    reports, and newsletter signups.
 // 3. For each bin, go to its settings and generate an "Access Key" scoped to
 //    read+write on ONLY that bin (not your master key — master keys must
 //    never go in frontend code, since anyone can view this file in the
 //    browser).
 // 4. Paste the bin IDs and access keys below.
+//
+// Until these are filled in, the Submit Opportunity form, the "Report a
+// problem" button, and the homepage Newsletter box all fail gracefully
+// (they show their own error state instead of pretending to succeed).
 
 const SUBMISSIONS_BIN_ID = "YOUR_SUBMISSIONS_BIN_ID";
 const SUBMISSIONS_ACCESS_KEY = "YOUR_SUBMISSIONS_ACCESS_KEY";
 
 const REPORTS_BIN_ID = "YOUR_REPORTS_BIN_ID";
 const REPORTS_ACCESS_KEY = "YOUR_REPORTS_ACCESS_KEY";
+
+const NEWSLETTER_BIN_ID = "YOUR_NEWSLETTER_BIN_ID";
+const NEWSLETTER_ACCESS_KEY = "YOUR_NEWSLETTER_ACCESS_KEY";
 
 const BASE_URL = "https://api.jsonbin.io/v3/b";
 
@@ -71,5 +78,17 @@ export async function addReport(report) {
     reportedAt: new Date().toISOString(),
   };
   await writeBin(REPORTS_BIN_ID, REPORTS_ACCESS_KEY, [record, ...existing]);
+  return record;
+}
+
+// --- Newsletter signups (Newsletter.jsx on the homepage) ---
+// Uses its own bin so subscriber emails never mix with submissions/reports.
+export async function addNewsletterSignup(email) {
+  const existing = await readBin(NEWSLETTER_BIN_ID, NEWSLETTER_ACCESS_KEY);
+  const alreadyOn = existing.some((entry) => entry.email?.toLowerCase() === email.toLowerCase());
+  if (alreadyOn) return { alreadySubscribed: true };
+
+  const record = { email, subscribedAt: new Date().toISOString() };
+  await writeBin(NEWSLETTER_BIN_ID, NEWSLETTER_ACCESS_KEY, [record, ...existing]);
   return record;
 }

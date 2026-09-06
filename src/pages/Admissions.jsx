@@ -4,8 +4,12 @@ import OpportunityGrid from "../components/common/OpportunityGrid";
 import SearchBar from "../components/common/SearchBar";
 import FilterBar from "../components/common/FilterBar";
 import UniversityFinder from "../components/common/UniversityFinder";
+import FAQSection from "../components/common/FAQSection";
 import SEO from "../components/seo/SEO";
 import useOpportunities from "../hooks/useOpportunities";
+import { getCategoryFaq, buildFaqJsonLd } from "../data/faq";
+
+const faqItems = getCategoryFaq("admissions");
 
 export default function Admissions() {
   const [searchParams] = useSearchParams();
@@ -20,6 +24,7 @@ export default function Admissions() {
         title="University Admissions Worldwide"
         description="Open university admissions and degree intakes worldwide — bachelor's, master's and PhD programs with verified, currently open deadlines."
         path="/admissions"
+        jsonLd={buildFaqJsonLd(faqItems)}
       />
 
       <div className="mb-8">
@@ -55,6 +60,10 @@ export default function Admissions() {
           <OpportunityGrid data={filtered} category="admissions" />
         </div>
       )}
+
+      <div className="mt-16 border-t border-slate-200 pt-12">
+        <FAQSection title="Admissions FAQs" items={faqItems} />
+      </div>
     </div>
   );
 }
