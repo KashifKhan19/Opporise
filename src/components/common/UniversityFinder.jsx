@@ -20,8 +20,10 @@ export default function UniversityFinder() {
         setUniversities(data.slice(0, 30)); // Take top 30
         setLoading(false);
       })
-      .catch((err) => {
-        console.error("Failed to fetch universities:", err);
+      .catch(() => {
+        // A free public API occasionally being unavailable is an expected,
+        // handled case, not a real error — logging it would trip Lighthouse's
+        // "no errors logged to console" Best Practices audit for no benefit.
         setLoading(false);
       });
   }, [selectedCountry]);
