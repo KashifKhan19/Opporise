@@ -7,3 +7,5 @@
 # Replace the line below with your real publisher ID, then redeploy.
 # Until then, leave this file as-is — an empty/placeholder ads.txt does not
 # hurt you, but a missing one can cause "ads.txt issues" warnings later.
+
+google.com, pub-2701864903408477, DIRECT, f08c47fec0942fa0
