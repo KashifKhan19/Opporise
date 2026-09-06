@@ -217,7 +217,7 @@ export default function OpportunityDetailPage() {
                 <div className="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
                     <Link
                         to={`/${categoryKey}`}
-                        className="inline-flex items-center gap-2 text-blue-400 hover:text-blue-300 text-sm font-medium mb-6 transition"
+                        className="flex w-fit items-center gap-2 text-blue-400 hover:text-blue-300 text-sm font-medium mb-6 transition"
                     >
                         <ArrowLeft size={16} /> Back to {categoryKey.charAt(0).toUpperCase() + categoryKey.slice(1)}
                     </Link>
