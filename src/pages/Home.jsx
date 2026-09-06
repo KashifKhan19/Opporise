@@ -4,7 +4,9 @@ import CategorySection from "../components/home/CategorySection";
 import LatestSection from "../components/home/LatestSection";
 import Newsletter from "../components/sections/Newsletter";
 import CountryExplorer from "../components/home/CountryExplorer";
+import AdSlot from "../components/ads/AdSlot";
 import SEO, { SITE_URL } from "../components/seo/SEO";
+import { AD_SLOTS } from "../config/ads";
 import { filterActive, sortByDeadline } from "../utils/dateUtils";
 
 import scholarships from "../data/scholarships.json";
@@ -52,6 +54,10 @@ export default function Home() {
       />
 
       <CategorySection />
+
+      <div className="mx-auto max-w-7xl px-6">
+        <AdSlot slot={AD_SLOTS.homeFeed} className="py-4" />
+      </div>
 
       <CountryExplorer />
 

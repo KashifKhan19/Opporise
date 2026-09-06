@@ -23,6 +23,8 @@ import fellowships from "../data/fellowships.json";
 import resources from "../data/resources.json";
 import CurrencyConverter from "../components/common/CurrencyConverter";
 import ShareButtons from "../components/common/ShareButtons";
+import AdSlot from "../components/ads/AdSlot";
+import { AD_SLOTS } from "../config/ads";
 import SEO, { SITE_URL } from "../components/seo/SEO";
 import { getDeadlineStatus } from "../utils/dateUtils";
 import { addReport } from "../services/submissionsService";
@@ -377,6 +379,8 @@ export default function OpportunityDetailPage() {
                         </div>
 
                         <CurrencyConverter />
+
+                        <AdSlot slot={AD_SLOTS.detailSidebar} />
                     </div>
                 </div>
             </div>

@@ -2,7 +2,9 @@ import { Link, useSearchParams } from "react-router-dom";
 import SearchBar from "./SearchBar";
 import FilterBar from "./FilterBar";
 import OpportunityGrid from "./OpportunityGrid";
+import AdSlot from "../ads/AdSlot";
 import useOpportunities from "../../hooks/useOpportunities";
+import { AD_SLOTS } from "../../config/ads";
 
 export default function OpportunityPage({ title, description, data }) {
   const [searchParams] = useSearchParams();
@@ -44,6 +46,8 @@ export default function OpportunityPage({ title, description, data }) {
           {filtered.length} {filtered.length === 1 ? "opportunity" : "opportunities"} found
           <span className="text-slate-400"> (expired deadlines are hidden automatically)</span>
         </p>
+
+        <AdSlot slot={AD_SLOTS.listingBanner} className="my-8" />
 
         <div className="mt-10">
           {filtered.length === 0 ? (
