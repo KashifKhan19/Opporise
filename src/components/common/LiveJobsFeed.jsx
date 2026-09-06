@@ -34,6 +34,22 @@ function isInternship(title = "") {
   return /intern(ship)?/i.test(title);
 }
 
+// The raw firehose from these APIs includes a lot of listings that don't fit
+// a graduate/student-facing site — manual-labor gig work, and postings whose
+// title clearly isn't in English (this audience is reading an English-language
+// site). Rather than a blocklist (whack-a-mole), require the title to look
+// like a professional/office/tech/entry-level role, which is what "graduate
+// and entry-level jobs" actually promises.
+const RELEVANT_TITLE = /\b(intern(ship)?|graduate|junior|entry.?level|trainee|associate|analyst|assistant|coordinator|specialist|engineer|developer|programmer|designer|marketing|sales|consultant|research(er)?|manager|administrator|officer|representative|technician|support|customer|data|software|product|project|business|finance|accountant|hr\b|human resources|recruiter|writer|editor|content|social media|strategist|scientist|advisor|clerk)\b/i;
+const NON_ENGLISH_HINT = /[À-ÖØ-öø-ÿ]{2,}|\b(de|da|do|para|em|und|der|die|das|le|la|les|el|los|las)\b/i;
+
+function isRelevant(job) {
+  const title = job.title || "";
+  if (title.length < 4) return false;
+  if (NON_ENGLISH_HINT.test(title)) return false;
+  return RELEVANT_TITLE.test(title);
+}
+
 export default function LiveJobsFeed({ mode = "jobs", limit = 8 }) {
   const [jobs, setJobs] = useState([]);
   const [status, setStatus] = useState("loading");
@@ -47,7 +63,7 @@ export default function LiveJobsFeed({ mode = "jobs", limit = 8 }) {
         if (ADZUNA_APP_ID && ADZUNA_APP_KEY) {
           const adzunaUrl =
             `https://api.adzuna.com/v1/api/jobs/${ADZUNA_COUNTRY}/search/1` +
-            `?app_id=${ADZUNA_APP_ID}&app_key=${ADZUNA_APP_KEY}&results_per_page=20&content-type=application/json`;
+            `?app_id=${ADZUNA_APP_ID}&app_key=${ADZUNA_APP_KEY}&results_per_page=50&content-type=application/json`;
           sources.push(fetchWithFallback(adzunaUrl));
         }
         const [remoteok, arbeitnow, adzuna] = await Promise.allSettled(sources);
@@ -102,14 +118,19 @@ export default function LiveJobsFeed({ mode = "jobs", limit = 8 }) {
 
         // Split into jobs vs internships by title — Arbeitnow/RemoteOK don't
         // have a clean "internship" category field, so this is a best-effort filter.
-        const filtered = combined.filter((job) => (mode === "internships" ? isInternship(job.title) : !isInternship(job.title)));
+        const byMode = combined.filter((job) => (mode === "internships" ? isInternship(job.title) : !isInternship(job.title)));
+        byMode.sort((a, b) => new Date(b.date || 0) - new Date(a.date || 0)); // most recent first
 
-        // Most recent first
-        filtered.sort((a, b) => new Date(b.date || 0) - new Date(a.date || 0));
+        // Prefer listings that actually look like graduate/entry-level roles in
+        // English; if that leaves fewer than `limit`, backfill with the next-best
+        // unfiltered ones rather than showing an empty or half-full section.
+        const relevant = byMode.filter(isRelevant);
+        const rest = byMode.filter((job) => !isRelevant(job));
+        const finalJobs = [...relevant, ...rest].slice(0, limit);
 
         if (!cancelled) {
-          setJobs(filtered.slice(0, limit));
-          setStatus(filtered.length ? "ready" : "empty");
+          setJobs(finalJobs);
+          setStatus(finalJobs.length ? "ready" : "empty");
         }
       } catch {
         if (!cancelled) setStatus("error");
