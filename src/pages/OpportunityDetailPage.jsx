@@ -109,7 +109,23 @@ function ReportButton({ itemId, itemTitle, category }) {
     );
 }
 
-function buildJsonLd(item, categoryKey) {
+// BreadcrumbList helps Google understand the site's hierarchy (Home > category
+// > listing) and can make search results show a breadcrumb trail instead of a
+// raw URL — a small but real click-through-rate lever, and it's the kind of
+// structured internal-linking signal that helps crawlers prioritize deep pages.
+function buildBreadcrumbJsonLd(item, categoryKey) {
+    const categoryLabel = categoryKey.charAt(0).toUpperCase() + categoryKey.slice(1);
+    return {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+            { "@type": "ListItem", position: 1, name: "Home", item: SITE_URL },
+            { "@type": "ListItem", position: 2, name: categoryLabel, item: `${SITE_URL}/${categoryKey}` },
+            { "@type": "ListItem", position: 3, name: item.title, item: `${SITE_URL}/opportunity/${categoryKey}/${item.id}` },
+        ],
+    };
+}
+
+function buildMainJsonLd(item, categoryKey) {
     // Google requires `datePosted` for JobPosting rich results, and most of our
     // "jobs" listings link to a general careers portal rather than one specific
     // vacancy — using JobPosting for those risks a Search Console structured-data
@@ -117,7 +133,6 @@ function buildJsonLd(item, categoryKey) {
     // a real posting date to back it up.
     if (categoryKey === "jobs" && item.datePosted) {
         return {
-            "@context": "https://schema.org",
             "@type": "JobPosting",
             title: item.title,
             description: item.description || item.title,
@@ -137,7 +152,6 @@ function buildJsonLd(item, categoryKey) {
 
     if (categoryKey === "events") {
         return {
-            "@context": "https://schema.org",
             "@type": "Event",
             name: item.title,
             description: item.description || item.title,
@@ -154,10 +168,16 @@ function buildJsonLd(item, categoryKey) {
     }
 
     return {
-        "@context": "https://schema.org",
         "@type": "WebPage",
         name: item.title,
         description: item.description || item.title,
+    };
+}
+
+function buildJsonLd(item, categoryKey) {
+    return {
+        "@context": "https://schema.org",
+        "@graph": [buildBreadcrumbJsonLd(item, categoryKey), buildMainJsonLd(item, categoryKey)],
     };
 }
 
