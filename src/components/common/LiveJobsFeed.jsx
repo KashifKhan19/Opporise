@@ -1,11 +1,20 @@
 import { useState, useEffect } from "react";
 import { Building2, ExternalLink, MapPin, RefreshCcw } from "lucide-react";
 
-// Both of these are official, free, public JSON APIs meant for exactly this —
-// no scraping, no ToS issue, no API key required.
+// All official, free, public JSON APIs meant for exactly this — no scraping,
+// no ToS issue. (Indeed has no public API for pulling listings anymore, and
+// its Terms of Service explicitly prohibit automated collection from the
+// site — it's deliberately not one of these sources.)
 const REMOTEOK_API = "https://remoteok.com/api";
 const ARBEITNOW_API = "https://www.arbeitnow.com/api/job-board-api";
-// Fallback CORS proxy in case a browser blocks the direct request — this is
+// Adzuna aggregates real postings from thousands of boards and employer
+// sites (including many that are cross-posted to Indeed) via an official
+// developer API. Free app_id/app_key from https://developer.adzuna.com/ —
+// until both are set, this source is skipped, same as everything else here.
+const ADZUNA_APP_ID = import.meta.env.VITE_ADZUNA_APP_ID;
+const ADZUNA_APP_KEY = import.meta.env.VITE_ADZUNA_APP_KEY;
+const ADZUNA_COUNTRY = import.meta.env.VITE_ADZUNA_COUNTRY || "us";
+// Fallback CORS proxy in case a browser blocks a direct request — this is
 // only a relay for public data, not a scraper.
 const CORS_PROXY = "https://api.allorigins.win/raw?url=";
 
@@ -34,10 +43,14 @@ export default function LiveJobsFeed({ mode = "jobs", limit = 8 }) {
 
     async function load() {
       try {
-        const [remoteok, arbeitnow] = await Promise.allSettled([
-          fetchWithFallback(REMOTEOK_API),
-          fetchWithFallback(ARBEITNOW_API),
-        ]);
+        const sources = [fetchWithFallback(REMOTEOK_API), fetchWithFallback(ARBEITNOW_API)];
+        if (ADZUNA_APP_ID && ADZUNA_APP_KEY) {
+          const adzunaUrl =
+            `https://api.adzuna.com/v1/api/jobs/${ADZUNA_COUNTRY}/search/1` +
+            `?app_id=${ADZUNA_APP_ID}&app_key=${ADZUNA_APP_KEY}&results_per_page=20&content-type=application/json`;
+          sources.push(fetchWithFallback(adzunaUrl));
+        }
+        const [remoteok, arbeitnow, adzuna] = await Promise.allSettled(sources);
 
         let combined = [];
 
@@ -68,6 +81,21 @@ export default function LiveJobsFeed({ mode = "jobs", limit = 8 }) {
               thumbnail: null,
               tags: job.tags || [],
               date: job.created_at,
+            }))
+          );
+        }
+
+        if (adzuna?.status === "fulfilled" && Array.isArray(adzuna.value?.results)) {
+          combined.push(
+            ...adzuna.value.results.map((job) => ({
+              id: `adzuna-${job.id}`,
+              title: job.title,
+              organization: job.company?.display_name || "Employer",
+              country: job.location?.display_name || "—",
+              link: job.redirect_url,
+              thumbnail: null,
+              tags: job.category?.label ? [job.category.label] : [],
+              date: job.created,
             }))
           );
         }
@@ -159,7 +187,7 @@ export default function LiveJobsFeed({ mode = "jobs", limit = 8 }) {
       )}
 
       <p className="mt-5 text-xs text-slate-400">
-        Sources: RemoteOK &amp; Arbeitnow public job board APIs. Applications happen on the employer's own site.
+        Sources: RemoteOK, Arbeitnow{ADZUNA_APP_ID && ADZUNA_APP_KEY ? " & Adzuna" : ""} public job APIs. Applications happen on the employer's own site.
       </p>
     </div>
   );

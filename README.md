@@ -43,3 +43,26 @@ schtasks /Create /SC DAILY /ST 08:00 /TN "OpportunityHub Fetch" /TR "node C:\pat
 entry works the same way, e.g. `0 8 * * * cd /path/to/opportunityhub && node scripts/fetch-opportunities.js`.
 Since it only ever appends new, deduplicated listings, review the resulting `git diff` in `src/data/` and
 commit it like any other change.
+
+## Live jobs feed (RemoteOK, Arbeitnow, Adzuna)
+
+`src/components/common/LiveJobsFeed.jsx` (shown on the Jobs and Internships pages) pulls real, current
+listings client-side from official public job APIs — no scraping. RemoteOK and Arbeitnow need no setup.
+Adzuna (aggregates postings from thousands of boards and employer sites) is optional and needs a free
+developer key:
+
+1. Sign up at [developer.adzuna.com](https://developer.adzuna.com/) — free, instant, no approval wait.
+2. Set these in your `.env` locally and in Vercel's Project Settings → Environment Variables for
+   production (Vite env vars are baked in at build time, so a Vercel env var change needs a redeploy):
+   ```
+   VITE_ADZUNA_APP_ID=your-app-id
+   VITE_ADZUNA_APP_KEY=your-app-key
+   VITE_ADZUNA_COUNTRY=us   # optional, defaults to "us" — any Adzuna-supported country code
+   ```
+3. Redeploy. Until both `VITE_ADZUNA_APP_ID`/`VITE_ADZUNA_APP_KEY` are set, this source is silently
+   skipped and the feed just runs on RemoteOK + Arbeitnow as before.
+
+**Why not Indeed:** Indeed's Terms of Service explicitly prohibit automated collection from their site,
+and they've pursued legal action against scrapers before — not something to build this project's job
+data on. They also don't offer a public API for pulling listings anymore. Adzuna is the legitimate
+equivalent: many of its results originate from the same employers who also post to Indeed.
