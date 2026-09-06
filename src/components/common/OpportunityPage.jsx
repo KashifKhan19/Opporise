@@ -6,7 +6,7 @@ import AdSlot from "../ads/AdSlot";
 import useOpportunities from "../../hooks/useOpportunities";
 import { AD_SLOTS } from "../../config/ads";
 
-export default function OpportunityPage({ title, description, data }) {
+export default function OpportunityPage({ title, description, data, children }) {
   const [searchParams] = useSearchParams();
   const { search, setSearch, filter, setFilter, country, setCountry, countries, filtered } = useOpportunities(
     data,
@@ -30,6 +30,8 @@ export default function OpportunityPage({ title, description, data }) {
       </section>
 
       <section className="mx-auto max-w-7xl px-6 py-14">
+        {children && <div className="mb-10">{children}</div>}
+
         <SearchBar value={search} onChange={setSearch} />
 
         <div className="mt-6">

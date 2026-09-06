@@ -12,15 +12,13 @@ export default function Internships() {
         path="/internships"
       />
 
-      <div className="max-w-7xl mx-auto px-6 pt-10">
-        <LiveJobsFeed mode="internships" />
-      </div>
-
       <OpportunityPage
         title="Internships"
         description="Paid internships for students — curated, verified listings."
         data={internships}
-      />
+      >
+        <LiveJobsFeed mode="internships" />
+      </OpportunityPage>
     </>
   );
 }

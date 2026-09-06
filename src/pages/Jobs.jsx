@@ -12,15 +12,13 @@ export default function Jobs() {
         path="/jobs"
       />
 
-      <div className="max-w-7xl mx-auto px-6 pt-10">
-        <LiveJobsFeed mode="jobs" />
-      </div>
-
       <OpportunityPage
         title="Jobs"
         description="Graduate and entry-level jobs — curated, verified listings."
         data={jobs}
-      />
+      >
+        <LiveJobsFeed mode="jobs" />
+      </OpportunityPage>
     </>
   );
 }
