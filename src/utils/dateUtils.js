@@ -41,7 +41,10 @@ export function isExpired(deadline) {
   return getDeadlineStatus(deadline).expired;
 }
 
-// Expired items sink to the bottom instead of being mixed in with live ones.
+// Nothing is hidden once its deadline passes — expired listings stay visible
+// (clearly marked via getDeadlineStatus/isExpired above) since a lot of these
+// recur on a similar schedule each cycle and are still useful as reference.
+// This just sinks them to the bottom instead of mixing them in with open ones.
 export function sortByDeadline(items) {
   return [...items].sort((a, b) => {
     const aExpired = isExpired(a.deadline);
@@ -49,12 +52,4 @@ export function sortByDeadline(items) {
     if (aExpired !== bExpired) return aExpired ? 1 : -1;
     return 0;
   });
-}
-
-// Default behaviour across the site: hide expired listings entirely.
-// Pass includeExpired: true only where you deliberately want to show them
-// (e.g. an admin/review view).
-export function filterActive(items = [], { includeExpired = false } = {}) {
-  if (includeExpired) return items;
-  return items.filter((item) => !isExpired(item.deadline));
 }

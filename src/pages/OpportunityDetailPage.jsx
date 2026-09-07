@@ -27,7 +27,7 @@ import AdSlot from "../components/ads/AdSlot";
 import OpportunityGrid from "../components/common/OpportunityGrid";
 import { AD_SLOTS } from "../config/ads";
 import SEO, { SITE_URL } from "../components/seo/SEO";
-import { getDeadlineStatus, filterActive } from "../utils/dateUtils";
+import { getDeadlineStatus } from "../utils/dateUtils";
 import { addReport } from "../services/submissionsService";
 
 const dataMap = { scholarships, jobs, internships, admissions, events, fellowships, resources };
@@ -202,10 +202,10 @@ export default function OpportunityDetailPage() {
 
     const status = getDeadlineStatus(item.deadline);
 
-    // Same-category, still-open listings (excluding this one) — real internal
-    // linking instead of a static 3-category list, so visitors who land on one
-    // expired or niche posting have somewhere relevant to go next.
-    const related = filterActive(dataset.filter((other) => other.id !== item.id)).slice(0, 4);
+    // Same-category listings (excluding this one) — real internal linking
+    // instead of a static 3-category list, so visitors have somewhere
+    // relevant to go next.
+    const related = dataset.filter((other) => other.id !== item.id).slice(0, 4);
 
     return (
         <div className="min-h-screen bg-slate-50 text-slate-800 pb-12">

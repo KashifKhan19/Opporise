@@ -19,6 +19,7 @@
  *   node scripts/fetch-opportunities.js --category=scholarships,events
  *   node scripts/fetch-opportunities.js --include-expired    also keep listings whose deadline already passed
  *   node scripts/fetch-opportunities.js --limit=50           cap how many posts are fetched per category (testing)
+ *   node scripts/fetch-opportunities.js --from-export=chat.md  pull posts referenced in a WhatsApp/Telegram export
  *
  * Re-running is safe: items already present (matched by id or by official
  * link) are skipped, so this only ever appends genuinely new listings.
@@ -53,13 +54,21 @@ const MONTHS = {
 // CLI args
 // ---------------------------------------------------------------------------
 function parseArgs(argv) {
-  const args = { dryRun: false, includeExpired: false, categories: null, limit: null, regenerateDescriptions: false };
+  const args = {
+    dryRun: false,
+    includeExpired: false,
+    categories: null,
+    limit: null,
+    regenerateDescriptions: false,
+    fromExport: null,
+  };
   for (const arg of argv) {
     if (arg === "--dry-run") args.dryRun = true;
     else if (arg === "--include-expired") args.includeExpired = true;
     else if (arg === "--regenerate-descriptions") args.regenerateDescriptions = true;
     else if (arg.startsWith("--category=")) args.categories = arg.split("=")[1].split(",").map((s) => s.trim());
     else if (arg.startsWith("--limit=")) args.limit = Number(arg.split("=")[1]);
+    else if (arg.startsWith("--from-export=")) args.fromExport = arg.split("=").slice(1).join("=");
   }
   return args;
 }
@@ -208,8 +217,8 @@ function isoDate(year, month, day) {
 function normalizeVagueDeadline(raw) {
   const text = String(raw || "").toLowerCase();
   if (/roll/.test(text)) return "Rolling";
-  if (/ongoing|open all year|no deadline|until filled|not applicable/.test(text)) return "Ongoing";
-  if (/vary|varies|multiple round|different (deadline|date)/.test(text)) return "Varies";
+  if (/ongoing|open all year|open now|no deadline|until filled|not applicable/.test(text)) return "Ongoing";
+  if (/vary|varies|different|multiple round|different (deadline|date)/.test(text)) return "Varies";
   if (/(tba|to be (confirmed|announced)|coming soon|announced soon|not disclosed)/.test(text)) return null;
   return null;
 }
@@ -364,6 +373,108 @@ function toListing(post, categoryKey) {
   return listing;
 }
 
+// Lets you point the fetcher at a WhatsApp/Telegram chat export (or any text
+// file) that forwards opportunitiesinfo.com posts — pulls every unique post
+// slug mentioned, fetches each directly from the WP API by slug (regardless
+// of which category-listing page it currently shows up on, or whether it's
+// aged out of the site's own pagination), and runs it through the exact same
+// extraction/description pipeline as a normal category fetch. This is how
+// this project discovered ~370 real postings a plain category crawl missed.
+function extractSlugsFromExport(filePath) {
+  const text = fs.readFileSync(filePath, "utf8");
+  const slugs = new Set();
+  for (const match of text.matchAll(/https?:\/\/opportunitiesinfo\.com\/([a-z0-9-]+)\/?/gi)) {
+    slugs.add(match[1].toLowerCase());
+  }
+  return [...slugs];
+}
+
+async function fetchPostBySlug(slug) {
+  const fields = "id,date,link,slug,title,content,excerpt,jetpack_featured_media_url,categories";
+  const url = `${SITE}/wp-json/wp/v2/posts?slug=${encodeURIComponent(slug)}&_fields=${fields}`;
+  const res = await fetch(url, { headers: { "User-Agent": "opportunityhub-fetcher/1.0" } });
+  if (!res.ok) return null;
+  const posts = await res.json();
+  return posts[0] || null;
+}
+
+function sleep(ms) {
+  return new Promise((resolve) => setTimeout(resolve, ms));
+}
+
+async function runFromExport(exportPath, args, todayISO) {
+  const slugs = extractSlugsFromExport(exportPath);
+
+  // Skip slugs we already have (post.slug becomes the item's id everywhere in
+  // this pipeline) so re-running against the same or an updated export only
+  // does network work for genuinely new postings.
+  const existingIds = new Set();
+  for (const config of Object.values(CATEGORY_MAP)) {
+    const filePath = path.join(DATA_DIR, config.file);
+    if (!fs.existsSync(filePath)) continue;
+    for (const item of JSON.parse(fs.readFileSync(filePath, "utf8"))) existingIds.add(item.id);
+  }
+  const newSlugs = slugs.filter((slug) => !existingIds.has(slug));
+
+  console.log(
+    `Found ${slugs.length} unique post(s) referenced in ${path.basename(exportPath)} ` +
+      `— ${newSlugs.length} not already in src/data/.\n`
+  );
+
+  const wpIdToCategory = new Map(Object.entries(CATEGORY_MAP).map(([key, cfg]) => [cfg.wpId, key]));
+  const perCategoryListings = {};
+  let notFound = 0;
+  let noCategoryMatch = 0;
+  let noDeadline = 0;
+
+  for (const [i, slug] of newSlugs.entries()) {
+    process.stdout.write(`\rFetching ${i + 1}/${newSlugs.length}...`);
+    const post = await fetchPostBySlug(slug);
+    if (!post) {
+      notFound += 1;
+      continue;
+    }
+    const matchedCategories = (post.categories || [])
+      .map((wpId) => wpIdToCategory.get(wpId))
+      .filter(Boolean);
+    if (!matchedCategories.length) {
+      noCategoryMatch += 1;
+      continue;
+    }
+    for (const categoryKey of matchedCategories) {
+      const listing = toListing(post, categoryKey);
+      if (!listing) {
+        noDeadline += 1;
+        continue;
+      }
+      const isFixedDeadline = ISO_DATE.test(listing.deadline);
+      if (!args.includeExpired && isFixedDeadline && listing.deadline < todayISO) continue;
+      (perCategoryListings[categoryKey] ||= []).push(listing);
+    }
+    await sleep(150); // stay polite to the source server across ~370 individual requests
+  }
+  console.log("\n");
+
+  let totalAdded = 0;
+  for (const [categoryKey, listings] of Object.entries(perCategoryListings)) {
+    const config = CATEGORY_MAP[categoryKey];
+    const { existing, added } = mergeIntoFile(config.file, listings);
+    totalAdded += added.length;
+    console.log(`${categoryKey.padEnd(12)} ${added.length} new (file now has ${existing.length})`);
+    added.forEach((item) => console.log(`   + [${item.deadline}] ${item.title}`));
+    if (!args.dryRun && added.length) {
+      fs.writeFileSync(path.join(DATA_DIR, config.file), JSON.stringify(existing, null, 2) + "\n", "utf8");
+    }
+  }
+
+  console.log(
+    `\nDone. ${totalAdded} new listing(s) ${args.dryRun ? "found" : "added"} from the export. ` +
+      `${notFound} slug(s) no longer exist on the site, ${noCategoryMatch} didn't match a tracked category, ` +
+      `${noDeadline} had no parseable deadline.`
+  );
+  if (args.dryRun) console.log("Dry run — no files were written.");
+}
+
 function normalizeLink(link) {
   return String(link || "").trim().toLowerCase().replace(/\/+$/, "");
 }
@@ -436,6 +547,11 @@ async function main() {
   }
 
   const todayISO = new Date().toISOString().slice(0, 10);
+
+  if (args.fromExport) {
+    await runFromExport(args.fromExport, args, todayISO);
+    return;
+  }
 
   console.log(`Fetching from ${SITE} — categories: ${categoryKeys.join(", ")}${args.dryRun ? " (dry run)" : ""}\n`);
 

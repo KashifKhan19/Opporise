@@ -46,7 +46,6 @@ export default function OpportunityPage({ title, description, data, children, fa
 
         <p className="mt-7 text-sm font-medium text-slate-500">
           {filtered.length} {filtered.length === 1 ? "opportunity" : "opportunities"} found
-          <span className="text-slate-400"> (expired deadlines are hidden automatically)</span>
         </p>
 
         <AdSlot slot={AD_SLOTS.listingBanner} className="my-8" />

@@ -1,11 +1,10 @@
 import { useMemo, useState } from "react";
-import { filterActive, sortByDeadline } from "../utils/dateUtils";
+import { sortByDeadline } from "../utils/dateUtils";
 
 export default function useOpportunities(data = [], initialSearch = "") {
   const [search, setSearch] = useState(initialSearch);
   const [filter, setFilter] = useState("All");
   const [country, setCountry] = useState("All");
-  const [showExpired, setShowExpired] = useState(false);
 
   // Re-sync `search` when the incoming initialSearch prop itself changes (e.g.
   // navigating to a new /search?q= URL), without fighting the user's own typing
@@ -24,9 +23,7 @@ export default function useOpportunities(data = [], initialSearch = "") {
   }, [data]);
 
   const filtered = useMemo(() => {
-    const active = filterActive(data, { includeExpired: showExpired });
-
-    const searched = active.filter((item) => {
+    const searched = data.filter((item) => {
       const haystack = [item.title, item.country, item.organization]
         .filter(Boolean)
         .join(" ")
@@ -45,7 +42,7 @@ export default function useOpportunities(data = [], initialSearch = "") {
     });
 
     return sortByDeadline(searched);
-  }, [search, data, filter, country, showExpired]);
+  }, [search, data, filter, country]);
 
   return {
     search,
@@ -56,7 +53,5 @@ export default function useOpportunities(data = [], initialSearch = "") {
     setCountry,
     countries,
     filtered,
-    showExpired,
-    setShowExpired,
   };
 }

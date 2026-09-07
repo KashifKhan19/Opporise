@@ -27,7 +27,7 @@ export default function About() {
 
         <h2 className="mt-10 text-2xl font-bold text-slate-900">How we keep listings current</h2>
         <ul className="mt-4 space-y-2 text-slate-600 list-disc list-inside">
-          <li>Every listing automatically hides itself once its deadline has passed.</li>
+          <li>Every listing is clearly marked once its deadline has passed, rather than removed — many opportunities recur on a similar schedule each cycle, so past listings stay useful as a reference.</li>
           <li>
             Anyone can{" "}
             <a href="/submit-opportunity" className="text-blue-600 font-semibold hover:underline">

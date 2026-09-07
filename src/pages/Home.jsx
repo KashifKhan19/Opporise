@@ -7,7 +7,7 @@ import CountryExplorer from "../components/home/CountryExplorer";
 import AdSlot from "../components/ads/AdSlot";
 import SEO, { SITE_URL } from "../components/seo/SEO";
 import { AD_SLOTS } from "../config/ads";
-import { filterActive, sortByDeadline } from "../utils/dateUtils";
+import { sortByDeadline } from "../utils/dateUtils";
 
 import scholarships from "../data/scholarships.json";
 import admissions from "../data/admissions.json";
@@ -28,12 +28,12 @@ const jsonLd = {
 };
 
 export default function Home() {
-  // "Latest" sections should only ever show things people can still apply to.
-  const activeScholarships = sortByDeadline(filterActive(scholarships));
-  const activeAdmissions = sortByDeadline(filterActive(admissions));
-  const activeInternships = sortByDeadline(filterActive(internships));
-  const activeJobs = sortByDeadline(filterActive(jobs));
-  const activeEvents = sortByDeadline(filterActive(events));
+  // "Latest" sections show everything, open deadlines first.
+  const activeScholarships = sortByDeadline(scholarships);
+  const activeAdmissions = sortByDeadline(admissions);
+  const activeInternships = sortByDeadline(internships);
+  const activeJobs = sortByDeadline(jobs);
+  const activeEvents = sortByDeadline(events);
 
   return (
     <main className="bg-slate-50">
