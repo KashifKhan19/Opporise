@@ -1,67 +1,81 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-    <!-- Google AdSense (kept as high in <head> as possible per Google's own guidance) -->
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2701864903408477" crossorigin="anonymous"></script>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-    <meta name="google-site-verification" content="a24iBGiBCHzLCvme4k_O5Cz4-TxsVi1Xr3-F66k7qZI" />
+  <!-- Google AdSense (kept as high in <head> as possible per Google's own guidance) -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2701864903408477"
+    crossorigin="anonymous"></script>
 
-    <!-- Google Fonts — loaded non-render-blocking (the media="print" trick):
+  <meta name="google-site-verification" content="a24iBGiBCHzLCvme4k_O5Cz4-TxsVi1Xr3-F66k7qZI" />
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-NK6F81PW2Y"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+
+    gtag('config', 'G-NK6F81PW2Y');
+  </script>
+
+  <!-- Google Fonts — loaded non-render-blocking (the media="print" trick):
          the stylesheet still fetches at normal priority, but the browser
          doesn't hold up first paint waiting for it. Text renders in the
          fallback font immediately and swaps in once this loads (font-display=swap).
          This is a real, measured fix for the site's Lighthouse FCP/LCP score,
          which was dominated by this exact render-blocking cross-origin request. -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap"
-      media="print"
-      onload="this.media='all'"
-    />
-    <noscript>
-      <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap" />
-    </noscript>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap"
+    media="print" onload="this.media='all'" />
+  <noscript>
+    <link rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap" />
+  </noscript>
 
-    <!-- Primary Search Engine SEO Tags -->
-    <title>Opporise — Global Fully Funded Scholarships, Internships & Admissions 2027</title>
-    <meta name="title" content="Opporise — Global Fully Funded Scholarships, Internships & Admissions 2027" />
-    <meta name="description" content="Discover verified fully funded scholarships, global internships, summer research programs, and university admissions worldwide with active deadlines." />
-    <meta name="keywords" content="scholarships 2027, fully funded scholarships, international scholarships, Chevening, Fulbright, DAAD, global internships, study abroad, undergraduate scholarships, masters scholarships" />
-    <meta name="author" content="Opporise" />
-    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <!-- Primary Search Engine SEO Tags -->
+  <title>Opporise — Global Fully Funded Scholarships, Internships & Admissions 2027</title>
+  <meta name="title" content="Opporise — Global Fully Funded Scholarships, Internships & Admissions 2027" />
+  <meta name="description"
+    content="Discover verified fully funded scholarships, global internships, summer research programs, and university admissions worldwide with active deadlines." />
+  <meta name="keywords"
+    content="scholarships 2027, fully funded scholarships, international scholarships, Chevening, Fulbright, DAAD, global internships, study abroad, undergraduate scholarships, masters scholarships" />
+  <meta name="author" content="Opporise" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
 
-    <!-- Canonical Link -->
-    <link rel="canonical" href="https://opporise.vercel.app/" />
+  <!-- Canonical Link -->
+  <link rel="canonical" href="https://opporise.vercel.app/" />
 
-    <!-- Favicon & Icons -->
-    <link rel="icon" type="image/png" href="/OpporiseLogo.png" />
-    <link rel="apple-touch-icon" href="/OpporiseLogo.png" />
+  <!-- Favicon & Icons -->
+  <link rel="icon" type="image/png" href="/OpporiseLogo.png" />
+  <link rel="apple-touch-icon" href="/OpporiseLogo.png" />
 
-    <!-- Open Graph / WhatsApp / Facebook Preview -->
-    <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://opporise.vercel.app/" />
-    <meta property="og:site_name" content="Opporise" />
-    <meta property="og:title" content="Opporise — Find Verified Global Scholarships & Internships" />
-    <meta property="og:description" content="Explore thousands of fully funded scholarships, global internships, and academic opportunities with verified deadlines." />
-    <meta property="og:image" content="https://opporise.vercel.app/OpporiseLogo.png" />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
-    <meta property="og:locale" content="en_US" />
+  <!-- Open Graph / WhatsApp / Facebook Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://opporise.vercel.app/" />
+  <meta property="og:site_name" content="Opporise" />
+  <meta property="og:title" content="Opporise — Find Verified Global Scholarships & Internships" />
+  <meta property="og:description"
+    content="Explore thousands of fully funded scholarships, global internships, and academic opportunities with verified deadlines." />
+  <meta property="og:image" content="https://opporise.vercel.app/OpporiseLogo.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="en_US" />
 
-    <!-- Twitter Preview Cards -->
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:url" content="https://opporise.vercel.app/" />
-    <meta name="twitter:title" content="Opporise — Global Scholarships & Internships" />
-    <meta name="twitter:description" content="Find fully funded scholarships and global opportunities with verified deadlines." />
-    <meta name="twitter:image" content="https://opporise.vercel.app/OpporiseLogo.png" />
+  <!-- Twitter Preview Cards -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:url" content="https://opporise.vercel.app/" />
+  <meta name="twitter:title" content="Opporise — Global Scholarships & Internships" />
+  <meta name="twitter:description"
+    content="Find fully funded scholarships and global opportunities with verified deadlines." />
+  <meta name="twitter:image" content="https://opporise.vercel.app/OpporiseLogo.png" />
 
-    <!-- JSON-LD Structured Data (Google Schema) -->
-    <script type="application/ld+json">
+  <!-- JSON-LD Structured Data (Google Schema) -->
+  <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "EducationalOrganization",
@@ -71,7 +85,7 @@
       "description": "Global directory aggregating verified fully funded scholarships, internships, admissions, and academic events."
     }
     </script>
-    <script type="application/ld+json">
+  <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "WebSite",
@@ -84,9 +98,11 @@
       }
     }
     </script>
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-  </body>
+</head>
+
+<body>
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+
 </html>

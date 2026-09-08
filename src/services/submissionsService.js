@@ -87,8 +87,17 @@ export async function addSubmission(submission) {
     },
   });
 
-  const existing = await readBin(SUBMISSIONS_BIN_ID, SUBMISSIONS_ACCESS_KEY);
-  await writeBin(SUBMISSIONS_BIN_ID, SUBMISSIONS_ACCESS_KEY, [record, ...existing]);
+  // JSONBin storage (the public "Recently Submitted" list) is a bonus on top
+  // of the email alert, not a requirement — if it isn't configured yet (or
+  // its request fails), that must never make the visitor's submission look
+  // like it failed when the email alert above already went out fine.
+  try {
+    const existing = await readBin(SUBMISSIONS_BIN_ID, SUBMISSIONS_ACCESS_KEY);
+    await writeBin(SUBMISSIONS_BIN_ID, SUBMISSIONS_ACCESS_KEY, [record, ...existing]);
+  } catch {
+    // Not configured / unavailable — the email alert already fired, so the
+    // submission still counts as received.
+  }
   return record;
 }
 
@@ -116,21 +125,37 @@ export async function addReport(report) {
     },
   });
 
-  const existing = await readBin(REPORTS_BIN_ID, REPORTS_ACCESS_KEY);
-  await writeBin(REPORTS_BIN_ID, REPORTS_ACCESS_KEY, [record, ...existing]);
+  try {
+    const existing = await readBin(REPORTS_BIN_ID, REPORTS_ACCESS_KEY);
+    await writeBin(REPORTS_BIN_ID, REPORTS_ACCESS_KEY, [record, ...existing]);
+  } catch {
+    // Not configured / unavailable — the email alert already fired, so the
+    // report still counts as received.
+  }
   return record;
 }
 
 // --- Newsletter signups (Newsletter.jsx on the homepage) ---
 // Uses its own bin so subscriber emails never mix with submissions/reports.
 export async function addNewsletterSignup(email) {
-  const existing = await readBin(NEWSLETTER_BIN_ID, NEWSLETTER_ACCESS_KEY);
-  const alreadyOn = existing.some((entry) => entry.email?.toLowerCase() === email.toLowerCase());
-  if (alreadyOn) return { alreadySubscribed: true };
+  let existing = [];
+  try {
+    existing = await readBin(NEWSLETTER_BIN_ID, NEWSLETTER_ACCESS_KEY);
+    const alreadyOn = existing.some((entry) => entry.email?.toLowerCase() === email.toLowerCase());
+    if (alreadyOn) return { alreadySubscribed: true };
+  } catch {
+    // Not configured / unavailable — fall through and still send the email
+    // alert below rather than failing the signup outright.
+  }
 
   sendEmailAlert({ subject: "New newsletter signup", fields: { Email: email } });
 
   const record = { email, subscribedAt: new Date().toISOString() };
-  await writeBin(NEWSLETTER_BIN_ID, NEWSLETTER_ACCESS_KEY, [record, ...existing]);
+  try {
+    await writeBin(NEWSLETTER_BIN_ID, NEWSLETTER_ACCESS_KEY, [record, ...existing]);
+  } catch {
+    // Not configured / unavailable — the email alert already fired, so the
+    // signup still counts as received.
+  }
   return record;
 }
