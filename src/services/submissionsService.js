@@ -16,6 +16,12 @@
 // Until these are filled in, the Submit Opportunity form, the "Report a
 // problem" button, and the homepage Newsletter box all fail gracefully
 // (they show their own error state instead of pretending to succeed).
+//
+// On top of that, every submission/report/signup also fires an instant email
+// alert (see src/services/emailNotify.js — separate free setup, ~2 minutes)
+// so you don't have to remember to log into JSONBin to check for new ones.
+
+import { sendEmailAlert } from "./emailNotify";
 
 const SUBMISSIONS_BIN_ID = "YOUR_SUBMISSIONS_BIN_ID";
 const SUBMISSIONS_ACCESS_KEY = "YOUR_SUBMISSIONS_ACCESS_KEY";
@@ -57,13 +63,31 @@ export async function getSubmissions() {
 }
 
 export async function addSubmission(submission) {
-  const existing = await readBin(SUBMISSIONS_BIN_ID, SUBMISSIONS_ACCESS_KEY);
   const record = {
     ...submission,
     id: `sub-${Date.now()}`,
     status: "pending", // pending | approved | rejected — you moderate manually
     submittedAt: new Date().toISOString(),
   };
+
+  // Fire the email alert first and independently of the JSONBin write below —
+  // that way, as soon as just the (simpler, one-key) Web3Forms setup is done,
+  // you start getting notified even before finishing the full JSONBin setup.
+  sendEmailAlert({
+    subject: `New opportunity submitted: ${record.title || "Untitled"}`,
+    fields: {
+      Category: record.category,
+      Title: record.title,
+      Organization: record.organization,
+      Country: record.country,
+      Deadline: record.deadline,
+      Link: record.link,
+      Description: record.description,
+      "Submitter email": record.submitterEmail,
+    },
+  });
+
+  const existing = await readBin(SUBMISSIONS_BIN_ID, SUBMISSIONS_ACCESS_KEY);
   await writeBin(SUBMISSIONS_BIN_ID, SUBMISSIONS_ACCESS_KEY, [record, ...existing]);
   return record;
 }
@@ -71,12 +95,28 @@ export async function addSubmission(submission) {
 // --- Reports (visitors flagging a listing as wrong/expired/scam) ---
 
 export async function addReport(report) {
-  const existing = await readBin(REPORTS_BIN_ID, REPORTS_ACCESS_KEY);
   const record = {
     ...report,
     id: `report-${Date.now()}`,
     reportedAt: new Date().toISOString(),
   };
+
+  sendEmailAlert({
+    subject: `Listing reported: ${record.itemTitle || record.itemId || "unknown listing"}`,
+    fields: {
+      Category: record.category,
+      "Listing title": record.itemTitle,
+      "Listing id": record.itemId,
+      Reason: record.reason,
+      Details: record.details,
+      "Reporter email": record.reporterEmail,
+      "Edit/delete it here": record.itemId && record.category
+        ? `https://opporise.vercel.app/opportunity/${record.category}/${record.itemId}`
+        : undefined,
+    },
+  });
+
+  const existing = await readBin(REPORTS_BIN_ID, REPORTS_ACCESS_KEY);
   await writeBin(REPORTS_BIN_ID, REPORTS_ACCESS_KEY, [record, ...existing]);
   return record;
 }
@@ -87,6 +127,8 @@ export async function addNewsletterSignup(email) {
   const existing = await readBin(NEWSLETTER_BIN_ID, NEWSLETTER_ACCESS_KEY);
   const alreadyOn = existing.some((entry) => entry.email?.toLowerCase() === email.toLowerCase());
   if (alreadyOn) return { alreadySubscribed: true };
+
+  sendEmailAlert({ subject: "New newsletter signup", fields: { Email: email } });
 
   const record = { email, subscribedAt: new Date().toISOString() };
   await writeBin(NEWSLETTER_BIN_ID, NEWSLETTER_ACCESS_KEY, [record, ...existing]);

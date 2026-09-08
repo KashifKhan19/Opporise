@@ -66,3 +66,32 @@ developer key:
 and they've pursued legal action against scrapers before — not something to build this project's job
 data on. They also don't offer a public API for pulling listings anymore. Adzuna is the legitimate
 equivalent: many of its results originate from the same employers who also post to Indeed.
+
+## Submit Opportunity, Report a problem, and Newsletter — getting them to actually reach you
+
+Out of the box these three (the Submit Opportunity form, the "Report a problem" button on every listing,
+and the homepage Newsletter box) fail gracefully with their own error message — they don't pretend to
+succeed. Two free setups turn them on:
+
+**1. JSONBin.io — shared storage** (powers the public "Recently Submitted" list and keeps a persistent
+record you can browse). ~5 minutes:
+1. Create a free account at [jsonbin.io](https://jsonbin.io).
+2. Create three bins (starting value `[]` for each): submissions, reports, newsletter signups.
+3. For each bin, generate an Access Key scoped to *that bin only* (not your account master key).
+4. Paste the three bin IDs + access keys into `src/services/submissionsService.js` (top of the file).
+
+**2. Web3Forms — instant email alerts** (so a submission or report lands in your inbox within seconds,
+instead of you having to remember to check JSONBin). ~2 minutes, no account/password:
+1. Go to [web3forms.com](https://web3forms.com/) and enter the email address you want alerts sent to —
+   it emails you an Access Key instantly.
+2. Set `VITE_WEB3FORMS_ACCESS_KEY=<your key>` in Vercel → Project Settings → Environment Variables (and
+   in a local `.env.local` for testing), then redeploy — Vite env vars are baked in at build time.
+
+These two are independent — Web3Forms alerts start working as soon as its one key is set, even before
+you've finished the JSONBin setup. Neither is required for the rest of the site to work.
+
+**On moderation:** nothing a visitor submits or reports goes live automatically. A submission only shows
+up (marked "Pending Review") in the shared JSONBin list and in your email; actually adding it to the real
+`src/data/*.json` files — or editing/removing a listing someone reported — is still a deliberate step you
+(or an assistant working from your data files) take after reviewing it, the same as everything else in
+`src/data/`.
