@@ -358,5 +358,50 @@
     "level": "Graduates and experienced professionals",
     "link": "https://www.mckinsey.com/careers",
     "description": "Official McKinsey careers site for consulting, analyst and specialist recruiting worldwide."
+  },
+  {
+    "id": "deloitte-cyber-fullstack-engineer-350393",
+    "title": "Cyber Full-Stack Software Engineer",
+    "organization": "Deloitte",
+    "category": "jobs",
+    "country": "United States (51 locations)",
+    "funding": "Paid",
+    "salary": "Varies by location",
+    "deadline": "2026-12-31",
+    "featured": false,
+    "verified": true,
+    "level": "Entry to mid-level (1-3+ years experience)",
+    "link": "https://apply.deloitte.com/en_US/careers/InviteToApply?jobId=350393",
+    "description": "Deloitte's Cyber Engineering team is hiring a Full-Stack Software Engineer to help build the technology underpinning its next-generation cybersecurity services, working across frontend and backend systems with modern cloud tools. Posted across 51 US locations; recruiting for this role closes 31 December 2026.",
+    "requirements": [
+      "Bachelor's degree in Computer Science, Engineering, IT, Data Science, Applied Mathematics, Physics, Statistics or a related technical field",
+      "1-3+ years of full-stack development experience (Angular, React or Next.js; JavaScript, TypeScript, HTML5, CSS3)",
+      "1-3+ years of backend experience (Node.js, Python/Django/Flask, or Java/Spring Boot)",
+      "Experience building/consuming REST APIs and working with microservices or serverless architectures",
+      "Experience with relational and at least one NoSQL database, Git, Docker, Agile/Scrum, and CI/CD pipelines",
+      "Willingness to travel up to 20% on average, depending on client and sector"
+    ]
+  },
+  {
+    "id": "hp-software-product-security-engineer-uni4745",
+    "title": "Software Product Security Engineer",
+    "organization": "HP",
+    "category": "jobs",
+    "country": "Spring, Texas, United States",
+    "funding": "Paid",
+    "salary": "Varies by experience",
+    "deadline": "Ongoing",
+    "featured": false,
+    "verified": true,
+    "level": "Entry-level (0-2 years experience)",
+    "link": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Spring-Texas-United-States-of-America/Software-Product-Security-Engineer_UNI4745-1",
+    "description": "HP is hiring an entry-level Software Product Security Engineer in Spring, Texas, to help develop and maintain secure Windows, web and cloud-based applications under the guidance of senior engineers. Open to recent graduates with 0-2 years of experience in Computer Science, Software Engineering or a related discipline.",
+    "requirements": [
+      "Bachelor's or Master's degree in Computer Science, Software Engineering or a related discipline",
+      "0-2 years of software development experience (internships and co-ops count)",
+      "Basic knowledge of C/C++, C#, .NET/.NET Core, or JavaScript/TypeScript",
+      "Understanding of object-oriented programming and the software development lifecycle",
+      "Basic familiarity with Windows security fundamentals (registry, certificates, permissions)"
+    ]
   }
 ]
