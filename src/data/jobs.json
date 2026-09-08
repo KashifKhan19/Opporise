@@ -403,5 +403,442 @@
       "Understanding of object-oriented programming and the software development lifecycle",
       "Basic familiarity with Windows security fundamentals (registry, certificates, permissions)"
     ]
+  },
+  {
+    "id": "clay-county-gis-analyst-jr100840",
+    "title": "GIS Analyst",
+    "organization": "Clay County BCC",
+    "category": "jobs",
+    "country": "Clay County, Florida, United States",
+    "funding": "Paid",
+    "salary": "$30.69 - $35.90 per hour",
+    "deadline": "Ongoing",
+    "featured": false,
+    "verified": true,
+    "level": "Professional/technical",
+    "link": "https://claycountybcc.wd1.myworkdayjobs.com/en-US/External_Careers/job/Clay-County-BCC/GIS-Analyst_JR100840-1",
+    "description": "Clay County is hiring a GIS Analyst to support its Stormwater Utility and MS4 program — maintaining stormwater infrastructure/outfall data, incorporating new-development records, and producing maps, dashboards and reports for the County's Enterprise GIS.",
+    "requirements": [
+      "Experience maintaining geodatabase feature classes, attributes, relationships and metadata",
+      "Ability to review as-built plans and update GIS features for newly constructed infrastructure",
+      "Experience producing maps, dashboards and data products for program operations"
+    ]
+  },
+  {
+    "id": "boozallen-geospatial-analysis-expert-126011",
+    "title": "Geospatial Analysis Expert",
+    "organization": "Booz Allen Hamilton",
+    "category": "jobs",
+    "country": "Fort Gordon, Georgia, United States",
+    "funding": "Paid",
+    "salary": "Varies by experience",
+    "deadline": "Ongoing",
+    "featured": false,
+    "verified": true,
+    "level": "Experienced (active TS/SCI clearance required)",
+    "link": "https://careers.boozallen.com/careers/JobDetail?jobId=126011",
+    "description": "Booz Allen is hiring a Geospatial Analysis Expert to support Army geospatial and remote-sensing needs — using tools like SOCET GXP and iSpy to turn satellite/airborne data into mission-critical intelligence products.",
+    "requirements": [
+      "Experience with geographically derived assessments and spatial data governance",
+      "Experience using geospatial coding languages for custom geoprocessing workflows",
+      "Knowledge of Esri ArcGIS, QGIS, MapBox or GeoServer",
+      "Active TS/SCI clearance; willingness to take a polygraph"
+    ]
+  },
+  {
+    "id": "saic-gis-analyst-2615881",
+    "title": "GIS Analyst",
+    "organization": "SAIC",
+    "category": "jobs",
+    "country": "California, Maryland, United States",
+    "funding": "Paid",
+    "salary": "$80,001 - $120,000 per year",
+    "deadline": "Ongoing",
+    "featured": false,
+    "verified": true,
+    "level": "Mid-level (5+ years experience)",
+    "link": "https://jobs.saic.com/jobs/18141342-gis-analyst",
+    "description": "SAIC is hiring a GIS Analyst to support Navy Environmental, Emergency Response and Air Operations programs in California, MD — developing and validating geospatial data and leading a dispersed analyst team.",
+    "requirements": [
+      "Bachelor's degree and 5+ years of experience (or equivalent experience in lieu of degree)",
+      "Experience with Esri software and converting multiple data types into standardized formats",
+      "Experience performing QA/QC on geospatial data (RBJ files or Python)",
+      "Must be able to obtain a Public Trust clearance"
+    ]
+  },
+  {
+    "id": "hntb-gis-analyst-ii-r31104",
+    "title": "GIS Analyst II",
+    "organization": "HNTB",
+    "category": "jobs",
+    "country": "Nashville, Tennessee, United States",
+    "funding": "Paid",
+    "salary": "Varies by experience",
+    "deadline": "Ongoing",
+    "featured": false,
+    "verified": true,
+    "level": "Intermediate (3+ years, or 7 years in lieu of degree)",
+    "link": "https://hntb.wd5.myworkdayjobs.com/HNTB_Careers/job/Nashville-TN-City-Center/GIS-Analyst-II_R-31104",
+    "description": "HNTB is hiring an intermediate-level GIS Analyst II in Nashville to provide GIS data support — analysis, data conversion/migration and map production — for transportation infrastructure projects.",
+    "requirements": [
+      "Bachelor's degree in Computer Science, Engineering, Geography, Planning or related field and 3 years of related experience using ESRI, Intergraph or Bentley products",
+      "In lieu of degree, 7 years of relevant experience",
+      "Experience with State DOTs, municipalities or transit agencies preferred",
+      "Visa sponsorship is not available for this position"
+    ]
+  },
+  {
+    "id": "tetratech-gis-analyst-modeler-55835",
+    "title": "GIS Analyst / Modeler",
+    "organization": "Tetra Tech",
+    "category": "jobs",
+    "country": "South Kingstown, Rhode Island, United States (remote eligible in Eastern/Central US)",
+    "funding": "Paid",
+    "salary": "Varies by experience",
+    "deadline": "Ongoing",
+    "featured": false,
+    "verified": true,
+    "level": "Professional",
+    "link": "https://tetratech.referrals.selectminds.com/jobs/gis-analyst-modeler-55835",
+    "description": "Tetra Tech's Ocean Science team is hiring a GIS Analyst / Modeler to support environmental modeling and GIS data management across inland, coastal and offshore projects.",
+    "requirements": [
+      "Strong technical background in GIS, data management and environmental modeling",
+      "Experience creating, digitizing, converting and standardizing GIS data from non-spatial sources",
+      "Experience with QA/QC and data cleaning for geospatial, tabular and model data"
+    ]
+  },
+  {
+    "id": "tetratech-cultural-resources-gis-analyst-56022",
+    "title": "Cultural Resources GIS Analyst",
+    "organization": "Tetra Tech",
+    "category": "jobs",
+    "country": "Salisbury, North Carolina, United States (remote, US citizenship required)",
+    "funding": "Paid",
+    "salary": "Varies by experience",
+    "deadline": "Ongoing",
+    "featured": false,
+    "verified": true,
+    "level": "Professional",
+    "link": "https://tetratech.referrals.selectminds.com/jobs/cultural-resources-gis-analyst-56022",
+    "description": "Tetra Tech is hiring a remote Cultural Resources GIS Analyst to plan, develop and maintain GIS data for cultural-resource projects, including field data collection tools and SHPO data submittals. Requires US citizenship due to the clients served.",
+    "requirements": [
+      "Working knowledge of relational databases and field-data collection tools",
+      "Experience preparing maps, data packages and submittals for agencies/SHPOs",
+      "US citizenship required"
+    ]
+  },
+  {
+    "id": "tetratech-gis-specialist-56043",
+    "title": "Geographic Information Systems (GIS) Specialist",
+    "organization": "Tetra Tech",
+    "category": "jobs",
+    "country": "Duluth, Georgia / Chantilly, Virginia, United States",
+    "funding": "Paid",
+    "salary": "Varies by experience",
+    "deadline": "Ongoing",
+    "featured": false,
+    "verified": true,
+    "level": "Professional",
+    "link": "https://tetratech.referrals.selectminds.com/jobs/geographic-information-systems-gis-specialist-56043",
+    "description": "Tetra Tech is hiring a GIS Specialist for its Duluth, GA or Chantilly, VA office to support geospatial and environmental data management, mapping, and web-based mapping application development on disaster-management and environmental planning projects.",
+    "requirements": [
+      "Experience with map/figure creation, data analysis and reporting",
+      "Experience with mobile data collection setup and workflow automation",
+      "Willingness to occasionally support field work, which may require overnight travel"
+    ]
+  },
+  {
+    "id": "usc-geospatial-analyst-sta00570",
+    "title": "Geospatial Analyst",
+    "organization": "University of South Carolina",
+    "category": "jobs",
+    "country": "Columbia, South Carolina, United States",
+    "funding": "Paid",
+    "salary": "$52,526 - $65,658 per year",
+    "deadline": "2026-09-12",
+    "featured": false,
+    "verified": true,
+    "level": "Professional",
+    "link": "https://uscjobs.sc.edu/postings/210633",
+    "description": "The University of South Carolina's Division of Administration and Finance is hiring a Geospatial Analyst (business title) / GIS Analyst (market title) to support facilities planning and programming for the Columbia campus.",
+    "requirements": [
+      "Applications accepted through 12 September 2026",
+      "Full-time, 12-month position with standard business-hours schedule"
+    ]
+  },
+  {
+    "id": "txdot-gis-analyst-2602118",
+    "title": "GIS Analyst I, II, III or IV",
+    "organization": "Texas Department of Transportation (TxDOT)",
+    "category": "jobs",
+    "country": "Austin, Texas, United States",
+    "funding": "Paid",
+    "salary": "$50,000 - $95,000 per year, depending on level",
+    "deadline": "Ongoing",
+    "featured": false,
+    "verified": true,
+    "level": "Entry-level to advanced, depending on position",
+    "link": "https://fa009.taleo.net/careersection/ex/jobdetail.ftl?job=2602118",
+    "description": "TxDOT's GIS team — the largest GIS shop in Texas state government — is hiring GIS Analysts at levels I through IV in Austin to edit the state's roadway network, build maps, and develop custom GIS tools and applications.",
+    "requirements": [
+      "Interest in learning ArcGIS Pro, ArcGIS Online/Portal, Python, SQL, JavaScript and FME",
+      "Entry-level positions work under the supervision of a GIS technical lead",
+      "Onsite position; approximately 5% travel"
+    ]
+  },
+  {
+    "id": "celestar-senior-geospatial-research-analyst-4611",
+    "title": "Senior Geospatial Research Analyst/Production Manager",
+    "organization": "Celestar Corporation",
+    "category": "jobs",
+    "country": "Doral, Florida, United States (remote optional)",
+    "funding": "Paid",
+    "salary": "Varies by experience",
+    "deadline": "Ongoing",
+    "featured": false,
+    "verified": true,
+    "level": "Senior (7+ years, or master's degree preferred)",
+    "link": "https://phe.tbe.taleo.net/phe02/ats/careers/v2/viewRequisition?org=CELESTAR&cws=49&rid=4611",
+    "description": "Celestar is hiring a Senior Geospatial Research Analyst/Production Manager to support US SOUTHERN COMMAND (SOUTHCOM) J2 research analysis — leading geospatial analytics, all-source intelligence methodology, and data stewardship.",
+    "requirements": [
+      "Bachelor's degree (master's preferred) in Geography, Geospatial Science, GIS, Remote Sensing or a related field, or 7+ years of relevant experience",
+      "Working knowledge of Esri ArcGIS Enterprise systems and data-steward tools",
+      "Active TS/SCI clearance required"
+    ]
+  },
+  {
+    "id": "merrick-gis-analyst-8431",
+    "title": "GIS Analyst",
+    "organization": "Merrick & Company",
+    "category": "jobs",
+    "country": "Greenwood Village, Colorado, United States",
+    "funding": "Paid",
+    "salary": "$29.66 - $38.41 per hour",
+    "deadline": "2026-10-02",
+    "featured": false,
+    "verified": true,
+    "level": "Mid-level (5+ years experience)",
+    "link": "https://careers.merrick.com/careers-home/jobs/8431/job",
+    "description": "Merrick & Company is hiring a GIS Analyst (hybrid or remote) to develop, manage and visualize geospatial data supporting infrastructure, utilities, aviation, federal and municipal projects.",
+    "requirements": [
+      "5+ years of experience; Associate's or Bachelor's degree in GIS, Geography, Geomatics, Computer Science, Engineering or related field (or equivalent experience)",
+      "ESRI software suite including ArcGIS Pro and ArcGIS Online",
+      "Geodatabase design, spatial analysis, and CAD/GIS/BIM integration experience"
+    ]
+  },
+  {
+    "id": "rcp-gis-analyst",
+    "title": "GIS Analyst",
+    "organization": "RCP Inc.",
+    "category": "jobs",
+    "country": "United States",
+    "funding": "Paid",
+    "salary": "Varies by experience",
+    "deadline": "Ongoing",
+    "featured": false,
+    "verified": true,
+    "level": "Mid-level (3-5 years experience)",
+    "link": "https://rcp.com/who-we-are/careers/gis-analyst/",
+    "description": "RCP's Integrity Management team is hiring a GIS Analyst to support high-consequence-area identification, risk assessments, and NPMS/RRC submittals for pipeline operators.",
+    "requirements": [
+      "Bachelor's degree in Geography, Geology, Engineering or a related technical field",
+      "3-5 years of GIS experience, including ESRI/ArcGIS and GIS databases",
+      "GIS experience working with pipelines or other linear assets preferred"
+    ]
+  },
+  {
+    "id": "pasadena-senior-gis-analyst-27-032",
+    "title": "Senior GIS Analyst",
+    "organization": "City of Pasadena",
+    "category": "jobs",
+    "country": "Pasadena, California, United States",
+    "funding": "Paid",
+    "salary": "$106,688 - $133,360 per year",
+    "deadline": "Ongoing",
+    "featured": false,
+    "verified": true,
+    "level": "Professional",
+    "link": "https://www.governmentjobs.com/careers/pasadena/jobs/5461824/senior-gis-analyst",
+    "description": "The City of Pasadena's IT Department is hiring a Senior GIS Analyst to design, develop and maintain the city's Geographic Information System. Recruitment is open-continuous, with first consideration for applicants by 10 September 2026.",
+    "requirements": [
+      "Experience with ArcGIS Desktop/Pro, SQL, Python, and Esri enterprise geodatabase management",
+      "Experience with Web GIS technologies (ArcGIS Online/Enterprise, Experience Builder, Dashboards, Survey123)"
+    ]
+  },
+  {
+    "id": "westminster-gis-analyst-temporary-26-00215",
+    "title": "GIS Analyst/Senior GIS Analyst - Temporary",
+    "organization": "City of Westminster, Colorado",
+    "category": "jobs",
+    "country": "Westminster, Colorado, United States",
+    "funding": "Paid",
+    "salary": "$86,569.60 - $119,163.20 per year",
+    "deadline": "2026-09-14",
+    "featured": false,
+    "verified": true,
+    "level": "Professional (temporary, up to 18 months)",
+    "link": "https://www.governmentjobs.com/careers/westminsterco/jobs/5462035/gis-analyst-senior-gis-analyst-temporary",
+    "description": "The City of Westminster is hiring a temporary (up to 18 months), full-time benefited GIS Analyst/Senior GIS Analyst to support GIS operation, maintenance, data management, visualization and analysis for Public Works and Utilities.",
+    "requirements": [
+      "Experience with GIS operation, maintenance and integrated information systems",
+      "Multilingual stipend program available for conversationally fluent employees"
+    ]
+  },
+  {
+    "id": "accenture-federal-gis-developer",
+    "title": "GIS Developer",
+    "organization": "Accenture Federal Services",
+    "category": "jobs",
+    "country": "Washington, D.C., United States",
+    "funding": "Paid",
+    "salary": "Varies by experience",
+    "deadline": "Ongoing",
+    "featured": false,
+    "verified": true,
+    "level": "Professional (US citizenship required)",
+    "link": "https://job-boards.greenhouse.io/accenturefederalservices/jobs/4708962006",
+    "description": "Accenture Federal Services is hiring a GIS Developer in Washington, DC to build ArcGIS Online dashboards and web-based GIS applications supporting FirstNet Authority nationwide coverage planning.",
+    "requirements": [
+      "Experience with ArcGIS API for JavaScript, Leaflet, Mapbox or OpenLayers",
+      "Experience importing/exporting large ArcGIS datasets and metadata",
+      "Must be a U.S. citizen with the ability to obtain required clearance"
+    ]
+  },
+  {
+    "id": "jacobs-transportation-engineer-planner-44069",
+    "title": "Transportation Engineer / Planner",
+    "organization": "Jacobs",
+    "category": "jobs",
+    "country": "Reston, Virginia, United States",
+    "funding": "Paid",
+    "salary": "Varies by experience",
+    "deadline": "Ongoing",
+    "featured": false,
+    "verified": true,
+    "level": "Professional",
+    "link": "https://careers.jacobs.com/en_US/careers/JobDetail/Transportation-Engineer-Planner/44069",
+    "description": "Jacobs' Advanced Mobility Systems group is hiring a Transportation Engineer/Planner in Reston, VA to support transportation planning and project development studies for VDOT, local governments and regional agencies.",
+    "requirements": [
+      "Understanding of transportation planning, traffic analysis and multimodal mobility",
+      "Experience with VISSIM, Synchro, HCS or GIS software",
+      "Hybrid office setup"
+    ]
+  },
+  {
+    "id": "nv5-gis-analyst-photogrammetrist",
+    "title": "GIS Analyst – Photogrammetrist",
+    "organization": "NV5",
+    "category": "jobs",
+    "country": "Dulles, Virginia, United States",
+    "funding": "Paid",
+    "salary": "Varies by experience",
+    "deadline": "Ongoing",
+    "featured": false,
+    "verified": true,
+    "level": "Professional",
+    "link": "https://careers-nv5.icims.com/jobs/12049/job",
+    "description": "NV5 is hiring a GIS Analyst – Photogrammetrist in Dulles, VA to support geospatial and photogrammetric mapping work across NV5's infrastructure, government and commercial project portfolio.",
+    "requirements": [
+      "Background in photogrammetry, GIS or remote sensing",
+      "See the official listing for the complete requirements and application details"
+    ]
+  },
+  {
+    "id": "virginia-state-police-intelligence-analyst-supervisor-dsp03495",
+    "title": "Intelligence Analyst Supervisor",
+    "organization": "Virginia State Police",
+    "category": "jobs",
+    "country": "Fairfax County, Virginia, United States",
+    "funding": "Paid",
+    "salary": "$92,200 - $110,700",
+    "deadline": "2026-09-08",
+    "featured": false,
+    "verified": true,
+    "level": "Supervisory",
+    "link": "https://www.jobs.virginia.gov/jobs/intelligence-analyst-supervisor-fairfax-county-virginia-united-states",
+    "description": "The Virginia State Police is hiring an Intelligence Analyst Supervisor for its Virginia Fusion Center in Fairfax — overseeing intelligence production, training analysts, and liaising with the Northern Virginia Regional Intelligence Center.",
+    "requirements": [
+      "Experience supporting law enforcement investigations and strategic/tactical intelligence products",
+      "Experience training and overseeing analysts"
+    ]
+  },
+  {
+    "id": "peraton-data-analyst-geospatial-visualization-168414",
+    "title": "Data Analyst (Geospatial/Visualization)",
+    "organization": "Peraton",
+    "category": "jobs",
+    "country": "Annapolis Junction (Fort Meade), Maryland, United States",
+    "funding": "Paid",
+    "salary": "Varies by experience",
+    "deadline": "Ongoing",
+    "featured": false,
+    "verified": true,
+    "level": "Senior (3-8+ years depending on degree; active TS/SCI required)",
+    "link": "https://www.careers.peraton.com/jobs/data-analyst-geospatial-visualization-annapolis-junction-maryland-168414-jobs--information-technology--",
+    "description": "Peraton is hiring a Data Analyst (Geospatial/Visualization) to support USPACOM mapping/assessments and data analytics, producing geospatial visualizations of C4/Cyber terrain across the USINDOPACOM area of responsibility.",
+    "requirements": [
+      "Proficiency in GIS tools (ArcGIS, QGIS) and network visualization tools (Palantir, Maltego or equivalent)",
+      "Familiarity with military mapping standards and operational overlays",
+      "U.S. citizenship and an active TS clearance (with ability to obtain SCI) required"
+    ]
+  },
+  {
+    "id": "baesystems-senior-imagery-oob-analyst-125382br",
+    "title": "Senior Imagery / Order of Battle Analyst – AI/ML Mission Support",
+    "organization": "BAE Systems",
+    "category": "jobs",
+    "country": "Falls Church, Virginia, United States",
+    "funding": "Paid",
+    "salary": "Varies by experience",
+    "deadline": "Ongoing",
+    "featured": false,
+    "verified": true,
+    "level": "Senior (security clearance required)",
+    "link": "https://jobs.baesystems.com/global/en/job/125382BR/Senior-Imagery-Order-of-Battle-Analyst-AI-ML-Mission-Support",
+    "description": "BAE Systems is hiring a Senior Imagery / Order of Battle Analyst in Falls Church, VA to support AI/ML-enabled imagery and order-of-battle analysis for a national security mission.",
+    "requirements": [
+      "Imagery intelligence and order-of-battle analysis experience",
+      "U.S. Security Clearance required (U.S. citizenship required per ITAR) — see the official listing for the specific clearance level"
+    ]
+  },
+  {
+    "id": "sam-gis-technician-7974",
+    "title": "GIS Technician",
+    "organization": "SAM, LLC (Surveying And Mapping)",
+    "category": "jobs",
+    "country": "Merriam, Kansas, United States",
+    "funding": "Paid",
+    "salary": "Varies by experience",
+    "deadline": "Ongoing",
+    "featured": false,
+    "verified": true,
+    "level": "Entry-level (0-3 years experience)",
+    "link": "https://careers.sam.biz/jobs/7974/job",
+    "description": "SAM, LLC is hiring a GIS Technician in Merriam, KS to incorporate as-built drawings, construction plans and survey records into GIS, and to maintain GIS layers for parcels, streets, right-of-way and zoning.",
+    "requirements": [
+      "Bachelor's degree in Geography, GIS, Computer Science or a similar field",
+      "0-3 years of experience as a GIS Technician",
+      "Understanding of computer programming, data analysis and cartographic standards"
+    ]
+  },
+  {
+    "id": "invenergy-senior-geospatial-analyst-r11048",
+    "title": "Senior Geospatial Analyst",
+    "organization": "Invenergy",
+    "category": "jobs",
+    "country": "Chicago, Illinois, United States",
+    "funding": "Paid",
+    "salary": "Varies by experience",
+    "deadline": "Ongoing",
+    "featured": false,
+    "verified": true,
+    "level": "Senior",
+    "link": "https://invenergyllc.wd1.myworkdayjobs.com/en-US/invenergycareers/job/Chicago-IL/Senior-Geospatial-Analyst_R11048-1",
+    "description": "Invenergy, North America's largest privately held power infrastructure developer, is hiring a Senior Geospatial Analyst in Chicago to support geothermal project development — routing, siting and permitting analyses.",
+    "requirements": [
+      "Strong GIS and analytical capabilities (ArcGIS and related tools)",
+      "Ability to analyze environmental, geophysical and spatial datasets",
+      "On-site position at Invenergy's downtown Chicago office"
+    ]
   }
 ]

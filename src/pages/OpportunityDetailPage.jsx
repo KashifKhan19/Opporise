@@ -23,6 +23,7 @@ import fellowships from "../data/fellowships.json";
 import resources from "../data/resources.json";
 import CurrencyConverter from "../components/common/CurrencyConverter";
 import ShareButtons from "../components/common/ShareButtons";
+import WhatsAppCtaCard from "../components/common/WhatsAppCtaCard";
 import AdSlot from "../components/ads/AdSlot";
 import OpportunityGrid from "../components/common/OpportunityGrid";
 import { AD_SLOTS } from "../config/ads";
@@ -405,6 +406,8 @@ export default function OpportunityDetailPage() {
 
                             <ReportButton itemId={item.id} itemTitle={item.title} category={categoryKey} />
                         </div>
+
+                        <WhatsAppCtaCard />
 
                         <CurrencyConverter />
 
