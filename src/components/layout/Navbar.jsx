@@ -9,6 +9,7 @@ const navLinks = [
   { title: "Jobs", path: "/jobs" },
   { title: "Events", path: "/events" },
   { title: "Fellowships", path: "/fellowships" },
+  { title: "Govt Jobs", path: "/government-jobs" },
   { title: "Resources", path: "/resources" },
 ];
 
@@ -27,8 +28,10 @@ export default function Navbar() {
           </div>
         </Link>
 
-        {/* Desktop Navigation */}
-        <nav className="hidden items-center gap-8 lg:flex">
+        {/* Desktop Navigation — switches in at xl (not lg) now that there are
+            8 items; lg was crowding the logo and nav together around
+            1024-1200px once "Govt Jobs" was added. */}
+        <nav className="hidden items-center gap-6 whitespace-nowrap xl:flex">
           {navLinks.map((item) => (
             <NavLink
               key={item.title}
@@ -50,14 +53,14 @@ export default function Navbar() {
             Submit Opportunity
           </Link>
 
-          <button type="button" aria-label="Toggle navigation menu" aria-expanded={isMenuOpen} onClick={() => setIsMenuOpen((open) => !open)} className="rounded-xl border border-slate-200 p-3 transition hover:bg-slate-100 lg:hidden">
+          <button type="button" aria-label="Toggle navigation menu" aria-expanded={isMenuOpen} onClick={() => setIsMenuOpen((open) => !open)} className="rounded-xl border border-slate-200 p-3 transition hover:bg-slate-100 xl:hidden">
             {isMenuOpen ? <X size={20} /> : <Menu size={20} />}
           </button>
         </div>
       </div>
 
       {isMenuOpen && (
-        <nav className="border-t border-slate-100 bg-white px-6 py-5 shadow-lg lg:hidden">
+        <nav className="border-t border-slate-100 bg-white px-6 py-5 shadow-lg xl:hidden">
           <div className="mx-auto flex max-w-7xl flex-col gap-1">
             {navLinks.map((item) => (
               <NavLink key={item.title} to={item.path} onClick={() => setIsMenuOpen(false)} className={({ isActive }) => `rounded-xl px-4 py-3 font-semibold transition ${isActive ? "bg-blue-50 text-blue-700" : "text-slate-700 hover:bg-slate-50"}`}>

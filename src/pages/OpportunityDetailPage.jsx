@@ -21,6 +21,7 @@ import admissions from "../data/admissions.json";
 import events from "../data/events.json";
 import fellowships from "../data/fellowships.json";
 import resources from "../data/resources.json";
+import governmentJobs from "../data/government-jobs.json";
 import CurrencyConverter from "../components/common/CurrencyConverter";
 import ShareButtons from "../components/common/ShareButtons";
 import WhatsAppCtaCard from "../components/common/WhatsAppCtaCard";
@@ -31,7 +32,7 @@ import SEO, { SITE_URL } from "../components/seo/SEO";
 import { getDeadlineStatus } from "../utils/dateUtils";
 import { addReport } from "../services/submissionsService";
 
-const dataMap = { scholarships, jobs, internships, admissions, events, fellowships, resources };
+const dataMap = { scholarships, jobs, internships, admissions, events, fellowships, resources, "government-jobs": governmentJobs };
 
 const FALLBACK_IMAGES = {
     scholarships: "https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&q=80&w=1200",
@@ -41,6 +42,7 @@ const FALLBACK_IMAGES = {
     events: "https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&q=80&w=1200",
     fellowships: "https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&q=80&w=1200",
     resources: "https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&q=80&w=1200",
+    "government-jobs": "https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&q=80&w=1200",
 };
 
 function ReportButton({ itemId, itemTitle, category }) {
@@ -111,12 +113,22 @@ function ReportButton({ itemId, itemTitle, category }) {
     );
 }
 
+// Turns a category slug into a display label — a plain charAt(0).toUpperCase()
+// works for single-word slugs but mangles hyphenated ones like
+// "government-jobs" into "Government-jobs", so title-case every word instead.
+function formatCategoryLabel(categoryKey) {
+    return categoryKey
+        .split("-")
+        .map((word) => word.charAt(0).toUpperCase() + word.slice(1))
+        .join(" ");
+}
+
 // BreadcrumbList helps Google understand the site's hierarchy (Home > category
 // > listing) and can make search results show a breadcrumb trail instead of a
 // raw URL — a small but real click-through-rate lever, and it's the kind of
 // structured internal-linking signal that helps crawlers prioritize deep pages.
 function buildBreadcrumbJsonLd(item, categoryKey) {
-    const categoryLabel = categoryKey.charAt(0).toUpperCase() + categoryKey.slice(1);
+    const categoryLabel = formatCategoryLabel(categoryKey);
     return {
         "@type": "BreadcrumbList",
         itemListElement: [
@@ -246,11 +258,11 @@ export default function OpportunityDetailPage() {
                         to={`/${categoryKey}`}
                         className="flex w-fit items-center gap-2 text-blue-400 hover:text-blue-300 text-sm font-medium mb-6 transition"
                     >
-                        <ArrowLeft size={16} /> Back to {categoryKey.charAt(0).toUpperCase() + categoryKey.slice(1)}
+                        <ArrowLeft size={16} /> Back to {formatCategoryLabel(categoryKey)}
                     </Link>
 
-                    <span className="inline-block mb-3 rounded-full border border-blue-400/40 bg-blue-500/20 px-3 py-1 text-sm font-semibold capitalize text-blue-100">
-                        {item.category || categoryKey}
+                    <span className="inline-block mb-3 rounded-full border border-blue-400/40 bg-blue-500/20 px-3 py-1 text-sm font-semibold text-blue-100">
+                        {formatCategoryLabel(item.category || categoryKey)}
                     </span>
 
                     <h1 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-white mb-4">{item.title}</h1>
@@ -366,7 +378,7 @@ export default function OpportunityDetailPage() {
                             <div className="space-y-4 text-sm mb-6">
                                 <div className="flex justify-between gap-4 py-2 border-b border-slate-100">
                                     <span className="shrink-0 text-slate-500">Category</span>
-                                    <span className="font-semibold capitalize text-right">{categoryKey}</span>
+                                    <span className="font-semibold text-right">{formatCategoryLabel(categoryKey)}</span>
                                 </div>
                                 {item.level && (
                                     <div className="flex justify-between gap-4 py-2 border-b border-slate-100">
@@ -421,7 +433,7 @@ export default function OpportunityDetailPage() {
                     <div className="flex items-center justify-between gap-4 mb-6">
                         <div>
                             <h2 className="font-bold text-slate-900 text-xl sm:text-2xl">
-                                More {categoryKey.charAt(0).toUpperCase() + categoryKey.slice(1)} You Might Like
+                                More {formatCategoryLabel(categoryKey)} You Might Like
                             </h2>
                             <p className="text-slate-600 text-sm mt-1">Other open listings in the same category, picked for you.</p>
                         </div>

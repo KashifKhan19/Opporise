@@ -1,0 +1,466 @@
+[
+  {
+    "id": "usa-opm-usajobs",
+    "title": "USA: U.S. Office of Personnel Management (OPM) — USAJOBS",
+    "organization": "U.S. Office of Personnel Management (OPM)",
+    "category": "government-jobs",
+    "country": "United States",
+    "funding": "Free — official U.S. government hiring portal",
+    "deadline": "Ongoing",
+    "featured": true,
+    "verified": true,
+    "level": "U.S. citizens for most roles; some positions open to non-citizens — eligibility is listed on each vacancy",
+    "thumbnail": "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&q=80&w=1000",
+    "link": "https://www.usajobs.gov/",
+    "description": "OPM is the U.S. federal government's central human-resources agency, and USAJOBS.gov is its official site listing every open position across federal agencies — the closest U.S. equivalent to Pakistan's FPSC. Each of the 50 states also runs its own State Civil Service Commission (e.g. the California State Personnel Board) for state-government hiring.",
+    "benefits": [
+      "Single official portal for roughly 450,000 federal job postings a year across all agencies",
+      "Free federal résumé builder tailored to how U.S. government hiring works",
+      "Filters by agency, pay grade, location and security-clearance requirement"
+    ],
+    "requirements": [
+      "U.S. citizenship for most competitive federal positions (some exceptions apply)",
+      "Meeting the specific grade/qualification requirements listed on each vacancy"
+    ],
+    "documents": [
+      "USAJOBS federal-format résumé",
+      "Proof of citizenship/eligibility to work",
+      "Any occupation-specific certifications or transcripts requested"
+    ]
+  },
+  {
+    "id": "uk-civil-service-careers",
+    "title": "UK: Civil Service Commission & Civil Service Careers",
+    "organization": "Civil Service Commission (UK) / Civil Service Careers",
+    "category": "government-jobs",
+    "country": "United Kingdom",
+    "funding": "Free — official UK government hiring portal",
+    "deadline": "Ongoing",
+    "featured": true,
+    "verified": true,
+    "level": "Open to UK nationals; some Commonwealth, EU-settled-status and dual-national candidates also eligible depending on the role",
+    "thumbnail": "https://images.unsplash.com/photo-1467269204594-9661b134dd2b?auto=format&fit=crop&q=80&w=1000",
+    "link": "https://www.civil-service-careers.gov.uk/",
+    "description": "The Civil Service Commission safeguards the principle that UK civil service recruitment is based on merit through fair and open competition, while Civil Service Careers (gov.uk) is where the roles it oversees are actually advertised and applied for, spanning departments across Whitehall and beyond.",
+    "benefits": [
+      "Every vacancy assessed against the same merit-based recruitment principles",
+      "Roles across dozens of government departments in one place",
+      "Clear guidance on the application, Success Profile and interview process"
+    ],
+    "requirements": [
+      "UK nationality (or an eligible category — EU, Commonwealth, or Swiss nationals in some cases)",
+      "Meeting the security-clearance level (if any) required for the specific role"
+    ],
+    "documents": [
+      "CV / application form via Civil Service Jobs",
+      "Proof of nationality/right to work in the UK",
+      "References covering recent employment"
+    ]
+  },
+  {
+    "id": "germany-interamt-public-service",
+    "title": "Germany: interamt.de — Federal, State & Local Public Service Portal",
+    "organization": "German Federal, State (Länder) & Municipal Public Administrations",
+    "category": "government-jobs",
+    "country": "Germany",
+    "funding": "Free — official public-sector hiring portal",
+    "deadline": "Ongoing",
+    "featured": false,
+    "verified": true,
+    "level": "Open to EU/EEA nationals for most roles; some (especially Beamte/civil-servant status) roles are restricted to German or EU citizens",
+    "thumbnail": "https://images.unsplash.com/photo-1584515933487-779824d29309?auto=format&fit=crop&q=80&w=1000",
+    "link": "https://www.interamt.de/",
+    "description": "Germany has no single national FPSC-style commission — each federal ministry, each of the 16 Länder (states) and most municipalities recruits independently — but interamt.de is the shared public-service career portal that aggregates postings from all of them, alongside karriere.bund.de for specifically federal roles.",
+    "benefits": [
+      "Aggregates vacancies from federal, state and municipal employers in one search",
+      "Covers everyone from entry-level administrative roles to specialist and management posts",
+      "karriere.bund.de complements it specifically for federal-government positions"
+    ],
+    "requirements": [
+      "EU/EEA citizenship for most roles; German or EU citizenship for civil-servant (Beamte) status roles",
+      "Recognized qualifications for the specific post (German-language proficiency is usually required)"
+    ],
+    "documents": [
+      "Tabular CV (Lebenslauf) and cover letter (Anschreiben) in German",
+      "Certified copies of degree/qualification certificates",
+      "References (Arbeitszeugnisse) from previous employers"
+    ]
+  },
+  {
+    "id": "uae-fahr-federal-jobs",
+    "title": "UAE: Federal Authority for Government Human Resources (FAHR)",
+    "organization": "Federal Authority for Government Human Resources (FAHR)",
+    "category": "government-jobs",
+    "country": "United Arab Emirates",
+    "funding": "Free — official UAE federal government HR portal",
+    "deadline": "Ongoing",
+    "featured": true,
+    "verified": true,
+    "level": "Primarily UAE nationals; some technical/specialist roles are open to expatriates depending on the entity",
+    "thumbnail": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&q=80&w=1000",
+    "link": "https://www.fahr.gov.ae/en/home/",
+    "description": "FAHR manages human-resources policy and recruitment for UAE federal government ministries and authorities, and lists federal vacancies through its official portal and mobile app — the UAE's closest counterpart to a national public service commission. Individual emirates (Dubai, Abu Dhabi) also run their own local-government recruitment channels.",
+    "benefits": [
+      "Central federal HR authority covering ministries and federal entities",
+      "Mobile app for browsing and tracking applications",
+      "Also runs Emiratisation and graduate-training initiatives (e.g. Future Step)"
+    ],
+    "requirements": [
+      "UAE nationality for most federal government posts (Emiratisation priority)",
+      "Relevant qualifications and, for some roles, prior public-sector or specialist experience"
+    ],
+    "documents": [
+      "Updated CV/resume",
+      "Emirates ID and passport copy",
+      "Educational certificates (attested, where required)"
+    ]
+  },
+  {
+    "id": "china-national-civil-service-exam",
+    "title": "China: National Civil Service Administration — Guokao",
+    "organization": "National Civil Service Administration (国家公务员局)",
+    "category": "government-jobs",
+    "country": "China",
+    "funding": "Free to register — paid examination fee applies",
+    "deadline": "Ongoing",
+    "featured": false,
+    "verified": true,
+    "level": "Chinese citizens meeting the age, education and eligibility criteria set for each round",
+    "thumbnail": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&q=80&w=1000",
+    "link": "http://bm.scs.gov.cn/",
+    "description": "China's national civil service exam — known as the Guokao — is organized annually by the National Civil Service Administration under the Ministry of Human Resources and Social Security, with millions of applicants competing for central-government positions each year. Each province also runs its own provincial civil service exam through its local personnel department.",
+    "benefits": [
+      "Single national exam cycle covering tens of thousands of central-government posts a year",
+      "Transparent, merit-based written exam plus interview structure",
+      "Published eligibility, exam dates and position tables released each cycle"
+    ],
+    "requirements": [
+      "Chinese citizenship",
+      "Meeting the age (commonly under 35, extended for some categories), education and other criteria published for each recruitment cycle"
+    ],
+    "documents": [
+      "National ID card",
+      "Educational degree certificates",
+      "Admission ticket printed after successful registration"
+    ]
+  },
+  {
+    "id": "france-fonction-publique",
+    "title": "France: Portail de la Fonction Publique (DGAFP)",
+    "organization": "Direction générale de l'administration et de la fonction publique (DGAFP)",
+    "category": "government-jobs",
+    "country": "France",
+    "funding": "Free — official French government recruitment portal",
+    "deadline": "Ongoing",
+    "featured": false,
+    "verified": true,
+    "level": "Open to French and EU/EEA nationals for most roles; some posts restricted to French nationals",
+    "thumbnail": "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&q=80&w=1000",
+    "link": "https://www.fonction-publique.gouv.fr/",
+    "description": "France's public sector recruits through competitive exams (concours) across its three branches — state, territorial and hospital — coordinated at policy level by the DGAFP, with vacancies searchable via the Place de l'emploi public portal. It functions as France's national public-service commission structure.",
+    "benefits": [
+      "Covers all three French public-service branches (state, local/territorial, hospital)",
+      "Concours-based system judged on standardized written and oral exams",
+      "Central portal to search vacancies across every branch"
+    ],
+    "requirements": [
+      "French or EU/EEA nationality (French nationality required for some sovereign roles)",
+      "Passing the relevant concours (competitive examination) for the target grade"
+    ],
+    "documents": [
+      "CV and cover letter (lettre de motivation)",
+      "Diplomas/qualification certificates",
+      "Concours registration confirmation"
+    ]
+  },
+  {
+    "id": "italy-inpa-recruitment-portal",
+    "title": "Italy: inPA — National Public Administration Recruitment Portal",
+    "organization": "Dipartimento della Funzione Pubblica (Department of Public Administration)",
+    "category": "government-jobs",
+    "country": "Italy",
+    "funding": "Free — official Italian government recruitment portal",
+    "deadline": "Ongoing",
+    "featured": false,
+    "verified": true,
+    "level": "Open to Italian and EU nationals for most roles; some posts restricted to Italian nationals",
+    "thumbnail": "https://images.unsplash.com/photo-1467269204594-9661b134dd2b?auto=format&fit=crop&q=80&w=1000",
+    "link": "https://www.inpa.gov.it/",
+    "description": "inPA is Italy's unified digital recruitment portal, launched by the Department of Public Administration to centralize competitive public-sector exams (concorsi pubblici) that were previously scattered across hundreds of individual agency websites.",
+    "benefits": [
+      "One login (via SPID/CIE) to track applications to every concorso on the platform",
+      "Centralizes postings from ministries, regions, agencies and public bodies",
+      "Available as a mobile app since 2024"
+    ],
+    "requirements": [
+      "Italian or EU citizenship for most roles",
+      "Passing the specific concorso (competitive exam) for the target position"
+    ],
+    "documents": [
+      "SPID or CIE digital identity for registration",
+      "CV and qualification certificates",
+      "Concorso-specific documents listed in each bando (vacancy announcement)"
+    ]
+  },
+  {
+    "id": "russia-federal-civil-service",
+    "title": "Russia: Federal Civil Service Portal (Gossluzhba)",
+    "organization": "Russian Federal Civil Service (Государственная служба)",
+    "category": "government-jobs",
+    "country": "Russia",
+    "funding": "Free — official Russian government civil-service information portal",
+    "deadline": "Ongoing",
+    "featured": false,
+    "verified": true,
+    "level": "Russian citizens meeting the qualification requirements for the specific post",
+    "thumbnail": "https://images.unsplash.com/photo-1584515933487-779824d29309?auto=format&fit=crop&q=80&w=1000",
+    "link": "https://gossluzhba.gov.ru/",
+    "description": "Gossluzhba.gov.ru is Russia's official information portal on federal civil service — covering vacancies, personnel-reserve programmes and the framework for public-sector employment across federal government bodies.",
+    "benefits": [
+      "Official government-run reference point for federal civil-service structure and vacancies",
+      "Links through to individual ministries' and agencies' own vacancy listings",
+      "Information on the federal cadre/personnel-reserve programme"
+    ],
+    "requirements": [
+      "Russian citizenship",
+      "Meeting the education and experience requirements set for the specific grade/post"
+    ],
+    "documents": [
+      "Russian passport",
+      "Educational certificates",
+      "CV/employment history"
+    ]
+  },
+  {
+    "id": "canada-public-service-commission",
+    "title": "Canada: Public Service Commission of Canada — GC Jobs",
+    "organization": "Public Service Commission of Canada (PSC)",
+    "category": "government-jobs",
+    "country": "Canada",
+    "funding": "Free — official Government of Canada hiring portal",
+    "deadline": "Ongoing",
+    "featured": true,
+    "verified": true,
+    "level": "Canadian citizens and permanent residents for most roles; some positions open to any qualified candidate",
+    "thumbnail": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&q=80&w=1000",
+    "link": "https://www.jobs.gc.ca/",
+    "description": "The Public Service Commission of Canada safeguards merit-based, non-partisan hiring for the federal public service, and GC Jobs is the single portal where every federal department posts its openings — Canada's national counterpart to a public service commission. Most provinces (e.g. Ontario, British Columbia) also run their own separate provincial public service hiring systems.",
+    "benefits": [
+      "Single national portal for federal vacancies across all departments",
+      "Federal Student Work Experience Program recruits thousands of students yearly",
+      "Clear guidance on résumé formatting for the GC Jobs system"
+    ],
+    "requirements": [
+      "Canadian citizenship or permanent residency for most positions (some open to all)",
+      "Meeting the specific education/experience criteria of the poster"
+    ],
+    "documents": [
+      "Unformatted résumé formatted for GC Jobs",
+      "Proof of citizenship/status in Canada",
+      "Any language (English/French) test results required for bilingual positions"
+    ]
+  },
+  {
+    "id": "australia-public-service-commission",
+    "title": "Australia: Australian Public Service Commission (APSC) — APSJobs",
+    "organization": "Australian Public Service Commission (APSC)",
+    "category": "government-jobs",
+    "country": "Australia",
+    "funding": "Free — official Australian government hiring portal",
+    "deadline": "Ongoing",
+    "featured": false,
+    "verified": true,
+    "level": "Australian citizens for most ongoing roles; some non-ongoing/specialist roles open to other candidates",
+    "thumbnail": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&q=80&w=1000",
+    "link": "https://www.apsjobs.gov.au/",
+    "description": "The APSC leads and shapes a unified Australian Public Service, and every APS vacancy advertised for longer than a set period must appear on APSJobs — its official recruitment portal. Each Australian state and territory (e.g. NSW, Victoria) also runs its own separate state public service commission.",
+    "benefits": [
+      "All Commonwealth public service vacancies centralized in one place",
+      "APSC guidance on the merit-based selection process and required capabilities",
+      "Graduate and entry-level programmes advertised alongside experienced-hire roles"
+    ],
+    "requirements": [
+      "Australian citizenship for most ongoing APS roles",
+      "Meeting the specific classification level and capability requirements of the role"
+    ],
+    "documents": [
+      "CV and a statement addressing the role's selection criteria",
+      "Proof of Australian citizenship",
+      "Any security-clearance documentation required for the role"
+    ]
+  },
+  {
+    "id": "india-upsc",
+    "title": "India: Union Public Service Commission (UPSC)",
+    "organization": "Union Public Service Commission (UPSC)",
+    "category": "government-jobs",
+    "country": "India",
+    "funding": "Free to register — paid examination fee applies (waived for some categories)",
+    "deadline": "Ongoing",
+    "featured": true,
+    "verified": true,
+    "level": "Indian citizens meeting age (typically 21–32, with category-based relaxations) and education criteria",
+    "thumbnail": "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&q=80&w=1000",
+    "link": "https://upsc.gov.in/",
+    "description": "UPSC is India's constitutional recruiting body for the Indian Administrative Service, Indian Foreign Service and other All India and Central Civil Services — recruiting through the Civil Services Examination, one of the world's most competitive public-service exams. Each Indian state also runs its own State Public Service Commission (the same role BPSC plays in Pakistan) for state-level civil service posts.",
+    "benefits": [
+      "Constitutional body with over a century of history recruiting for India's top civil services",
+      "Structured three-stage process: preliminary exam, main exam and interview",
+      "Reservation categories published transparently for each recruitment cycle"
+    ],
+    "requirements": [
+      "Indian citizenship (with limited exceptions for a few services)",
+      "Meeting the age and educational-qualification criteria for the specific exam and category"
+    ],
+    "documents": [
+      "Valid photo ID and educational certificates",
+      "Category/reservation certificate, if applicable",
+      "Admit card generated after successful registration"
+    ]
+  },
+  {
+    "id": "japan-national-personnel-authority",
+    "title": "Japan: National Personnel Authority (Jinji-in)",
+    "organization": "National Personnel Authority (人事院, Jinji-in)",
+    "category": "government-jobs",
+    "country": "Japan",
+    "funding": "Free to register for the national exam",
+    "deadline": "Ongoing",
+    "featured": false,
+    "verified": true,
+    "level": "Open primarily to Japanese nationals; Japanese-language proficiency is generally required",
+    "thumbnail": "https://images.unsplash.com/photo-1467269204594-9661b134dd2b?auto=format&fit=crop&q=80&w=1000",
+    "link": "https://www.jinji.go.jp/eng.html",
+    "description": "The National Personnel Authority is Japan's independent body responsible for designing and administering national civil service recruitment exams — including the Sogo-shoku (comprehensive/career-track) exam — for Japan's central government ministries and agencies.",
+    "benefits": [
+      "Independent authority ensuring fair, uniform civil-service exams nationwide",
+      "Clear career-track (Sogo-shoku) vs general-service exam pathways",
+      "Salary and personnel-management recommendations published transparently"
+    ],
+    "requirements": [
+      "Japanese nationality for most national civil service positions",
+      "Passing the relevant written and interview stages of the national exam"
+    ],
+    "documents": [
+      "Application form submitted via the official exam portal",
+      "Educational qualification certificates",
+      "Photo ID for exam-day verification"
+    ]
+  },
+  {
+    "id": "south-korea-ministry-personnel-management",
+    "title": "South Korea: Ministry of Personnel Management — Gosi",
+    "organization": "Ministry of Personnel Management (인사혁신처)",
+    "category": "government-jobs",
+    "country": "South Korea",
+    "funding": "Free to register — paid examination fee applies",
+    "deadline": "Ongoing",
+    "featured": false,
+    "verified": true,
+    "level": "Korean citizens meeting the age and education criteria for the specific exam grade",
+    "thumbnail": "https://images.unsplash.com/photo-1584515933487-779824d29309?auto=format&fit=crop&q=80&w=1000",
+    "link": "https://www.gosi.kr/",
+    "description": "South Korea's Ministry of Personnel Management runs the country's national civil service exams — commonly called Gosi — through the Cyber National Examination Center, covering entry grades from Grade 9 up to more senior Grade 5 open competitive posts.",
+    "benefits": [
+      "Structured grade system (5th, 7th, 9th grade exams) with clear entry points",
+      "Cyber Examination Center handles registration, scheduling and results online",
+      "Local government personnel commissions run parallel exams for regional posts"
+    ],
+    "requirements": [
+      "Korean citizenship",
+      "Meeting the age and education requirements published for each grade/exam"
+    ],
+    "documents": [
+      "Application submitted via the Cyber National Examination Center",
+      "Photo ID and educational certificates",
+      "Exam admission ticket"
+    ]
+  },
+  {
+    "id": "singapore-public-service-commission",
+    "title": "Singapore: Public Service Commission (PSC)",
+    "organization": "Public Service Commission (PSC), Singapore",
+    "category": "government-jobs",
+    "country": "Singapore",
+    "funding": "Free — official Singapore government recruitment/scholarship body",
+    "deadline": "Ongoing",
+    "featured": false,
+    "verified": true,
+    "level": "Primarily Singapore citizens; PSC scholarships open to citizens and, in some cases, permanent residents",
+    "thumbnail": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&q=80&w=1000",
+    "link": "https://www.psc.gov.sg/",
+    "description": "Singapore's PSC oversees the recruitment, scholarship and leadership-development pipeline into the country's Public Administration, Professional and Uniformed Services, most visibly through its highly competitive PSC Scholarships for top students who commit to a public-service career.",
+    "benefits": [
+      "Runs Singapore's flagship government scholarship programme (PSC Scholarships)",
+      "Clear career pathways across Administration, Professional and Uniformed Services",
+      "Careers@Gov complements it for direct (non-scholarship) public service hiring"
+    ],
+    "requirements": [
+      "Singapore citizenship for most PSC scholarships and career-track roles",
+      "Strong academic record for scholarship applicants; role-specific criteria for direct hires"
+    ],
+    "documents": [
+      "Academic transcripts and certificates",
+      "National ID (NRIC) or passport",
+      "Personal statement / interview as part of the scholarship or hiring process"
+    ]
+  },
+  {
+    "id": "new-zealand-public-service-commission",
+    "title": "New Zealand: Public Service Commission (Te Kawa Mataaho)",
+    "organization": "Public Service Commission — Te Kawa Mataaho",
+    "category": "government-jobs",
+    "country": "New Zealand",
+    "funding": "Free — official New Zealand government hiring portal",
+    "deadline": "Ongoing",
+    "featured": false,
+    "verified": true,
+    "level": "Open to New Zealand citizens and residents for most roles; some roles open to eligible visa holders",
+    "thumbnail": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&q=80&w=1000",
+    "link": "https://www.publicservice.govt.nz/",
+    "description": "Te Kawa Mataaho Public Service Commission leads and sets standards for New Zealand's public service, while day-to-day vacancies across public service departments are advertised centrally on jobs.govt.nz.",
+    "benefits": [
+      "Central standards body for merit-based public service employment",
+      "jobs.govt.nz aggregates vacancies across public service departments",
+      "Clear guidance on joining the public service and the values it expects"
+    ],
+    "requirements": [
+      "New Zealand citizenship or residency for most roles (some visa categories accepted for specific roles)",
+      "Meeting the specific qualification/experience criteria of the vacancy"
+    ],
+    "documents": [
+      "CV and cover letter",
+      "Proof of citizenship/residency or right to work in New Zealand",
+      "References from recent employers"
+    ]
+  },
+  {
+    "id": "saudi-arabia-jadarat-platform",
+    "title": "Saudi Arabia: Jadarat — Unified National Employment Platform",
+    "organization": "Human Resources Development Fund (HRDF) — Jadarat Platform",
+    "category": "government-jobs",
+    "country": "Saudi Arabia",
+    "funding": "Free — official Saudi government employment platform",
+    "deadline": "Ongoing",
+    "featured": false,
+    "verified": true,
+    "level": "Primarily Saudi nationals (Saudization priority) for public-sector postings",
+    "thumbnail": "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&q=80&w=1000",
+    "link": "https://jadarat.sa/",
+    "description": "Jadarat is Saudi Arabia's unified national employment platform, run by the Human Resources Development Fund, through which job seekers verify their qualifications and apply to both government and private-sector vacancies — the main channel Saudi nationals use to access public-sector job openings.",
+    "benefits": [
+      "Single national platform covering both public and private sector vacancies",
+      "Qualification verification built into the application flow",
+      "Supports Saudization (Saudi national employment priority) initiatives"
+    ],
+    "requirements": [
+      "Saudi nationality for public-sector Saudization-priority postings",
+      "Verified educational/professional qualifications matching the vacancy"
+    ],
+    "documents": [
+      "National ID (Iqama for eligible residents on private-sector postings)",
+      "Educational certificates for qualification verification",
+      "Updated CV/resume on the platform"
+    ]
+  }
+]

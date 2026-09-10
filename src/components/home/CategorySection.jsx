@@ -4,6 +4,7 @@ import {
   Briefcase,
   Building2,
   CalendarDays,
+  Landmark,
 } from "lucide-react";
 import { Link } from "react-router-dom";
 
@@ -49,6 +50,13 @@ const categories = [
     icon: GraduationCap,
     color: "bg-cyan-500",
     link: "/fellowships",
+  },
+  {
+    title: "Government Jobs",
+    description: "National & provincial public service commissions worldwide.",
+    icon: Landmark,
+    color: "bg-indigo-600",
+    link: "/government-jobs",
   },
 ];
 

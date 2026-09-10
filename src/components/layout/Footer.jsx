@@ -10,6 +10,7 @@ const quickLinks = [
   { name: "Jobs", path: "/jobs" },
   { name: "Events", path: "/events" },
   { name: "Fellowships", path: "/fellowships" },
+  { name: "Government Jobs", path: "/government-jobs" },
 ];
 
 const companyLinks = [

@@ -8,7 +8,7 @@ import { fileURLToPath } from "url";
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.join(__dirname, "..");
 
-export const CATEGORIES = ["scholarships", "admissions", "internships", "jobs", "events", "fellowships", "resources"];
+export const CATEGORIES = ["scholarships", "admissions", "internships", "jobs", "events", "fellowships", "resources", "government-jobs"];
 
 export const STATIC_ROUTES = [
   "/",
@@ -19,6 +19,7 @@ export const STATIC_ROUTES = [
   "/events",
   "/fellowships",
   "/resources",
+  "/government-jobs",
   "/about",
   "/contact",
   "/submit-opportunity",
