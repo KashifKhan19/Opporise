@@ -1,13 +1,9 @@
 // Shared between GovernmentJobs.jsx (builds the /government-jobs/:slug
 // links) and GovernmentJobsCountry.jsx (matches the :slug param back to the
 // real country string in the data) so the two can never drift apart.
-export function countrySlug(country) {
-  return (country || "")
-    .toLowerCase()
-    .trim()
-    .replace(/[^a-z0-9]+/g, "-")
-    .replace(/(^-|-$)/g, "");
-}
+import { slugify } from "./slugify";
+
+export const countrySlug = slugify;
 
 // Deliberately ISO 3166-1 alpha-2 codes, not flag emoji: Windows has long
 // rendered flag-emoji sequences as plain two-letter text anyway (a real,

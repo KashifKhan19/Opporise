@@ -185,6 +185,33 @@ export const FAQ_DATA = {
       a: "It depends on the country's system. Application-based portals (USAJOBS, Civil Service Jobs, GC Jobs, APSJobs, interamt.de) post new vacancies continuously, year-round. Exam-based systems typically run on a fixed annual cycle — China's Guokao and India's UPSC Civil Services Exam, for instance, each open registration once a year on a published schedule — so missing that year's window usually means waiting for the next cycle.",
     },
   ],
+
+  "pakistan-jobs": [
+    {
+      q: "What's the difference between BPSC, PPSC, SPSC, FPSC and KPPSC?",
+      a: "These are Pakistan's provincial and federal public service commissions, each recruiting for its own government: FPSC (Federal Public Service Commission) hires for federal ministries and departments; BPSC (Balochistan), PPSC (Punjab), SPSC (Sindh) and KPPSC (Khyber Pakhtunkhwa) each recruit for their respective provincial governments. A posting from one doesn't cover jobs in another province or at the federal level — check which commission actually issued the advertisement before applying.",
+    },
+    {
+      q: "Do I need a domicile certificate from a specific province or zone to apply?",
+      a: "Yes, for almost every post listed here. Pakistani provincial commissions allocate vacancies by zone/district under each province's recruitment policy, and you generally need a local/domicile certificate matching the zone you're applying under. A married female candidate not already in government service can usually apply on the basis of her husband's domicile — check the specific advertisement's eligibility section, since this detail is set by each commission's own recruitment rules.",
+    },
+    {
+      q: "How is the application fee paid?",
+      a: "Provincial commissions like BPSC use online banking channels (1Link, mobile banking apps like JazzCash/Easypaisa, ATMs or over-the-counter at member banks) tied to a generic PSID generated on the commission's own website — there's no fixed universal method across all of Pakistan's commissions. Departmental postings advertised outside a commission (e.g. a federal department's own recruitment notice) sometimes ask for a bank draft or postal order sent by mail instead. Always follow the payment method stated in that specific advertisement.",
+    },
+    {
+      q: "Why do some posts list an age limit as high as 62, when others are much lower?",
+      a: "It depends on the recruiting method. Posts filled by direct written test/interview for fresh entrants typically carry a standard age bracket (often 21-28 or similar, before relaxations). Posts explicitly reserved for retired government officers, ex-servicemen or serving departmental staff being absorbed into a new cadre — common in departmental (non-commission) recruitment — often carry a much higher age ceiling like 62, since they're not aimed at first-time job seekers. The advertisement's qualification section always states which category a given post falls under.",
+    },
+    {
+      q: "Is a written test always required, or can some posts be filled by interview only?",
+      a: "Most posts require both: usually a written/MCQs screening test followed by an interview, with commissions like BPSC weighting these differently by post (e.g. a written test plus a viva voce covering current affairs, general knowledge and Pakistan studies). A minority of specialist or senior posts — particularly ones reserved for already-experienced retired or in-service candidates — are sometimes shortlisted and filled by interview alone. Check the specific post's \"mode of test\" detail rather than assuming.",
+    },
+    {
+      q: "What happens if I miss the closing date shown here?",
+      a: "The listing stays visible but is clearly marked \"Deadline passed\" once its closing date passes, the same as every other category on this site — Pakistani commissions do not accept late applications after the advertised closing date under any circumstances, with no extra time allowed for postal delays either. If you miss one cycle, similar posts are typically re-advertised in a future consolidated advertisement, so it's worth checking back rather than assuming the door is permanently closed.",
+    },
+  ],
 };
 
 export function getCategoryFaq(category) {

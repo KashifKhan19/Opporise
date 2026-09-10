@@ -22,6 +22,7 @@ import events from "../data/events.json";
 import fellowships from "../data/fellowships.json";
 import resources from "../data/resources.json";
 import governmentJobs from "../data/government-jobs.json";
+import pakistanJobs from "../data/pakistan-jobs.json";
 import CurrencyConverter from "../components/common/CurrencyConverter";
 import ShareButtons from "../components/common/ShareButtons";
 import WhatsAppCtaCard from "../components/common/WhatsAppCtaCard";
@@ -32,7 +33,7 @@ import SEO, { SITE_URL } from "../components/seo/SEO";
 import { getDeadlineStatus } from "../utils/dateUtils";
 import { addReport } from "../services/submissionsService";
 
-const dataMap = { scholarships, jobs, internships, admissions, events, fellowships, resources, "government-jobs": governmentJobs };
+const dataMap = { scholarships, jobs, internships, admissions, events, fellowships, resources, "government-jobs": governmentJobs, "pakistan-jobs": pakistanJobs };
 
 const FALLBACK_IMAGES = {
     scholarships: "https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&q=80&w=1200",
@@ -43,6 +44,7 @@ const FALLBACK_IMAGES = {
     fellowships: "https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&q=80&w=1200",
     resources: "https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&q=80&w=1200",
     "government-jobs": "https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&q=80&w=1200",
+    "pakistan-jobs": "https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&q=80&w=1200",
 };
 
 function ReportButton({ itemId, itemTitle, category }) {

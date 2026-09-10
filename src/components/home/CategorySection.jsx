@@ -5,6 +5,7 @@ import {
   Building2,
   CalendarDays,
   Landmark,
+  Flag,
 } from "lucide-react";
 import { Link } from "react-router-dom";
 
@@ -57,6 +58,13 @@ const categories = [
     icon: Landmark,
     color: "bg-indigo-600",
     link: "/government-jobs",
+  },
+  {
+    title: "Pakistan Jobs",
+    description: "BPSC, PPSC and other Pakistani government vacancies.",
+    icon: Flag,
+    color: "bg-emerald-600",
+    link: "/pakistan-jobs",
   },
 ];
 

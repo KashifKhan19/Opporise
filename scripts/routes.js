@@ -8,7 +8,7 @@ import { fileURLToPath } from "url";
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.join(__dirname, "..");
 
-export const CATEGORIES = ["scholarships", "admissions", "internships", "jobs", "events", "fellowships", "resources", "government-jobs"];
+export const CATEGORIES = ["scholarships", "admissions", "internships", "jobs", "events", "fellowships", "resources", "government-jobs", "pakistan-jobs"];
 
 export const STATIC_ROUTES = [
   "/",
@@ -20,6 +20,7 @@ export const STATIC_ROUTES = [
   "/fellowships",
   "/resources",
   "/government-jobs",
+  "/pakistan-jobs",
   "/about",
   "/contact",
   "/submit-opportunity",
@@ -34,11 +35,11 @@ function loadJSON(file) {
   return JSON.parse(readFileSync(filePath, "utf-8"));
 }
 
-// Mirrors src/utils/countrySlug.js — duplicated here (rather than imported)
+// Mirrors src/utils/slugify.js — duplicated here (rather than imported)
 // because this file is a plain Node script with no bundler, and the slug
 // logic is a one-liner that isn't worth a shared-module dance for.
-function countrySlug(country) {
-  return (country || "")
+function slugify(value) {
+  return (value || "")
     .toLowerCase()
     .trim()
     .replace(/[^a-z0-9]+/g, "-")
@@ -62,12 +63,26 @@ export function getAllRoutes() {
   // there as more get added over time) — generate those from the same file.
   try {
     const govJobs = loadJSON("government-jobs.json");
-    const slugs = new Set(govJobs.map((item) => countrySlug(item.country)).filter(Boolean));
+    const slugs = new Set(govJobs.map((item) => slugify(item.country)).filter(Boolean));
     for (const slug of slugs) {
       urls.push(`/government-jobs/${slug}`);
     }
   } catch (err) {
     console.warn(`[routes] Skipping government-jobs country pages — ${err.message}`);
+  }
+
+  // Pakistan Jobs groups by hiring organization (BPSC now, PPSC/SPSC/FPSC and
+  // individual departments like Pakistan Railways as they're added) instead
+  // of by country, since it's a single-country category — same idea, one
+  // browsable page per organization, generated from the same file.
+  try {
+    const pkJobs = loadJSON("pakistan-jobs.json");
+    const slugs = new Set(pkJobs.map((item) => slugify(item.organization)).filter(Boolean));
+    for (const slug of slugs) {
+      urls.push(`/pakistan-jobs/${slug}`);
+    }
+  } catch (err) {
+    console.warn(`[routes] Skipping pakistan-jobs organization pages — ${err.message}`);
   }
 
   return urls;

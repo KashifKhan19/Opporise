@@ -10,6 +10,7 @@ const navLinks = [
   { title: "Events", path: "/events" },
   { title: "Fellowships", path: "/fellowships" },
   { title: "Govt Jobs", path: "/government-jobs" },
+  { title: "Pak Jobs", path: "/pakistan-jobs" },
   { title: "Resources", path: "/resources" },
 ];
 
