@@ -1,5 +1,5 @@
-import { FaWhatsapp } from "react-icons/fa";
-import { WHATSAPP_GROUP_URL } from "../../config/social";
+import { FaWhatsapp, FaLinkedin } from "react-icons/fa";
+import { WHATSAPP_GROUP_URL, LINKEDIN_GROUP_URL } from "../../config/social";
 
 // Placed in the detail-page sidebar, right where someone who just read a
 // full listing (i.e. someone actually engaged) is deciding what to do next —
@@ -22,6 +22,15 @@ export default function WhatsAppCtaCard() {
       >
         <FaWhatsapp size={16} />
         Join the group
+      </a>
+      <a
+        href={LINKEDIN_GROUP_URL}
+        target="_blank"
+        rel="noopener noreferrer"
+        className="mt-2 flex w-full items-center justify-center gap-2 rounded-xl border border-slate-200 px-4 py-2.5 text-sm font-semibold text-slate-600 transition hover:border-[#0A66C2]/40 hover:text-[#0A66C2]"
+      >
+        <FaLinkedin size={16} />
+        Join our LinkedIn group
       </a>
     </div>
   );

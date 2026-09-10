@@ -2,6 +2,7 @@ import { Link } from "react-router-dom";
 import { Heart } from "lucide-react";
 
 import { FaFacebook, FaLinkedin, FaGithub } from "react-icons/fa";
+import { LINKEDIN_GROUP_URL } from "../../config/social";
 
 const quickLinks = [
   { name: "Scholarships", path: "/scholarships" },
@@ -71,23 +72,28 @@ export default function Footer() {
             <h3 className="mb-5 font-semibold">Connect</h3>
             <div className="space-y-4">
               <p className="text-slate-400">
-                Direct contact & social channels — coming soon.
-                <br />
-                For now, use{" "}
+                Join our LinkedIn group below for updates, or use{" "}
                 <Link to="/contact" className="text-white underline hover:text-blue-400">
                   Contact
                 </Link>{" "}
-                on any listing to report an issue.
+                to report an issue.
               </p>
 
-              <div className="mt-6 flex gap-4 opacity-40" aria-hidden="true" title="Coming soon">
-                <span className="rounded-xl bg-slate-800 p-3">
+              <div className="mt-6 flex gap-4">
+                <span className="rounded-xl bg-slate-800 p-3 opacity-40" aria-hidden="true" title="Coming soon">
                   <FaFacebook size={18} />
                 </span>
-                <span className="rounded-xl bg-slate-800 p-3">
+                <a
+                  href={LINKEDIN_GROUP_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Join our LinkedIn group"
+                  title="Join our LinkedIn group"
+                  className="rounded-xl bg-slate-800 p-3 transition hover:bg-blue-600"
+                >
                   <FaLinkedin size={18} />
-                </span>
-                <span className="rounded-xl bg-slate-800 p-3">
+                </a>
+                <span className="rounded-xl bg-slate-800 p-3 opacity-40" aria-hidden="true" title="Coming soon">
                   <FaGithub size={18} />
                 </span>
               </div>
