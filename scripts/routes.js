@@ -33,6 +33,17 @@ function loadJSON(file) {
   return JSON.parse(readFileSync(filePath, "utf-8"));
 }
 
+// Mirrors src/utils/countrySlug.js — duplicated here (rather than imported)
+// because this file is a plain Node script with no bundler, and the slug
+// logic is a one-liner that isn't worth a shared-module dance for.
+function countrySlug(country) {
+  return (country || "")
+    .toLowerCase()
+    .trim()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/(^-|-$)/g, "");
+}
+
 export function getAllRoutes() {
   const urls = [...STATIC_ROUTES];
   for (const category of CATEGORIES) {
@@ -45,5 +56,18 @@ export function getAllRoutes() {
       console.warn(`[routes] Skipping ${category}.json — ${err.message}`);
     }
   }
+
+  // Government Jobs also gets one browsable page per country (entries group
+  // there as more get added over time) — generate those from the same file.
+  try {
+    const govJobs = loadJSON("government-jobs.json");
+    const slugs = new Set(govJobs.map((item) => countrySlug(item.country)).filter(Boolean));
+    for (const slug of slugs) {
+      urls.push(`/government-jobs/${slug}`);
+    }
+  } catch (err) {
+    console.warn(`[routes] Skipping government-jobs country pages — ${err.message}`);
+  }
+
   return urls;
 }

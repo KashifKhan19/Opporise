@@ -4,7 +4,7 @@ import { AnimatePresence, motion } from "framer-motion";
 
 import Navbar from "../components/layout/Navbar";
 import Footer from "../components/layout/Footer";
-import WhatsAppFloatingButton from "../components/common/WhatsAppFloatingButton";
+import SocialFloatingButtons from "../components/common/SocialFloatingButtons";
 
 export default function MainLayout() {
   const location = useLocation();
@@ -27,7 +27,7 @@ export default function MainLayout() {
       </AnimatePresence>
 
       <Footer />
-      <WhatsAppFloatingButton />
+      <SocialFloatingButtons />
     </div>
   );
 }

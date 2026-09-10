@@ -17,6 +17,7 @@ export const routeDefs = [
   { path: "fellowships", loader: () => import("../pages/Fellowships") },
   { path: "resources", loader: () => import("../pages/Resources") },
   { path: "government-jobs", loader: () => import("../pages/GovernmentJobs") },
+  { path: "government-jobs/:countrySlug", loader: () => import("../pages/GovernmentJobsCountry") },
   { path: "search", loader: () => import("../pages/SearchResults") },
   { path: "opportunity/:category/:id", loader: () => import("../pages/OpportunityDetailPage") },
   { path: "about", loader: () => import("../pages/About") },

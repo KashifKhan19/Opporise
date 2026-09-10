@@ -73,13 +73,13 @@ export default function OpportunityCard({
 
       <div className="flex flex-1 flex-col space-y-4 p-6">
         <div>
-          <h3 className="line-clamp-2 text-xl font-bold text-slate-900 group-hover:text-blue-600 transition-colors">
+          <h3 title={title} className="line-clamp-3 text-lg font-bold text-slate-900 group-hover:text-blue-600 transition-colors">
             {title}
           </h3>
 
           <div className="mt-2 flex items-center gap-2 text-slate-500">
-            <Building2 size={16} />
-            <span className="truncate">{organization}</span>
+            <Building2 size={16} className="shrink-0" />
+            <span title={organization} className="truncate">{organization}</span>
           </div>
         </div>
 
@@ -101,9 +101,12 @@ export default function OpportunityCard({
         </div>
 
         <div className="mt-auto flex items-center justify-between gap-3 pt-2">
-          <span className="flex items-center gap-1 rounded-full bg-green-100 px-3 py-1 text-sm font-semibold text-green-700">
-            <BadgeCheck size={15} />
-            {funding || salary || "Verified"}
+          <span
+            title={funding || salary || "Verified"}
+            className="flex min-w-0 items-center gap-1 rounded-lg bg-green-100 px-3 py-1 text-sm font-semibold text-green-700"
+          >
+            <BadgeCheck size={15} className="shrink-0" />
+            <span className="truncate">{funding || salary || "Verified"}</span>
           </span>
 
           <span className="relative z-10 flex shrink-0 items-center gap-2 font-semibold text-blue-600 transition group-hover:gap-3">
