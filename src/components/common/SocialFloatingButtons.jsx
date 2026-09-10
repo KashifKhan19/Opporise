@@ -15,9 +15,13 @@ export default function SocialFloatingButtons() {
         to="/donate"
         aria-label="Support Opporise"
         title="Support Opporise"
-        className="flex h-12 w-12 items-center justify-center rounded-full bg-red-500 text-white shadow-lg shadow-black/20 transition hover:-translate-y-0.5 hover:bg-red-600 hover:shadow-xl"
+        className="relative flex h-12 w-12 items-center justify-center rounded-full bg-red-500 text-white shadow-lg shadow-black/20 transition hover:-translate-y-0.5 hover:bg-red-600 hover:shadow-xl"
       >
-        <Heart size={20} className="fill-white" />
+        {/* Slow, gentle ping ring — draws the eye without being an
+            obnoxious constant flash. Purely decorative, so it's hidden
+            from screen readers. */}
+        <span aria-hidden="true" className="absolute inset-0 rounded-full bg-red-400 opacity-75 animate-[ping_2.5s_cubic-bezier(0,0,0.2,1)_infinite]" />
+        <Heart size={20} className="relative fill-white" />
       </Link>
 
       <a

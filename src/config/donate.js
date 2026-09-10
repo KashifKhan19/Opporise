@@ -13,4 +13,4 @@
 //
 // Until this is filled in, the Donate page shows a "coming soon" state
 // instead of a broken/empty payment address.
-export const USDT_TRC20_ADDRESS = "";
+export const USDT_TRC20_ADDRESS = "TAHBqJsu1FzX2TCDysxokz2jFfCMvZFLe1";

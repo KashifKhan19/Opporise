@@ -3,6 +3,7 @@ import Stats from "../components/home/Stats";
 import CategorySection from "../components/home/CategorySection";
 import LatestSection from "../components/home/LatestSection";
 import Newsletter from "../components/sections/Newsletter";
+import SupportBanner from "../components/home/SupportBanner";
 import CountryExplorer from "../components/home/CountryExplorer";
 import AdSlot from "../components/ads/AdSlot";
 import SEO, { SITE_URL } from "../components/seo/SEO";
@@ -95,6 +96,8 @@ export default function Home() {
         data={activeJobs.slice(0, 4)}
         link="/jobs"
       />
+
+      <SupportBanner />
 
       <Newsletter />
     </main>
