@@ -18,6 +18,7 @@ const companyLinks = [
   { name: "About", path: "/about" },
   { name: "Contact", path: "/contact" },
   { name: "Submit an Opportunity", path: "/submit-opportunity" },
+  { name: "Support Opporise", path: "/donate" },
   { name: "Privacy Policy", path: "/privacy-policy" },
   { name: "Terms of Use", path: "/terms" },
 ];

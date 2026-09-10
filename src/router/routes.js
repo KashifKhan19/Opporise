@@ -23,6 +23,7 @@ export const routeDefs = [
   { path: "about", loader: () => import("../pages/About") },
   { path: "contact", loader: () => import("../pages/Contact") },
   { path: "submit-opportunity", loader: () => import("../pages/SubmitOpportunity") },
+  { path: "donate", loader: () => import("../pages/Donate") },
   { path: "privacy-policy", loader: () => import("../pages/legal/PrivacyPolicy") },
   { path: "terms", loader: () => import("../pages/legal/Terms") },
 ];

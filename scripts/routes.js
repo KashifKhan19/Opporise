@@ -23,6 +23,7 @@ export const STATIC_ROUTES = [
   "/about",
   "/contact",
   "/submit-opportunity",
+  "/donate",
   "/privacy-policy",
   "/terms",
   // Note: /search is intentionally excluded — it's marked noindex in SEO.jsx
