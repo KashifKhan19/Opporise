@@ -462,5 +462,123 @@
       "Educational certificates for qualification verification",
       "Updated CV/resume on the platform"
     ]
+  },
+  {
+    "id": "bangladesh-bpsc-bcs",
+    "title": "Bangladesh: Bangladesh Public Service Commission (BPSC) — BCS & Job Circulars",
+    "organization": "Bangladesh Public Service Commission (BPSC)",
+    "category": "government-jobs",
+    "country": "Bangladesh",
+    "funding": "Free — official Bangladesh government hiring portal",
+    "deadline": "Ongoing",
+    "featured": false,
+    "verified": true,
+    "level": "Bangladeshi citizens meeting the age and education criteria for each BCS cadre or non-cadre post",
+    "thumbnail": "https://images.unsplash.com/photo-1467269204594-9661b134dd2b?auto=format&fit=crop&q=80&w=1000",
+    "link": "http://www.bpsc.gov.bd/",
+    "description": "BPSC is the constitutional body responsible for recruiting into the Bangladesh Civil Service (BCS) through its well-known annual competitive examination, and for filling many non-cadre government posts through separate job circulars — the standard route into Bangladesh's administration, judiciary, police, foreign service and other cadres.",
+    "benefits": [
+      "Central body for both BCS cadre recruitment and general non-cadre government job circulars",
+      "Well-documented, exam-based recruitment (preliminary, written, viva voce) across dozens of cadres",
+      "Circulars, admit cards and results published directly on the official site and its Teletalk application partner"
+    ],
+    "requirements": [
+      "Bangladeshi citizenship",
+      "Age and educational qualification requirements specific to each BCS cadre or non-cadre circular",
+      "Passing the relevant preliminary/written/viva-voce stages of the BCS examination"
+    ],
+    "documents": [
+      "National ID / birth certificate",
+      "Educational certificates and transcripts",
+      "Online application submitted via bpsc.teletalk.com.bd with photo and signature"
+    ]
+  },
+  {
+    "id": "south-africa-dpsa-vacancy-circular",
+    "title": "South Africa: DPSA Public Service Vacancy Circular",
+    "organization": "Department of Public Service and Administration (DPSA)",
+    "category": "government-jobs",
+    "country": "South Africa",
+    "funding": "Free — official South African government hiring portal",
+    "deadline": "Ongoing",
+    "featured": false,
+    "verified": true,
+    "level": "South African citizens/permanent residents meeting each post's requirements; some posts open to all applicants",
+    "thumbnail": "https://images.unsplash.com/photo-1584515933487-779824d29309?auto=format&fit=crop&q=80&w=1000",
+    "link": "https://www.dpsa.gov.za/dpsa2g/vacancies.asp",
+    "description": "DPSA sets human-resource policy for South Africa's public service and, every Friday, publishes the Public Service Vacancy Circular — a single consolidated PDF listing every post advertised that week across national departments and provincial administrations, from entry-level administrative roles to senior management.",
+    "benefits": [
+      "One weekly circular consolidating vacancies from every national department and provincial administration",
+      "Covers the full range from administrative and technical posts to senior management",
+      "Published on a predictable weekly (Friday) schedule as a downloadable PDF"
+    ],
+    "requirements": [
+      "South African citizenship or permanent residence for most posts (specified per vacancy)",
+      "Meeting the qualifications/experience listed for the specific post in that week's circular"
+    ],
+    "documents": [
+      "Z83 government employment application form",
+      "Certified copies of ID and qualifications",
+      "Updated CV with contactable references"
+    ]
+  },
+  {
+    "id": "nigeria-fcsc-recruitment-portal",
+    "title": "Nigeria: Federal Civil Service Commission (FCSC) Recruitment Portal",
+    "organization": "Federal Civil Service Commission (FCSC)",
+    "category": "government-jobs",
+    "country": "Nigeria",
+    "funding": "Free — official Nigerian federal government hiring portal",
+    "deadline": "Ongoing",
+    "featured": false,
+    "verified": true,
+    "level": "Nigerian citizens meeting the qualification requirements for each advertised post",
+    "thumbnail": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&q=80&w=1000",
+    "link": "https://recruitment.fedcivilservice.gov.ng/",
+    "description": "The FCSC is responsible for appointments, promotions and discipline across Nigeria's federal civil service, and its online recruitment portal is where qualified Nigerians register and apply for vacancies advertised across federal ministries, departments and agencies (MDAs).",
+    "benefits": [
+      "Single federal portal covering vacancies across ministries, departments and agencies",
+      "Merit-based recruitment process overseen directly by the Commission",
+      "Online registration, application tracking and shortlist notifications"
+    ],
+    "requirements": [
+      "Nigerian citizenship",
+      "Educational and experience qualifications specific to the advertised post",
+      "Completed registration and application through the official portal"
+    ],
+    "documents": [
+      "National ID / means of identification",
+      "Educational certificates and NYSC discharge/exemption certificate where applicable",
+      "Updated CV and passport photograph for the online profile"
+    ]
+  },
+  {
+    "id": "malaysia-spa-public-service-commission",
+    "title": "Malaysia: Suruhanjaya Perkhidmatan Awam (Public Services Commission, SPA)",
+    "organization": "Public Services Commission of Malaysia (SPA)",
+    "category": "government-jobs",
+    "country": "Malaysia",
+    "funding": "Free — official Malaysian government hiring portal",
+    "deadline": "Ongoing",
+    "featured": false,
+    "verified": true,
+    "level": "Malaysian citizens only (SPA9 applications are restricted to Malaysian citizens)",
+    "thumbnail": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&q=80&w=1000",
+    "link": "https://www.spa.gov.my/",
+    "description": "SPA appoints, confirms and exercises disciplinary control over Malaysia's federal public service (and, for certain posts, the state public services of Melaka, Pulau Pinang, Perlis and Negeri Sembilan), and its portal is the official channel for viewing vacancies and submitting SPA9 applications.",
+    "benefits": [
+      "Official channel for federal public-service vacancies plus four state public services",
+      "Centralised SPA9 online application and status-tracking system",
+      "Clear published guidance on appointment conditions and job descriptions per post"
+    ],
+    "requirements": [
+      "Malaysian citizenship",
+      "Meeting the SPA9 post's specific educational and age requirements"
+    ],
+    "documents": [
+      "MyKad (national identity card)",
+      "Educational certificates/transcripts",
+      "Online SPA9 application form"
+    ]
   }
 ]

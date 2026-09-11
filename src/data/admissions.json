@@ -280,5 +280,180 @@
       "Motivation statement per programme",
       "Language proficiency certificate (if applicable)"
     ]
+  },
+  {
+    "id": "eth-zurich-autumn-2027",
+    "title": "Autumn Semester 2027 Admissions — Master's Programmes",
+    "organization": "ETH Zurich",
+    "category": "admissions",
+    "country": "Switzerland",
+    "funding": "Low Tuition (~CHF 730/semester regardless of nationality)",
+    "deadline": "2026-11-30",
+    "featured": true,
+    "verified": true,
+    "level": "Master of Science",
+    "thumbnail": "https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&q=80&w=1000",
+    "link": "https://ethz.ch/en/studies/master/application/dates.html",
+    "description": "ETH Zurich's Master's application window for Autumn Semester 2027 is mandatory for applicants with a Bachelor's degree from outside Switzerland, and runs from 1 November 2026 until 30 November 2026 at noon CET with no late submissions accepted. A CHF 150 fee applies per programme, and some departments add a subject-specific assessment before issuing a conditional offer.",
+    "benefits": [
+      "Tuition fees of roughly CHF 730 per semester for all students regardless of nationality",
+      "Access to top-ranked engineering, natural sciences and technology research groups",
+      "Strong ties to Switzerland's technology, pharmaceutical and finance sectors"
+    ],
+    "requirements": [
+      "Bachelor's degree recognized as academically equivalent, generally with strong subject overlap with the target Master's programme",
+      "English or German language proficiency depending on the programme",
+      "Some departments require a subject-specific aptitude assessment before a conditional offer is issued"
+    ],
+    "documents": [
+      "Bachelor's degree certificate and transcripts",
+      "CV and motivation letter",
+      "Language proficiency certificate",
+      "CHF 150 application fee payment confirmation"
+    ]
+  },
+  {
+    "id": "universityadmissions-se-autumn-2027",
+    "title": "Autumn 2027 Intake — First Admissions Round",
+    "organization": "Universityadmissions.se (Swedish national application portal)",
+    "category": "admissions",
+    "country": "Sweden",
+    "funding": "Self-funded (tuition fees apply to non-EU/EEA students; scholarships available separately)",
+    "deadline": "2027-01-15",
+    "featured": false,
+    "verified": true,
+    "level": "Undergraduate and postgraduate",
+    "thumbnail": "https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&q=80&w=1000",
+    "link": "https://www.universityadmissions.se/en/",
+    "description": "Universityadmissions.se is the single national portal used to apply to every public university and university college in Sweden. The first admissions round for studies starting autumn 2027 — the round international applicants should use to leave enough time for a residence permit — opens 16 October 2026 and closes 15 January 2027, with supporting documents due by 1 February 2027.",
+    "requirements": [
+      "Upper-secondary or Bachelor's qualification recognized for admission to Swedish higher education",
+      "Proof of English proficiency for English-taught programmes",
+      "Non-EU/EEA applicants must also pay the application fee before the deadline for their application to be processed"
+    ],
+    "documents": [
+      "Universityadmissions.se application with programme/course ranking",
+      "Academic transcripts and diplomas",
+      "English proficiency test results",
+      "Application fee payment (non-EU/EEA applicants)"
+    ]
+  },
+  {
+    "id": "cao-ireland-2027",
+    "title": "CAO 2027 — Irish Undergraduate Applications",
+    "organization": "Central Applications Office (Ireland)",
+    "category": "admissions",
+    "country": "Ireland",
+    "funding": "Self-funded (Free Fees Initiative covers tuition for eligible EU students)",
+    "deadline": "Varies by year",
+    "featured": false,
+    "verified": true,
+    "level": "Undergraduate (Bachelor's)",
+    "thumbnail": "https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&q=80&w=1000",
+    "link": "https://www.cao.ie/",
+    "description": "The Central Applications Office (CAO) is the single system for applying to undergraduate courses at Irish universities, institutes of technology and colleges. CAO's own timetable confirms the online facility for 2027 entry opens 5 November 2026; the exact 2027 closing date wasn't yet published at the time of writing, but in every recent cycle the normal closing date has fallen on 1 February, so applicants should expect a similar date and confirm it directly on cao.ie once announced.",
+    "requirements": [
+      "Leaving Certificate or a recognized equivalent secondary qualification",
+      "Additional tests or interviews for restricted courses such as Medicine (HPAT) or Nursing",
+      "Mature applicants and those applying via DARE/HEAR follow separate supplementary deadlines"
+    ],
+    "documents": [
+      "CAO online application with course preferences",
+      "Academic transcripts/results",
+      "Supplementary DARE/HEAR or mature-student documentation (if applicable)"
+    ]
+  },
+  {
+    "id": "kaist-fall-2027-undergrad",
+    "title": "Fall 2027 International Undergraduate Admission",
+    "organization": "Korea Advanced Institute of Science and Technology (KAIST)",
+    "category": "admissions",
+    "country": "South Korea",
+    "funding": "Fully Funded (tuition waiver + monthly stipend for every admitted international student)",
+    "deadline": "2027-01-14",
+    "featured": true,
+    "verified": true,
+    "level": "Undergraduate (Bachelor's)",
+    "thumbnail": "https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&q=80&w=1000",
+    "link": "https://admission.kaist.ac.kr/intl-undergraduate",
+    "description": "KAIST admits international undergraduates once a year for Fall entry, with an Early track (22 September – 22 October 2026) and a Regular track (10 November 2026 – 14 January 2027), both closing at 6:00pm KST. Every admitted international student is automatically considered for the KAIST Scholarship, which covers full tuition for 8 semesters, a monthly living allowance, and health insurance, with no separate application needed.",
+    "benefits": [
+      "KAIST Scholarship: full tuition waiver for 8 semesters, ~350,000 KRW/month living allowance, and health insurance for every admitted international student",
+      "No separate scholarship application — automatically considered through the admission form",
+      "Flexible major selection after a common first year"
+    ],
+    "requirements": [
+      "Applicant and both parents must hold non-Korean citizenship",
+      "Completed or expected completion of secondary education equivalent to Korean high school",
+      "English proficiency (TOEFL/IELTS) or Korean proficiency (TOPIK) depending on track"
+    ],
+    "documents": [
+      "Online application via KAIST's international admissions portal",
+      "Academic transcripts and secondary school certificate",
+      "Recommendation letter",
+      "Language proficiency certificate"
+    ]
+  },
+  {
+    "id": "auckland-sem1-2027",
+    "title": "Semester One 2027 International Undergraduate Admission",
+    "organization": "University of Auckland",
+    "category": "admissions",
+    "country": "New Zealand",
+    "funding": "Self-funded (merit scholarships available for high-achieving international students)",
+    "deadline": "2026-12-08",
+    "featured": false,
+    "verified": true,
+    "level": "Undergraduate (Bachelor's)",
+    "thumbnail": "https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&q=80&w=1000",
+    "link": "https://www.auckland.ac.nz/en/study/applications-and-admissions/how-to-apply/undergraduate-application-closing-dates.html",
+    "description": "The University of Auckland's international application deadline for most Semester One 2027 (February start) undergraduate programmes is 8 December 2026, leaving enough lead time to apply for a New Zealand student visa; a small number of programmes such as Medicine, Pharmacy and Optometry close earlier. A Semester Two 2027 (July start) intake is also open for most other undergraduate programmes, closing 8 June 2027.",
+    "benefits": [
+      "Wide range of undergraduate programmes at New Zealand's top-ranked university",
+      "Merit-based scholarships available for high-achieving international students",
+      "Semester Two entry option for most programmes for applicants who miss the February intake"
+    ],
+    "requirements": [
+      "Secondary qualification meeting the University of Auckland's entry requirements",
+      "English proficiency test (IELTS/TOEFL/equivalent) for non-exempt applicants",
+      "Additional portfolio, audition or selection task for some programmes"
+    ],
+    "documents": [
+      "Online application via the University of Auckland's application portal",
+      "Academic transcripts",
+      "English proficiency test results (if applicable)",
+      "Certified copies of identity documents"
+    ]
+  },
+  {
+    "id": "auc-cairo-spring-2027",
+    "title": "Spring 2027 Undergraduate Admission",
+    "organization": "The American University in Cairo (AUC)",
+    "category": "admissions",
+    "country": "Egypt",
+    "funding": "Self-funded (need-based and merit financial aid available)",
+    "deadline": "2026-11-01",
+    "featured": false,
+    "verified": true,
+    "level": "Undergraduate (Bachelor's)",
+    "thumbnail": "https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&q=80&w=1000",
+    "link": "https://www.aucegypt.edu/admissions/undergraduate/deadlines",
+    "description": "The American University in Cairo's deadline for Spring 2027 undergraduate admission is 1 November 2026; AUC's main intake is Fall, with an early deadline of 1 March and a regular deadline of 1 June each year. Applications received after the published deadline may still be reviewed depending on remaining seats in each programme.",
+    "benefits": [
+      "American-style liberal arts curriculum with US regional accreditation (MSCHE)",
+      "Need-based and merit financial aid available to admitted students",
+      "New Cairo campus with a strong regional and international student body"
+    ],
+    "requirements": [
+      "Secondary school certificate/diploma meeting AUC's entry requirements",
+      "SAT/ACT or equivalent standardized test score (policy varies by year)",
+      "English proficiency test for applicants from non-English-medium schools"
+    ],
+    "documents": [
+      "Online application via AUC's admissions portal",
+      "Official secondary school transcripts",
+      "Standardized test scores (if required)",
+      "English proficiency certificate (if applicable)"
+    ]
   }
 ]
