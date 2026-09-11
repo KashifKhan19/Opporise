@@ -15,13 +15,14 @@ export default function SocialFloatingButtons() {
         to="/donate"
         aria-label="Support Opporise"
         title="Support Opporise"
-        className="relative flex h-12 w-12 items-center justify-center rounded-full bg-red-500 text-white shadow-lg shadow-black/20 transition hover:-translate-y-0.5 hover:bg-red-600 hover:shadow-xl"
+        className="relative flex items-center gap-2 rounded-full bg-red-500 px-4 py-3 text-white shadow-lg shadow-black/20 transition hover:-translate-y-0.5 hover:bg-red-600 hover:shadow-xl"
       >
         {/* Slow, gentle ping ring — draws the eye without being an
             obnoxious constant flash. Purely decorative, so it's hidden
             from screen readers. */}
-        <span aria-hidden="true" className="absolute inset-0 rounded-full bg-red-400 opacity-75 animate-[ping_2.5s_cubic-bezier(0,0,0.2,1)_infinite]" />
-        <Heart size={20} className="relative fill-white" />
+        <span aria-hidden="true" className="absolute left-0 top-0 h-full w-11 rounded-full bg-red-400 opacity-75 animate-[ping_2.5s_cubic-bezier(0,0,0.2,1)_infinite]" />
+        <Heart size={20} className="relative shrink-0 fill-white" />
+        <span className="hidden text-sm font-semibold sm:inline">Support Us</span>
       </Link>
 
       <a
@@ -30,9 +31,10 @@ export default function SocialFloatingButtons() {
         rel="noopener noreferrer"
         aria-label="Join our LinkedIn group"
         title="Join our LinkedIn group"
-        className="flex h-12 w-12 items-center justify-center rounded-full bg-[#0A66C2] text-white shadow-lg shadow-black/20 transition hover:-translate-y-0.5 hover:bg-[#004182] hover:shadow-xl"
+        className="flex items-center gap-2 rounded-full bg-[#0A66C2] px-4 py-3 text-white shadow-lg shadow-black/20 transition hover:-translate-y-0.5 hover:bg-[#004182] hover:shadow-xl"
       >
-        <FaLinkedin size={20} />
+        <FaLinkedin size={20} className="shrink-0" />
+        <span className="hidden text-sm font-semibold sm:inline">Join LinkedIn</span>
       </a>
 
       <a

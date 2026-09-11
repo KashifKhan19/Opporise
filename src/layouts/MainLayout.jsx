@@ -5,6 +5,7 @@ import { AnimatePresence, motion } from "framer-motion";
 import Navbar from "../components/layout/Navbar";
 import Footer from "../components/layout/Footer";
 import SocialFloatingButtons from "../components/common/SocialFloatingButtons";
+import DonateBanner from "../components/common/DonateBanner";
 
 export default function MainLayout() {
   const location = useLocation();
@@ -28,6 +29,7 @@ export default function MainLayout() {
 
       <Footer />
       <SocialFloatingButtons />
+      {location.pathname !== "/donate" && <DonateBanner />}
     </div>
   );
 }
