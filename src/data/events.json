@@ -160,6 +160,126 @@
     ]
   },
   {
+    "id": "conrad-challenge-2026-2027",
+    "title": "Conrad Challenge 2026-2027",
+    "organization": "Conrad Challenge (Space Center Houston)",
+    "category": "events",
+    "country": "Global",
+    "funding": "Free to enter (Activation Stage) — Innovation Stage entry fee $499/team",
+    "deadline": "2026-10-30",
+    "featured": false,
+    "verified": true,
+    "level": "Students ages 13-18",
+    "thumbnail": "https://images.unsplash.com/photo-1581091012184-7c8d9de8e2c0?auto=format&fit=crop&q=80&w=1000",
+    "link": "https://conrad.spacecenter.org/the-challenge/",
+    "description": "A purpose-driven STEM innovation competition where teams of teenagers design a venture around a real-world problem across five tracks: Water, Health & Nutrition, Energy & Environment, Cyber Technology & Security, and Aerospace & Aviation. The free Activation Stage is open now through 30 October 2026, after which qualifying teams move into the paid Innovation Stage and, if selected, the Innovation Summit in April 2027.",
+    "benefits": [
+      "Activation Stage is free to enter",
+      "Mentorship and feedback as teams progress through stages",
+      "Financial aid available for teams with financial constraints",
+      "Top teams present at the in-person Innovation Summit for a chance at scholarships and prizes"
+    ],
+    "requirements": [
+      "Students ages 13 to 18, forming teams globally",
+      "Choose one of the five challenge categories",
+      "Complete the Activation Stage by 30 October 2026 to advance"
+    ],
+    "documents": [
+      "Team registration on the Conrad Challenge platform",
+      "Activation Stage submission by the 30 October 2026 deadline",
+      "Innovation Stage entry fee ($499/team) if advancing"
+    ]
+  },
+  {
+    "id": "harvard-worldmun-2027",
+    "title": "Harvard WorldMUN 2027",
+    "organization": "Harvard WorldMUN",
+    "category": "events",
+    "country": "Riga, Latvia",
+    "funding": "Paid — flat $100 delegation registration fee plus per-delegate fees (financial aid available)",
+    "deadline": "2027-02-14",
+    "featured": false,
+    "verified": true,
+    "level": "Current university students (undergraduate)",
+    "thumbnail": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&q=80&w=1000",
+    "link": "https://www.worldmun.org/welcome",
+    "description": "Billed as the most internationally diverse college-level Model United Nations conference outside North America, Harvard WorldMUN 2027 brings 2,000+ university delegates from over 110 countries to Riga, Latvia from 14-19 March 2027. Applications are open now through the 14 February 2027 deadline via the Gavelling registration platform.",
+    "benefits": [
+      "Week-long conference with delegates from 110+ countries",
+      "Committee sessions, crisis simulations and networking with global peers",
+      "Financial aid available for eligible applicants"
+    ],
+    "requirements": [
+      "Currently enrolled university student",
+      "Register a delegation or apply as an individual delegate through Gavelling",
+      "Non-refundable $100 delegation registration fee plus per-delegate fees"
+    ],
+    "documents": [
+      "Online delegation/individual application on the WorldMUN site",
+      "Delegation registration and fee payment"
+    ]
+  },
+  {
+    "id": "nasa-rover-challenge-2027",
+    "title": "NASA Human Exploration Rover Challenge 2027",
+    "organization": "NASA (Marshall Space Flight Center)",
+    "category": "events",
+    "country": "USA (proposals open internationally) — final event in Huntsville, Alabama",
+    "funding": "Free to enter — teams cover their own travel, accommodation and build costs",
+    "deadline": "2026-09-17",
+    "featured": false,
+    "verified": true,
+    "level": "Grades 6-12 and college/university student teams",
+    "thumbnail": "https://images.unsplash.com/photo-1517976487492-5750f3195933?auto=format&fit=crop&q=80&w=1000",
+    "link": "https://www.nasa.gov/learning-resources/nasa-human-exploration-rover-challenge/",
+    "description": "A nine-month NASA engineering challenge in which student teams design and build a human-powered or remote-controlled rover for a simulated lunar terrain course, then compete in person at the U.S. Space & Rocket Center in Huntsville, Alabama in April 2027. There's no entry fee and no geographic restriction — proposals are due 17 September 2026 at 8:00 a.m. Central Time, after which teams pass a series of design and readiness reviews before the final event.",
+    "benefits": [
+      "No registration or application fee",
+      "Open to US and international teams",
+      "Hands-on engineering experience mirroring real NASA mission design reviews",
+      "Final excursion event held at NASA's Marshall Space Flight Center site in Huntsville"
+    ],
+    "requirements": [
+      "Team from a middle school, high school, college or university (grades 6-12 or higher ed)",
+      "Submit a proposal by 17 September 2026, 8:00 a.m. Central Time",
+      "Pass Design, Operational Readiness, Mission Readiness and Excursion Readiness reviews",
+      "Team must be able to travel to Huntsville, Alabama for the final event"
+    ],
+    "documents": [
+      "Proposal submission via the official NASA HERC submission link",
+      "Design and readiness review deliverables throughout the season"
+    ]
+  },
+  {
+    "id": "hnmun-2027",
+    "title": "Harvard National Model United Nations (HNMUN) 2027",
+    "organization": "Harvard National Model United Nations",
+    "category": "events",
+    "country": "Boston, USA",
+    "funding": "Paid — registration and delegate fees apply (financial aid available)",
+    "deadline": "Rolling",
+    "featured": false,
+    "verified": true,
+    "level": "Current university students (Associate's or Bachelor's degree track)",
+    "thumbnail": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&q=80&w=1000",
+    "link": "https://www.hnmun.org/",
+    "description": "One of the world's largest college Model UN conferences, HNMUN 2027 runs 11-14 February 2027 in Boston. Registration through the MUNager platform is reviewed on a rolling basis with no minimum delegation size, though international delegates needing a visa invitation letter must request one by 1 November 2026.",
+    "benefits": [
+      "Large-scale Model UN conference with delegates from universities worldwide",
+      "Rolling admissions with decisions typically within weeks",
+      "Financial aid available for qualifying delegates"
+    ],
+    "requirements": [
+      "Currently enrolled university student (Associate's or Bachelor's track)",
+      "Register a delegation (no minimum size) via MUNager",
+      "International delegates needing a visa letter must request it by 1 November 2026"
+    ],
+    "documents": [
+      "Delegation application via MUNager",
+      "Non-refundable registration fee, then delegate/faculty advisor fees after acceptance"
+    ]
+  },
+  {
     "id": "world-scholars-cup",
     "title": "World Scholar's Cup",
     "organization": "World Scholar's Cup",
