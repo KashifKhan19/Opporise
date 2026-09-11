@@ -20,21 +20,29 @@ const WEB3FORMS_ENDPOINT = "https://api.web3forms.com/submit";
 export async function sendEmailAlert({ subject, fields }) {
   if (!WEB3FORMS_ACCESS_KEY) return; // not configured yet — fail silently, never block the caller
 
-  const message = Object.entries(fields)
-    .filter(([, value]) => value !== undefined && value !== null && value !== "")
-    .map(([key, value]) => `${key}: ${value}`)
-    .join("\n");
+  // Web3Forms renders every top-level field it receives as its own labeled
+  // row in the actual email ("any other names in your forms... forwarded to
+  // your email as-is" per their docs) — sending everything squeezed into one
+  // "message" string instead just shows as a single truncated line in their
+  // dashboard/email, which is the "less info than what the visitor sent"
+  // problem this fixes. So each field goes through as its own named key.
+  const payload = {
+    access_key: WEB3FORMS_ACCESS_KEY,
+    subject: `[Opporise] ${subject}`,
+    from_name: "Opporise site",
+  };
+
+  for (const [key, value] of Object.entries(fields)) {
+    if (value !== undefined && value !== null && value !== "") {
+      payload[key] = value;
+    }
+  }
 
   try {
     await fetch(WEB3FORMS_ENDPOINT, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({
-        access_key: WEB3FORMS_ACCESS_KEY,
-        subject: `[Opporise] ${subject}`,
-        from_name: "Opporise site",
-        message,
-      }),
+      body: JSON.stringify(payload),
     });
   } catch {
     // Best-effort notification — never let an email failure break the
