@@ -9451,5 +9451,70 @@
       "Letter of Recommendation (two copies)",
       "English Proficiency Test Certificate"
     ]
+  },
+  {
+    "id": "mastercard-foundation-scholars-edinburgh-2027",
+    "title": "Mastercard Foundation Scholars Program 2027-28 at University of Edinburgh",
+    "organization": "University of Edinburgh & Mastercard Foundation",
+    "category": "scholarships",
+    "country": "United Kingdom",
+    "funding": "Fully Funded",
+    "deadline": "2026-11-19",
+    "featured": false,
+    "verified": true,
+    "level": "Postgraduate — Master's & online PGDip (African nationals, residents & refugees)",
+    "link": "https://edinburgh-global.ed.ac.uk/mastercard-foundation-scholars-program/apply-for-a-scholarship",
+    "description": "A partnership between the University of Edinburgh and the Mastercard Foundation funding postgraduate study for African climate and development leaders, covering tuition, living costs, and mentorship across 13 schools. Attending a mandatory information session (15-24 September 2026) is required to unlock the application form before the main deadline.",
+    "benefits": [
+      "Full tuition fees",
+      "Accommodation and a living stipend",
+      "Books and academic materials",
+      "Mentoring, counselling and leadership development",
+      "Return airfare to country of origin, if needed"
+    ],
+    "requirements": [
+      "Resident, citizen, or refugee-status holder in an African country",
+      "At least a UK Second Class (Upper) Bachelor's degree or equivalent",
+      "Aged 35 or under when the programme starts (born on/after 1 January 1992)",
+      "For Master's applicants: no prior postgraduate degree",
+      "Demonstrated barriers to education and a track record of community leadership",
+      "Attendance at a mandatory information session (15-24 September 2026)"
+    ],
+    "documents": [
+      "Applicant Declaration Form (due 19 October 2026)",
+      "Degree certificate and official final transcript",
+      "Postgraduate Assessment and Scholarship Main Application forms"
+    ]
+  },
+  {
+    "id": "beit-trust-postgraduate-scholarships-2027",
+    "title": "Beit Trust Postgraduate Scholarships 2027",
+    "organization": "The Beit Trust",
+    "category": "scholarships",
+    "country": "Zambia, Zimbabwe & Malawi",
+    "funding": "Fully Funded",
+    "deadline": "2027-02-12",
+    "featured": false,
+    "verified": true,
+    "level": "Master's Degree",
+    "link": "https://beittrust.org.uk/beit-trust-scholarships/",
+    "description": "A UK charitable trust funding one year of taught postgraduate study in the UK or two years in South Africa for students from Zambia, Zimbabwe, and Malawi who intend to return home after graduating. Applications open through eight UK and four South African partner universities on 1 December 2026, across development-focused fields such as health, engineering, education, and agriculture.",
+    "benefits": [
+      "Full tuition and academic fees paid directly to the university",
+      "Personal maintenance/living allowance",
+      "UK visa costs and flights",
+      "Arrival and laptop allowances"
+    ],
+    "requirements": [
+      "National or permanent resident of Zambia, Zimbabwe, or Malawi",
+      "Intend to return to your home country after your studies",
+      "Applying for a one-year taught Master's in the UK or two-year taught Master's in South Africa",
+      "Field of study in a developmental discipline (health/medicine, engineering, education, economic growth, agriculture, conservation) — MBA programmes not eligible"
+    ],
+    "documents": [
+      "Online application via the Beit Trust's application portal",
+      "Academic transcripts and degree certificate",
+      "Offer of, or application to, a partner university programme"
+    ]
   }
 ]
