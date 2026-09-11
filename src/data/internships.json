@@ -490,5 +490,37 @@
       "Certificate of English Proficiency from the previous institute of study.",
       "If your last degree was not in English, you will have to take the IELTS test."
     ]
+  },
+  {
+    "id": "tesla-internship-program",
+    "title": "Tesla Internship Program",
+    "organization": "Tesla",
+    "category": "internships",
+    "country": "Global",
+    "funding": "Paid",
+    "deadline": "Varies",
+    "featured": false,
+    "verified": true,
+    "level": "Current undergraduate and graduate students",
+    "link": "https://www.tesla.com/careers/internships",
+    "description": "Tesla's official internship hub covering engineering, manufacturing, software, and business roles worldwide. Interns must commit to a minimum 12-week, full-time, on-site term — apply directly to individual openings as Tesla posts them.",
+    "source": "opportunitiesinfo.com",
+    "sourceUrl": "https://opportunitiesinfo.com/tesla-internship-program-2025/"
+  },
+  {
+    "id": "clifford-chance-cyber-security-virtual-programme",
+    "title": "Clifford Chance Cyber Security Virtual Experience Programme",
+    "organization": "Clifford Chance (hosted on Forage)",
+    "category": "internships",
+    "country": "Global",
+    "funding": "Free",
+    "deadline": "Ongoing",
+    "featured": false,
+    "verified": true,
+    "level": "Students interested in law and legal practice",
+    "link": "https://www.theforage.com/virtual-internships/prototype/33CKX5eTKH3dXer7X/Clifford-Chance-Virtual-Experience-Programme",
+    "description": "A free, self-paced virtual work simulation (about 6-7 hours) built by Clifford Chance, walking participants through advising a client on cyber security incident response and GDPR compliance as a lawyer would. Completion earns a certificate for your CV or LinkedIn.",
+    "source": "opportunitiesinfo.com",
+    "sourceUrl": "https://opportunitiesinfo.com/cyber-security-online-internship-2026/"
   }
 ]
