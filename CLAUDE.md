@@ -77,6 +77,19 @@ links (`src/components/layout/Navbar.jsx` — the "More" dropdown, not the prima
 `src/components/home/CategorySection.jsx`). Don't start this without confirming it's actually wanted —
 it's a different scope than "add some listings."
 
+## After adding/changing listings: ping IndexNow
+
+```bash
+npm run submit-indexnow   # notifies Bing, Yandex, Seznam.cz etc. of every route
+```
+
+Pulls the same route list the sitemap uses (`scripts/routes.js`) and submits it to
+`api.indexnow.org` in one request, so participating search engines prioritize re-crawling instead
+of waiting on their own schedule. The key file (`public/02a46e325eab4fc5b7d028184214e86a.txt`) must
+stay deployed — IndexNow verifies ownership by fetching it before accepting a submission. Google
+doesn't participate in IndexNow, so this doesn't help Google directly; Search Console's URL
+Inspection "Request Indexing" is still the only lever there.
+
 ## Build & verify before pushing
 
 ```bash

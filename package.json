@@ -10,7 +10,8 @@
     "postbuild": "node scripts/prerender.js",
     "lint": "eslint .",
     "preview": "vite preview",
-    "fetch-opportunities": "node scripts/fetch-opportunities.js"
+    "fetch-opportunities": "node scripts/fetch-opportunities.js",
+    "submit-indexnow": "node scripts/submit-indexnow.mjs"
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.3.3",
