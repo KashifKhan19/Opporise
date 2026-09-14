@@ -900,5 +900,424 @@
       "Ability to analyze environmental, geophysical and spatial datasets",
       "On-site position at Invenergy's downtown Chicago office"
     ]
+  },
+  {
+    "id": "boozallen-geospatial-data-analyst-130293",
+    "title": "Geospatial Data Analyst",
+    "organization": "Booz Allen Hamilton",
+    "category": "jobs",
+    "country": "Arlington, Virginia, United States",
+    "funding": "Paid",
+    "salary": "$62,000 – $141,000 a year",
+    "deadline": "Ongoing",
+    "featured": false,
+    "verified": true,
+    "level": "Bachelor's + 7 years' experience, or Master's + 5 years' (active Secret clearance required)",
+    "link": "https://careers.boozallen.com/careers/JobDetail?jobId=130293",
+    "description": "Booz Allen is hiring a Geospatial Data Analyst in Arlington, VA to compile and analyze GIS data for law-enforcement investigations, producing heat maps, terrain analyses and pattern-of-life visualizations for stakeholder decision-making.",
+    "requirements": [
+      "Active Secret security clearance",
+      "Experience with ArcGIS and scripting for GIS data-pipeline work",
+      "Ability to create geospatial visualizations and mentor junior analysts"
+    ]
+  },
+  {
+    "id": "hii-geo-spatial-analyst-30140",
+    "title": "Geo-Spatial Analyst",
+    "organization": "HII (Mission Technologies)",
+    "category": "jobs",
+    "country": "St. Louis, Missouri, United States (remote eligible)",
+    "funding": "Paid",
+    "salary": "$74,074 – $95,000 a year",
+    "deadline": "Ongoing",
+    "featured": false,
+    "verified": true,
+    "level": "5 years' experience with a Bachelor's (or equivalent combinations); no clearance required",
+    "link": "https://jobs.hii-tsd.com/job/St_-Louis%2C-MO-Geo-Spatial-Analyst-30140-Remo/1426789200/",
+    "description": "HII's Mission Technologies division is hiring a Geo-Spatial Analyst to build geospatial products for defense and intelligence customers, managing spatial databases and producing mission-ready maps in an Agile team environment.",
+    "requirements": [
+      "3+ years' ArcGIS Pro experience",
+      "2+ years working in Agile environments, with JIRA or a comparable workflow tool",
+      "Strong Excel-based data analysis skills"
+    ]
+  },
+  {
+    "id": "bayer-sr-cyber-security-analyst-cirt-1397482533",
+    "title": "Sr Cyber Security Analyst / CIRT Analyst",
+    "organization": "Bayer",
+    "category": "jobs",
+    "country": "Creve Coeur, Missouri, United States",
+    "funding": "Paid",
+    "salary": "$122,892 – $184,338 a year",
+    "deadline": "Ongoing",
+    "featured": false,
+    "verified": true,
+    "level": "Experienced (Bachelor's in computer science, IT or related field)",
+    "link": "https://jobs.bayer.com/job/Creve-Coeur-Sr-Cyber-Security-AnalystCIRT-Analyst-Miss/1397482533/",
+    "description": "Bayer's global Cyber Defense Center is hiring a Senior Cyber Security/CIRT Analyst in Creve Coeur, MO to investigate sophisticated cyberattacks with minimal supervision, including on-call incident-response rotation.",
+    "requirements": [
+      "Substantial experience investigating complex cyberattacks",
+      "Technical proficiency across web, SQL, scripting, endpoints and server management",
+      "Root-cause analysis expertise and strong performance under pressure"
+    ]
+  },
+  {
+    "id": "integrated-intel-solutions-business-ops-program-mgmt-analyst-l3",
+    "title": "Business Operations and Program Management Support Analyst – L3",
+    "organization": "Integrated Intel Solutions",
+    "category": "jobs",
+    "country": "Arnold, Missouri, United States",
+    "funding": "Paid",
+    "salary": "Varies by experience",
+    "deadline": "Ongoing",
+    "featured": false,
+    "verified": true,
+    "level": "Mid-level",
+    "link": "https://app.loxo.co/job/MTUxNzQtNDYzNnJjNzVmano1NTF4Zw==",
+    "description": "Integrated Intel Solutions is hiring a mid-level analyst in Arnold, MO to support government program-management activities — monitoring cost/schedule/performance metrics, maintaining acquisition documentation and reviewing contractor deliverables.",
+    "requirements": [
+      "Demonstrated experience monitoring and reporting on cost, schedule, performance and risk",
+      "Experience supporting the acquisition lifecycle, including key acquisition documents"
+    ]
+  },
+  {
+    "id": "midwestbankcentre-credit-analyst-i-2242",
+    "title": "Credit Analyst I",
+    "organization": "Midwest BankCentre",
+    "category": "jobs",
+    "country": "St. Louis, Missouri, United States",
+    "funding": "Paid",
+    "salary": "Varies by experience",
+    "deadline": "Ongoing",
+    "featured": false,
+    "verified": true,
+    "level": "Entry-level (Bachelor's in finance, accounting or related field, or equivalent experience)",
+    "link": "https://jobs.dayforcehcm.com/en-US/midwestbankcentre/CANDIDATEPORTAL/jobs/2242",
+    "description": "Midwest BankCentre, a St. Louis community bank, is hiring a Credit Analyst I to independently assess creditworthiness for commercial banking customers — spreading financial statements, producing cash-flow analysis and supporting loan reviews.",
+    "requirements": [
+      "Bachelor's degree in finance, accounting or a related field, or equivalent experience",
+      "Basic knowledge of accounting principles, financial markets and financial-statement analysis",
+      "Proficiency in Microsoft Word and Excel"
+    ]
+  },
+  {
+    "id": "wsdot-travel-data-analyst-5467912",
+    "title": "Travel Data Analyst (Transportation Planning Technician 3)",
+    "organization": "Washington State Department of Transportation (WSDOT)",
+    "category": "jobs",
+    "country": "Tumwater, Washington, United States",
+    "funding": "Paid",
+    "salary": "$59,760 – $80,496 a year",
+    "deadline": "2026-09-15",
+    "featured": false,
+    "verified": true,
+    "level": "Full-time, permanent",
+    "link": "https://www.governmentjobs.com/careers/washington/jobs/5467912/travel-data-analyst-transportation-planning-technician-3",
+    "description": "WSDOT is hiring a Travel Data Analyst in Tumwater, WA to collect, analyze and report statewide traffic-count data, monitor data accuracy and fulfill data requests, with a flexible/hybrid (potentially fully remote) work arrangement.",
+    "requirements": [
+      "Strong attention to detail, critical thinking and analysis skills on medium-to-large datasets",
+      "Ability to work independently with limited supervision",
+      "Computer literacy including databases and Microsoft Office"
+    ]
+  },
+  {
+    "id": "infoblox-ai-solution-specialist-7960",
+    "title": "AI Solution Specialist",
+    "organization": "Infoblox",
+    "category": "jobs",
+    "country": "Tacoma, Washington, United States",
+    "funding": "Paid",
+    "salary": "$61,800 – $89,100 a year plus corporate bonus",
+    "deadline": "Ongoing",
+    "featured": false,
+    "verified": true,
+    "level": "Bachelor's degree (Master's/MBA a plus)",
+    "link": "https://efpv.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/7960",
+    "description": "Infoblox is hiring an AI Solution Specialist in Tacoma, WA to design and scale practical AI agents and copilots (Glean, Microsoft Copilot) that translate business problems into production-ready automation across the company.",
+    "requirements": [
+      "Hands-on experience with AI/automation platforms (Glean, Copilot Studio, Power Automate or similar)",
+      "Ability to map workflows, define requirements and break work into testable steps",
+      "Comfort exploring data with AI copilots or BI tools to define KPIs"
+    ]
+  },
+  {
+    "id": "tiktok-strategy-data-analyst-ecommerce-a27170a",
+    "title": "TikTok Shop – Strategy & Data Analyst, E-Commerce",
+    "organization": "TikTok",
+    "category": "jobs",
+    "country": "Seattle, Washington, United States",
+    "funding": "Paid",
+    "salary": "$115,520 – $198,360 a year",
+    "deadline": "Ongoing",
+    "featured": false,
+    "verified": true,
+    "level": "Bachelor's degree + 5 years' experience",
+    "link": "https://lifeattiktok.com/search/7619081961436924213",
+    "description": "TikTok Shop's E-commerce Strategy team is hiring a Strategy & Data Analyst in Seattle to set growth targets, run market-segmentation research and turn data into recommendations that shape the US e-commerce business.",
+    "requirements": [
+      "Strong analytical skills and proficiency in SQL/Python",
+      "Experience in strategic consulting and analysis",
+      "Ability to quickly grasp business context and identify key data-driven drivers"
+    ]
+  },
+  {
+    "id": "neighborhood-house-people-culture-data-analyst",
+    "title": "People and Culture Data Analyst",
+    "organization": "Neighborhood House",
+    "category": "jobs",
+    "country": "Seattle, Washington, United States",
+    "funding": "Paid",
+    "salary": "$34.12 – $37.90 an hour",
+    "deadline": "Ongoing",
+    "featured": false,
+    "verified": true,
+    "level": "Bachelor's degree + 2 years' HRIS/People-data-analysis experience",
+    "link": "https://secure6.saashr.com/ta/6155635.careers?ShowJob=705069705",
+    "description": "Neighborhood House, a Seattle/South King County human-services nonprofit, is hiring a People and Culture Data Analyst to maintain its UKG Ready/Kronos HRIS, build compensation and turnover reports, and support compliance auditing — posted until filled.",
+    "requirements": [
+      "Minimum two years' HRIS administration and/or People-data-analysis experience",
+      "Intermediate SQL and Excel skills; Power BI a plus",
+      "Hybrid role with occasional onsite meetings in Seattle"
+    ]
+  },
+  {
+    "id": "blueorigin-configuration-data-management-analyst-iii-r69769",
+    "title": "Configuration / Data Management Analyst III",
+    "organization": "Blue Origin",
+    "category": "jobs",
+    "country": "Greater Seattle Area, United States (also Huntsville AL, Denver CO, Los Angeles CA)",
+    "funding": "Paid",
+    "salary": "$102,721 – $156,882.60 a year (varies by location)",
+    "deadline": "Ongoing",
+    "featured": false,
+    "verified": true,
+    "level": "AA/AS or BA/BS + 6 years' configuration-management experience",
+    "link": "https://blueorigin.wd5.myworkdayjobs.com/en-US/BlueOrigin/job/Greater-Seattle-Area/Configuration---Data-Management-Analyst-III_R69769",
+    "description": "Blue Origin is hiring a Configuration/Data Management Analyst III to manage change requests, facilitate change boards and maintain known-configuration across the engine product lifecycle for safe, repeatable spaceflight.",
+    "requirements": [
+      "6+ years' direct product configuration-management experience",
+      "4+ years' experience in a highly regulated environment (aerospace, nuclear, government, medical device)",
+      "U.S. citizen/national, permanent resident, or lawfully admitted refugee/asylee (export-control requirement)"
+    ]
+  },
+  {
+    "id": "boeing-customer-operations-iam-analyst-100501037072",
+    "title": "Customer Operations and Identity & Access Management Business Systems & Data Analyst",
+    "organization": "Boeing",
+    "category": "jobs",
+    "country": "Seattle, Washington, United States",
+    "funding": "Paid",
+    "salary": "$102,850 – $139,150 a year",
+    "deadline": "2026-09-15",
+    "featured": false,
+    "verified": true,
+    "level": "Mid-level (3+ years' Identity & Access Management experience)",
+    "link": "https://jobs.boeing.com/job/seattle/customer-operations-and-identity-and-access-management-business-systems-and-data-analyst/185/100501037072",
+    "description": "Boeing Global Services is hiring a hybrid Customer Operations and IAM Business Systems & Data Analyst in Seattle to support Federated Access Onboarding — analyzing support data, resolving access issues and coordinating with product and security teams.",
+    "requirements": [
+      "3+ years' experience with Identity & Access Management solutions",
+      "3+ years' experience with Azure/AWS/Google Cloud services",
+      "3+ years' MS SharePoint administration and MS Power Apps experience"
+    ]
+  },
+  {
+    "id": "deloitte-analytics-insights-engineer-ii-366335",
+    "title": "Analytics and Insights Engineer II",
+    "organization": "Deloitte",
+    "category": "jobs",
+    "country": "United States (43 locations)",
+    "funding": "Paid",
+    "salary": "$91,100 – $179,500 a year",
+    "deadline": "Ongoing",
+    "featured": false,
+    "verified": true,
+    "level": "Bachelor's degree or equivalent professional experience",
+    "link": "https://apply.deloitte.com/en_US/careers/InviteToApply?jobId=366335",
+    "description": "Deloitte is hiring an Analytics and Insights Engineer II across 43 US locations to build marketing-analytics solutions, design customer-journey measurement frameworks and turn data into executive-level insights using Tableau, Google Analytics and Adobe Analytics.",
+    "requirements": [
+      "2+ years' experience managing digital marketing/advertising analytics",
+      "1+ years' experience with Adobe Customer Journey Analytics (CJA)",
+      "Legal authorization to work in the U.S. without sponsorship; up to 30% travel"
+    ]
+  },
+  {
+    "id": "esg-whitestar-gis-analyst-5743d2a648",
+    "title": "GIS Analyst",
+    "organization": "ESG (Whitestar Data Products)",
+    "category": "jobs",
+    "country": "United States",
+    "funding": "Paid",
+    "salary": "Varies by experience",
+    "deadline": "Ongoing",
+    "featured": false,
+    "verified": true,
+    "level": "5+ years' GIS experience (GISP a plus)",
+    "link": "https://apply.workable.com/esgusa/j/5743D2A648/",
+    "description": "ESG is hiring a GIS Analyst to maintain and enhance its Whitestar parcel, wells and cultural-feature data products — mapping, digitizing polygons, quality-controlling layers and supporting client tech inquiries with Python/ArcGIS/FME.",
+    "requirements": [
+      "5+ years' experience in a GIS role or equivalent",
+      "Proficiency with Esri stack, FME, PostgreSQL/PostGIS and Python scripting",
+      "Bachelor's degree in Computer Science, GIS or Geography"
+    ]
+  },
+  {
+    "id": "seh-mep-mechanical-engineer-jr100669",
+    "title": "MEP Mechanical Engineer",
+    "organization": "SEH (Short Elliott Hendrickson)",
+    "category": "jobs",
+    "country": "Denver, Colorado, United States",
+    "funding": "Paid",
+    "salary": "$70,000 – $90,000 a year",
+    "deadline": "Ongoing",
+    "featured": false,
+    "verified": true,
+    "level": "Entry-level (Bachelor's in mechanical engineering or related discipline)",
+    "link": "https://sehinc.wd12.myworkdayjobs.com/en-US/SEH/job/Denver-CO/MEP-Mechanical-Engineer_JR100669",
+    "description": "SEH, a 100% employee-owned engineering firm, is hiring an MEP Mechanical Engineer in Denver to design HVAC and plumbing systems, perform engineering calculations, and prepare Revit construction plans and technical reports.",
+    "requirements": [
+      "Bachelor's degree in mechanical engineering or a closely related discipline",
+      "Previous experience or coursework with Revit",
+      "Authorized to work in the U.S. without visa sponsorship"
+    ]
+  },
+  {
+    "id": "seh-senior-trail-civil-engineer-project-manager-jr100703",
+    "title": "Senior Trail Civil Engineer / Project Manager",
+    "organization": "SEH (Short Elliott Hendrickson)",
+    "category": "jobs",
+    "country": "Denver, Colorado, United States (Remote-Colorado option)",
+    "funding": "Paid",
+    "salary": "$120,000 – $150,000 a year",
+    "deadline": "Ongoing",
+    "featured": false,
+    "verified": true,
+    "level": "Senior (10+ years' trail/recreation experience preferred, PE/PLA/AICP/PMP a plus)",
+    "link": "https://sehinc.wd12.myworkdayjobs.com/en-US/SEH/job/Denver-CO/Senior-Trail-Civil-Engineer--Project-Manager_JR100703",
+    "description": "SEH is hiring a Senior Trail Civil Engineer/Project Manager to lead trail, greenway and active-transportation projects across its West Region — from visioning and permitting through construction documents, with hybrid/remote flexibility considered.",
+    "requirements": [
+      "Bachelor's degree in landscape architecture, civil engineering, planning or related field",
+      "Professional licensure/certification (PLA, PE, AICP or PMP) or ability to obtain it",
+      "Demonstrated project-management experience leading multidisciplinary trail/recreation projects"
+    ]
+  },
+  {
+    "id": "halff-gis-analyst-i-114e7684",
+    "title": "GIS Analyst I",
+    "organization": "Halff",
+    "category": "jobs",
+    "country": "Austin, Texas, United States",
+    "funding": "Paid",
+    "salary": "Varies by experience",
+    "deadline": "Ongoing",
+    "featured": false,
+    "verified": true,
+    "level": "New graduates (December 2026 or May 2027) welcome",
+    "link": "https://halff.rec.pro.ukg.net/HAL1501HAIC/JobBoard/44c6b7ed-cc49-4627-8bf6-667350b560ee/OpportunityDetail?opportunityId=114e7684-405e-45ec-955e-d52113e15373&postingId=43cea2ee-a3ee-4bde-a0dd-26d8cbd9edd9",
+    "description": "Halff, a full-service infrastructure consulting firm, is hiring a GIS Analyst I in its Austin, TX office to collect and compile geospatial information, creating maps and figures that support engineering-consulting projects.",
+    "requirements": [
+      "Bachelor's or Master's degree in Geography, GIS, Civil or Environmental Engineering, or related field",
+      "Experience with Esri GIS software (ArcMap 10.8, ArcGIS Pro 2.9+)",
+      "Model Builder or Python for workflow automation preferred"
+    ]
+  },
+  {
+    "id": "eversource-data-analyst-gis-mapping-analytics-r-031855",
+    "title": "Data Analyst, GIS, Mapping and Analytics (Hybrid)",
+    "organization": "Eversource Energy",
+    "category": "jobs",
+    "country": "Berlin, Connecticut, United States",
+    "funding": "Paid",
+    "salary": "$88,630 – $98,480 a year",
+    "deadline": "2026-09-18",
+    "featured": false,
+    "verified": true,
+    "level": "Bachelor's in Computer Science/Engineering + 3 years' Esri experience",
+    "link": "https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/Berlin-CT/Data-Analyst--GIS--Mapping-and-Analytics--Hybrid-Schedule-_R-031855",
+    "description": "Eversource Energy is hiring a hybrid GIS Data Analyst in Berlin, CT to run complex spatial analysis on its electrical-system GIS data, building dashboards, maps and reports that combine ArcGIS, work-management and outage data.",
+    "requirements": [
+      "3+ years' experience with ESRI/ArcGIS in spatial and relational data analysis",
+      "Strong knowledge of FME, SQL, Python and REST",
+      "Bachelor's in Computer Science, Engineering or related quantitative field (GISP preferred)"
+    ]
+  },
+  {
+    "id": "eversource-associate-financial-analyst-r-031654",
+    "title": "Associate Financial Analyst",
+    "organization": "Eversource Energy",
+    "category": "jobs",
+    "country": "Westwood, Massachusetts, United States (also Berlin, CT)",
+    "funding": "Paid",
+    "salary": "$71,650 – $79,610 a year",
+    "deadline": "Ongoing",
+    "featured": false,
+    "verified": true,
+    "level": "Entry-level (0-3 years' experience)",
+    "link": "https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/Westwood-MA/Associate-Financial-Analyst_R-031654",
+    "description": "Eversource Energy is hiring an Associate Financial Analyst to support its corporate operating plan — building monthly financial and projection reports, and assisting with the annual budget process across all operating companies.",
+    "requirements": [
+      "Bachelor's degree in Accounting or Finance, or equivalent work experience",
+      "Strong MS Office skills and ability to analyze financial data",
+      "0-3 years' relevant experience"
+    ]
+  },
+  {
+    "id": "prescientedge-senior-geospatial-analyst-2917",
+    "title": "Senior Geospatial Analyst",
+    "organization": "Prescient Edge",
+    "category": "jobs",
+    "country": "Fort Gordon, Georgia, United States",
+    "funding": "Paid",
+    "salary": "Varies by experience",
+    "deadline": "Ongoing",
+    "featured": false,
+    "verified": true,
+    "level": "Master's + 5 years', or Bachelor's + 10 years' (active TS/SCI with CI Polygraph required)",
+    "link": "https://prescientedge.hua.hrsmart.com/hr/ats/Posting/view/2917/0",
+    "description": "Prescient Edge, a Veteran-Owned Small Business, is hiring a Senior Geospatial Analyst at Fort Gordon, GA to support a federal intelligence client, working across Esri ArcGIS, QGIS, MapBox and spatial databases (Oracle, MSSQL, PostGIS).",
+    "requirements": [
+      "Active TS/SCI security clearance with CI Polygraph capability",
+      "Expertise with Esri ArcGIS, QGIS, MapBox and GeoServer",
+      "Experience with spatial databases and DoD/intelligence-community systems"
+    ]
+  },
+  {
+    "id": "realmone-target-analyst-reporter-ftgordon",
+    "title": "Target Analyst Reporter",
+    "organization": "RealmOne",
+    "category": "jobs",
+    "country": "Fort Gordon, Georgia, United States",
+    "funding": "Paid",
+    "salary": "Competitive (varies by level)",
+    "deadline": "Ongoing",
+    "featured": false,
+    "verified": true,
+    "level": "High school diploma + 6 years' up to Doctoral + 7 years' (active clearance with appropriate polygraph required)",
+    "link": "https://realmone.com/job/target-analyst-reporter-4/",
+    "description": "RealmOne is hiring a Target Analyst Reporter at Fort Gordon, GA to research, analyze and report synthesized intelligence products from SIGINT and other sources, supporting mission collection, cyber-analysis and reporting requirements.",
+    "requirements": [
+      "Active security clearance with appropriate polygraph",
+      "Experience with SIGINT reporting and agency-specific analytic tools",
+      "Background in collection, cyber analysis or intelligence work"
+    ]
+  },
+  {
+    "id": "northwest-r1-board-certified-behavior-analyst-5545226",
+    "title": "Board Certified Behavior Analyst",
+    "organization": "Northwest R-1 School District",
+    "category": "jobs",
+    "country": "House Springs, Missouri, United States",
+    "funding": "Paid",
+    "salary": "Varies by experience",
+    "deadline": "Ongoing",
+    "featured": false,
+    "verified": true,
+    "level": "Missouri teaching certification (elementary/middle, counseling or special education preferred)",
+    "link": "https://www.schoolspring.com/jobdetail?jobId=5545226",
+    "description": "Northwest R-1 School District is hiring a Board Certified Behavior Analyst in House Springs, MO to design student intervention plans, coach staff on trauma-informed practices, and coordinate crisis-response support across the district — posted until filled.",
+    "requirements": [
+      "Current Missouri teaching certification (elementary/middle school, school counseling or special education preferred)",
+      "Knowledge of trauma-informed practices and Social Emotional Learning (SEL)",
+      "Ability to maintain a flexible schedule and respond to urgent requests"
+    ]
   }
 ]
