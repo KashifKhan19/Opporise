@@ -12,12 +12,6 @@
       "runtimeExecutable": "npm",
       "runtimeArgs": ["run", "preview", "--", "--port", "4173", "--strictPort"],
       "port": 4173
-    },
-    {
-      "name": "video-generator-frontend",
-      "runtimeExecutable": "npm",
-      "runtimeArgs": ["--prefix", "C:/Users/sunsh/vidgen-frontend", "run", "dev", "--", "--port", "5174", "--strictPort"],
-      "port": 5174
     }
   ]
 }
