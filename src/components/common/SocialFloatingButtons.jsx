@@ -1,3 +1,4 @@
+import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { Heart } from "lucide-react";
 import { FaWhatsapp, FaLinkedin } from "react-icons/fa";
@@ -9,8 +10,32 @@ import { WHATSAPP_GROUP_URL, LINKEDIN_GROUP_URL } from "../../config/social";
 // smaller icon buttons so all three are visible together without three
 // competing full-width pills.
 export default function SocialFloatingButtons() {
+  // Fixed positioning keeps this cluster pinned to the viewport corner even
+  // once a visitor scrolls all the way to the bottom — on narrow screens
+  // that meant it sat on top of (and clipped) the footer's copyright line,
+  // since the footer's own content doesn't scroll away like page content
+  // does. Hiding the cluster once the footer is on screen fixes the overlap
+  // with no loss of functionality: the footer already links to WhatsApp,
+  // LinkedIn and Donate itself.
+  const [hidden, setHidden] = useState(false);
+
+  useEffect(() => {
+    const footer = document.getElementById("site-footer");
+    if (!footer) return;
+
+    const observer = new IntersectionObserver(([entry]) => setHidden(entry.isIntersecting), {
+      rootMargin: "0px 0px -80px 0px",
+    });
+    observer.observe(footer);
+    return () => observer.disconnect();
+  }, []);
+
   return (
-    <div className="fixed bottom-5 right-5 z-40 flex flex-col items-end gap-3">
+    <div
+      className={`fixed bottom-5 right-5 z-40 flex flex-col items-end gap-3 transition-opacity duration-200 ${
+        hidden ? "pointer-events-none opacity-0" : "opacity-100"
+      }`}
+    >
       <Link
         to="/donate"
         aria-label="Support Opporise"

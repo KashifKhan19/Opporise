@@ -26,7 +26,7 @@ const companyLinks = [
 
 export default function Footer() {
   return (
-    <footer className="bg-slate-900 text-white">
+    <footer id="site-footer" className="bg-slate-900 text-white">
       <div className="mx-auto max-w-7xl px-6 py-20">
         <div className="grid gap-12 md:grid-cols-2 lg:grid-cols-4">
           {/* Brand */}
