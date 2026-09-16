@@ -105,7 +105,9 @@ export default function Footer() {
 
         <div className="mt-16 border-t border-slate-700 pt-8">
           <div className="flex flex-col items-center justify-between gap-5 md:flex-row">
-            <p className="text-sm text-slate-400">© {new Date().getFullYear()} Opporise. All rights reserved.</p>
+            <p className="text-sm text-slate-400">
+              © {new Date().getFullYear()} Wynatra. Opporise is a Wynatra product. · Ideas, built.
+            </p>
             <p className="flex items-center gap-2 text-sm text-slate-400">
               Made with
               <Heart size={16} className="fill-red-500 text-red-500" />
