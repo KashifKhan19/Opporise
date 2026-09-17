@@ -12,7 +12,7 @@
     "verified": true,
     "level": "Entry-level to experienced",
     "link": "https://careers.un.org/jobopenings",
-    "description": "Official UN job-opening portal for professional, general service and field roles."
+    "description": "The United Nations recruits directly through this portal for Secretariat roles worldwide — professional, general-service and field positions — plus the competitive Young Professionals Programme exam for early-career applicants."
   },
   {
     "id": "undp-jobs",
@@ -27,7 +27,7 @@
     "verified": true,
     "level": "Early-career to experienced",
     "link": "https://www.undp.org/careers",
-    "description": "Official UNDP portal for current vacancies, fellowships and early-career programmes."
+    "description": "UNDP, the UN's lead development agency operating in roughly 170 countries, lists its country-office and headquarters vacancies here, alongside fellowship and early-career routes."
   },
   {
     "id": "unicef-careers",
@@ -42,7 +42,7 @@
     "verified": true,
     "level": "Entry-level to experienced",
     "link": "https://jobs.unicef.org/",
-    "description": "Official UNICEF recruitment portal with country-office and global vacancies."
+    "description": "UNICEF's own recruitment site for its child-focused humanitarian and development mandate, covering headquarters roles and country-office vacancies across more than 190 countries and territories."
   },
   {
     "id": "world-bank-jobs",
@@ -57,7 +57,7 @@
     "verified": true,
     "level": "Students to experienced professionals",
     "link": "https://www.worldbank.org/en/about/careers",
-    "description": "Official World Bank Group career portal, including young-professional and current vacancy routes."
+    "description": "The World Bank Group's careers hub spans its constituent institutions (including IBRD and IFC), with a well-known Young Professionals Program alongside standard experienced-hire vacancies."
   },
   {
     "id": "who-jobs",
@@ -72,7 +72,7 @@
     "verified": true,
     "level": "Entry-level to experienced",
     "link": "https://www.who.int/careers",
-    "description": "Official WHO careers and recruitment information."
+    "description": "WHO's official careers portal for the UN's specialized health agency, listing technical, medical and administrative vacancies at its Geneva headquarters and regional and country offices."
   },
   {
     "id": "iom-careers",
@@ -87,7 +87,7 @@
     "verified": true,
     "level": "Entry-level to experienced",
     "link": "https://www.iom.int/careers",
-    "description": "Official IOM careers portal for international and local vacancies."
+    "description": "The International Organization for Migration's recruitment portal, covering field-heavy roles in migration management, emergency response and displacement support across its worldwide mission network."
   },
   {
     "id": "eu-careers",
@@ -102,7 +102,7 @@
     "verified": true,
     "level": "Graduates and professionals",
     "link": "https://eu-careers.europa.eu/en",
-    "description": "Official recruitment portal for EU institutions, agencies and bodies."
+    "description": "EPSO, the European Personnel Selection Office, runs recruitment for the European Commission and other EU institutions through this portal — competitive entrance exams (concours) are the standard route into permanent roles."
   },
   {
     "id": "nato-careers",
@@ -117,7 +117,7 @@
     "verified": true,
     "level": "Graduates and professionals",
     "link": "https://www.nato.int/cps/en/natohq/recruit-wide.htm",
-    "description": "Official NATO recruitment information and current vacancies."
+    "description": "NATO's international staff recruitment portal, covering civilian roles supporting the alliance's political and military coordination work at its Brussels headquarters and other NATO bodies."
   },
   {
     "id": "oecd-jobs",
@@ -132,7 +132,7 @@
     "verified": true,
     "level": "Graduates and professionals",
     "link": "https://www.oecd.org/en/about/careers.html",
-    "description": "Official OECD recruitment, internship and young-associate programme information."
+    "description": "The OECD's careers site for its Paris headquarters, with a Young Associates Programme aimed at early-career economists and policy analysts alongside standard professional vacancies."
   },
   {
     "id": "unesco-careers",
@@ -147,7 +147,7 @@
     "verified": true,
     "level": "Graduates and professionals",
     "link": "https://careers.unesco.org/",
-    "description": "Official UNESCO careers portal for professional and support roles."
+    "description": "UNESCO's recruitment portal for its education, science, culture and communication mandate, based primarily at its Paris headquarters with field-office roles worldwide."
   },
   {
     "id": "google-students",
@@ -177,7 +177,7 @@
     "verified": true,
     "level": "Students and graduates",
     "link": "https://careers.microsoft.com/v2/global/en/universityinternship",
-    "description": "Official Microsoft student, graduate and early-in-profession hiring routes."
+    "description": "Microsoft's dedicated student and new-graduate hiring site, covering its software engineering internship programme and full-time early-in-career roles across its global offices."
   },
   {
     "id": "unhcr-careers",
@@ -222,7 +222,7 @@
     "verified": true,
     "level": "Graduates and professionals",
     "link": "https://www.fao.org/employment/en/",
-    "description": "Official FAO employment portal for professional, general service and consultancy roles."
+    "description": "FAO's employment portal for the UN's food and agriculture agency, covering professional, general-service and consultancy roles focused on food security and sustainable agriculture worldwide."
   },
   {
     "id": "ilo-careers",
@@ -237,7 +237,7 @@
     "verified": true,
     "level": "Graduates and professionals",
     "link": "https://www.ilo.org/careers",
-    "description": "Official ILO recruitment information for headquarters and field-office vacancies."
+    "description": "The International Labour Organization's recruitment portal for its tripartite mandate spanning governments, employers and workers, with headquarters and field-office vacancy listings."
   },
   {
     "id": "adb-careers",
@@ -252,7 +252,7 @@
     "verified": true,
     "level": "Graduates and professionals",
     "link": "https://www.adb.org/work-with-us/careers",
-    "description": "Official ADB careers portal, including its Young Professionals Program and current vacancies."
+    "description": "The Asian Development Bank's careers hub, headquartered in Manila, with a Young Professionals Program alongside standard vacancies focused on poverty reduction and infrastructure financing across Asia-Pacific."
   },
   {
     "id": "afdb-careers",
@@ -267,7 +267,7 @@
     "verified": true,
     "level": "Graduates and professionals",
     "link": "https://www.afdb.org/en/about/careers",
-    "description": "Official AfDB recruitment portal for professional and Young Professionals Program roles."
+    "description": "The African Development Bank's recruitment portal, headquartered in Abidjan, with its own Young Professionals Program and vacancies centred on infrastructure and development financing across Africa."
   },
   {
     "id": "iadb-careers",
@@ -297,7 +297,7 @@
     "verified": true,
     "level": "Graduates and experienced professionals",
     "link": "https://www2.deloitte.com/global/en/careers/careers.html",
-    "description": "Official global Deloitte careers portal, including graduate and campus hiring programmes by country."
+    "description": "Deloitte's global graduate and campus recruiting hub, one of the 'Big Four' professional-services firms, linking out to country-specific hiring pages for audit, tax, consulting and advisory roles."
   },
   {
     "id": "pwc-careers",
@@ -312,7 +312,7 @@
     "verified": true,
     "level": "Graduates and experienced professionals",
     "link": "https://www.pwc.com/gx/en/careers.html",
-    "description": "Official global PwC careers hub linking to graduate and experienced-hire openings by territory."
+    "description": "PwC's global careers hub — another of the 'Big Four' — for graduate schemes and experienced-hire roles across audit, tax and consulting by territory."
   },
   {
     "id": "ey-careers",
@@ -327,7 +327,7 @@
     "verified": true,
     "level": "Graduates and experienced professionals",
     "link": "https://www.ey.com/en_gl/careers",
-    "description": "Official EY careers portal covering graduate programmes and experienced-hire roles worldwide."
+    "description": "EY's global careers portal, covering its graduate programmes and experienced-hire vacancies across assurance, tax, strategy and consulting worldwide."
   },
   {
     "id": "kpmg-careers",
@@ -342,7 +342,7 @@
     "verified": true,
     "level": "Graduates and experienced professionals",
     "link": "https://home.kpmg/xx/en/home/careers.html",
-    "description": "Official global KPMG careers hub linking to member-firm graduate and professional openings."
+    "description": "KPMG's global careers hub, the fourth of the 'Big Four' accounting networks, linking to member-firm graduate and professional vacancies by country."
   },
   {
     "id": "mckinsey-careers",
@@ -357,7 +357,7 @@
     "verified": true,
     "level": "Graduates and experienced professionals",
     "link": "https://www.mckinsey.com/careers",
-    "description": "Official McKinsey careers site for consulting, analyst and specialist recruiting worldwide."
+    "description": "McKinsey & Company's own recruiting site for its management consulting practice, covering business analyst, associate and specialist hiring tracks worldwide."
   },
   {
     "id": "imf-careers",

@@ -162,7 +162,6 @@ export default function OpportunityDetailPage() {
                 image={item.thumbnail || defaultImage}
                 type="article"
                 jsonLd={buildJsonLd(item, categoryKey)}
-                noindex={status.expired}
             />
 
             {status.expired && (
