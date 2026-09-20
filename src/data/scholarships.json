@@ -110,6 +110,12 @@
       "Two academic references",
       "Degree certificates and transcripts",
       "Language proficiency proof (English or German, per programme)"
+    ],
+    "about": "DAAD (the German Academic Exchange Service) is Germany's national agency for supporting international academic exchange, jointly run by German universities and student bodies with primary funding from the German Federal Foreign Office. Its Study Scholarships programme is one of DAAD's largest funding lines, supporting master's-level study at German universities across virtually every academic discipline rather than being limited to one field.",
+    "howToApply": [
+      "Search DAAD's own scholarship database for the specific programme and country-of-origin combination that applies to you, since DAAD runs many distinct scholarship lines with different eligibility rules.",
+      "Contact the relevant DAAD regional office or German embassy in your country to confirm the exact application channel, as some DAAD scholarships are applied for directly online and others through a national partner organization.",
+      "Submit your application with all required documents (transcripts, letters of recommendation, a study/research proposal) well before the programme's specific deadline, since DAAD deadlines vary by scholarship line and country."
     ]
   },
   {
@@ -218,6 +224,12 @@
       "Master's application via ETH's eApply portal",
       "Master's thesis pre-proposal",
       "Two references (if not already required for admission)"
+    ],
+    "about": "The Excellence Scholarship & Opportunity Programme (ESOP) is ETH Zurich's own merit-based scholarship for incoming master's students, combining an Excellence Scholarship (academic merit) with an Opportunity Programme (financial need) track. It's one of the more selective master's funding routes at ETH Zurich, requiring a strong bachelor's academic record, and is assessed as part of your master's programme application rather than through a separate process.",
+    "howToApply": [
+      "Apply for admission to an ETH Zurich master's programme first, since ESOP eligibility is tied to your programme application, not a standalone process.",
+      "Submit the ESOP application through ETH Zurich's own online system within the specific scholarship deadline, which is typically earlier than the general master's application deadline.",
+      "Provide a strong academic transcript and any required recommendation letters, since ESOP selection weighs academic excellence heavily relative to other master's funding at ETH Zurich."
     ]
   },
   {
@@ -249,6 +261,12 @@
       "McCall MacBain online application",
       "Two reference forms",
       "Separate McGill graduate programme application"
+    ],
+    "about": "The McCall MacBain Scholarship is Canada's largest and most prominent merit-based graduate scholarship, funding a master's or professional degree at McGill University alongside a structured leadership development programme. It was established through a major gift from John and Marcy McCall MacBain and is explicitly modeled on scholarships like the Rhodes, selecting scholars for leadership potential and character alongside academic record.",
+    "howToApply": [
+      "Apply for admission to a McGill University graduate or professional programme, since McCall MacBain Scholars must also be independently admissible to McGill.",
+      "Complete the separate McCall MacBain Scholarship application, including its specific essays and reference requirements, by the programme's own deadline.",
+      "If shortlisted, take part in the programme's Selection Weekend, which includes group and individual interview components held in Montreal."
     ]
   },
   {
@@ -831,12 +849,18 @@
       "Motivation Letter or Statement of Purpose of the student",
       "Official TOEFL/IELTS Certificate",
       "Official GRE Scores are required"
+    ],
+    "about": "KAUST (King Abdullah University of Science and Technology) is a graduate-only research university in Saudi Arabia focused on science and engineering, and funds every admitted student by default rather than through a separate competitive scholarship application — admission itself carries full funding, covering tuition, a living stipend, housing and health insurance. This all-funded model is a deliberate part of KAUST's strategy to attract top international graduate researchers.",
+    "howToApply": [
+      "Apply for admission to a KAUST graduate programme (master's or PhD) directly through the university's own admissions portal — there's no separate scholarship application, since funding is automatic upon admission.",
+      "Submit required documents including transcripts, standardized test scores where applicable, and letters of recommendation as part of the single admissions application.",
+      "Note that KAUST admits on a rolling basis across the year, so checking current application rounds on its official site is worthwhile rather than assuming one fixed annual deadline."
     ]
   },
   {
     "id": "commonwealth-shared-scholarships-in-uk-2026",
     "title": "Commonwealth Shared Scholarships 2027-28 in UK [Fully Funded] | Free Study in UK",
-    "organization": "Top Universities of the UK",
+    "organization": "Commonwealth Scholarship Commission (UK)",
     "category": "scholarships",
     "country": "United Kingdom (UK)",
     "funding": "Fully Funded",
@@ -845,7 +869,7 @@
     "verified": true,
     "level": "Master’s and PhD Degrees",
     "link": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-phd-scholarships-for-least-developed-countries-and-vulnerable-states/",
-    "description": "Now open: Commonwealth Shared Scholarships 2027-28 in UK, run by Top Universities of the UK for Master’s and PhD Degrees applicants with ties in United Kingdom (UK), offered on a fully funded basis. The deadline to apply is 20 October 2026.",
+    "description": "Commonwealth Shared Scholarships 2027-28 are funded jointly by the UK's Commonwealth Scholarship Commission and a participating UK university, open to Master's and PhD applicants from eligible Commonwealth countries, offered on a fully funded basis. The deadline to apply is 20 October 2026.",
     "source": "opportunitiesinfo.com",
     "sourceUrl": "https://opportunitiesinfo.com/commonwealth-shared-scholarships-in-uk-2026/",
     "benefits": [
@@ -878,6 +902,12 @@
       "A Study Plan for a master’s thesis study.",
       "It is necessary to provide two recommendation letters.",
       "English proficiency certificate from the former school."
+    ],
+    "about": "Commonwealth Shared Scholarships are funded jointly by the UK government's Commonwealth Scholarship Commission and a participating UK university, aimed specifically at students from least-developed and lower-income Commonwealth countries who wouldn't otherwise be able to study in the UK. Unlike some other Commonwealth Scholarship categories, Shared Scholarships fund taught master's study and are restricted to a specific list of eligible courses and partner universities that changes each year.",
+    "howToApply": [
+      "Check the Commonwealth Scholarship Commission's current list of eligible Shared Scholarship courses and partner universities, since only specific listed courses qualify each year.",
+      "Confirm your country is on the eligible least-developed/lower-income Commonwealth countries list for this scholarship category specifically.",
+      "Apply directly through the partner university's own application system referencing the Commonwealth Shared Scholarship, following that university's specific process and deadline."
     ]
   },
   {
@@ -909,6 +939,12 @@
       "Submit your university’s English Proficiency Certificate or English Test Scores.",
       "A remark about yourself",
       "Updated curriculum vitae for academic essays (CV)."
+    ],
+    "about": "The Doha Institute for Graduate Studies is a graduate-only research university in Qatar focused on the social sciences and humanities, teaching primarily in Arabic, and funds the significant majority of its admitted students through institutional scholarships covering tuition, accommodation and a monthly stipend. Its scholarship model is similar to KAUST's in that funding is closely tied to admission rather than requiring a wholly separate competitive application.",
+    "howToApply": [
+      "Apply for admission to a Doha Institute graduate programme directly through the university's own admissions portal.",
+      "Indicate your interest in institutional scholarship funding as part of the same admissions application, since most funding decisions are made alongside the admissions decision itself.",
+      "Submit required documents (transcripts, a statement of purpose, and Arabic or English proficiency evidence depending on the programme) within the admissions cycle's stated deadline."
     ]
   },
   {
@@ -943,6 +979,12 @@
       "Recommendation Letters (three):",
       "GMAT or GRE scores",
       "IELTS / TOEFL are mandatory."
+    ],
+    "about": "The Oxford Pershing Square Graduate Scholarships are funded by the Pershing Square Foundation and awarded through Oxford's Saïd Business School, funding the school's MBA programme for candidates who show strong potential for both business leadership and a genuine commitment to social or civic impact. It's evaluated as part of the standard Oxford MBA application process rather than through a separate application.",
+    "howToApply": [
+      "Apply for the University of Oxford's MBA programme through Saïd Business School's own admissions system, since Pershing Square Scholars are selected from within the standard MBA applicant pool.",
+      "Indicate your interest in the scholarship within the MBA application itself, typically through an additional scholarship-specific essay or statement.",
+      "Submit your complete MBA application (GMAT/GRE score, references, essays) by the relevant Oxford MBA application round deadline, since scholarship consideration follows the MBA programme's own round structure."
     ]
   },
   {
@@ -1085,6 +1127,12 @@
       "Passport",
       "Research Proposal or Study Plan.",
       "An English Proficiency Certificate or test in the English language is a plus point for getting a scholarship."
+    ],
+    "about": "The Eiffel Excellence Scholarship Programme is funded by the French Ministry for Europe and Foreign Affairs and administered through Campus France, supporting master's and PhD study at French institutions for high-potential international students, prioritizing fields like engineering, economics, law and political science. Unlike scholarships you apply for directly, Eiffel applications must be submitted by the French host institution on the student's behalf, not by the student themselves.",
+    "howToApply": [
+      "First secure admission or a strong application in progress at a French higher education institution, since that institution — not you directly — submits the Eiffel Scholarship nomination.",
+      "Discuss Eiffel Scholarship nomination with your prospective French institution's international office early, as they manage a limited number of nominations and set their own internal deadline ahead of Campus France's.",
+      "Ensure your academic file (transcripts, references, prior achievements) is strong, since the nominating institution typically selects only its most competitive applicants to put forward."
     ]
   },
   {
@@ -1124,6 +1172,12 @@
       "Recommendation Letter (two)",
       "Personal Statement of the student",
       "Research proposal"
+    ],
+    "about": "The Skoll Scholarship is funded by the Skoll Foundation and awarded through Oxford's Saïd Business School specifically to MBA candidates with a track record in social entrepreneurship — founding or playing a leading role in an organization addressing a significant social or environmental problem. It's evaluated on demonstrated entrepreneurial and social-impact experience rather than general leadership potential alone.",
+    "howToApply": [
+      "Apply for Oxford's MBA programme through Saïd Business School, since Skoll Scholars are selected from within the standard MBA applicant pool.",
+      "Prepare to demonstrate a genuine, verifiable track record in social entrepreneurship as part of your application, since this is the scholarship's core selection criterion.",
+      "Submit your complete MBA application by the relevant application round deadline, since Skoll Scholarship consideration follows Oxford's MBA round structure."
     ]
   },
   {
@@ -1352,7 +1406,7 @@
   {
     "id": "turkiye-burslari-scholarships-in-turkey-2026",
     "title": "Turkiye Burslari Scholarships 2027-28 in Turkey [Fully Funded] | Study abroad in Turkey",
-    "organization": "Turkish Universities",
+    "organization": "Türkiye Bursları (Presidency for Turks Abroad and Related Communities, YTB)",
     "category": "scholarships",
     "country": "Turkey",
     "funding": "Fully Funded",
@@ -1361,7 +1415,7 @@
     "verified": true,
     "level": "Undergraduate, Master’s and PhD Degrees",
     "link": "https://turkiyeburslari.gov.tr/applysteps",
-    "description": "Hosted by Turkish Universities, Turkiye Burslari Scholarships 2027-28 in Turkey is open to Undergraduate, Master’s and PhD Degrees applicants, offered on a fully funded basis. The deadline to apply is 20 February 2027.",
+    "description": "Turkiye Burslari Scholarships 2027-28, administered by Turkey's Presidency for Turks Abroad and Related Communities (YTB), are open to Undergraduate, Master's and PhD applicants at Turkish universities, offered on a fully funded basis. The deadline to apply is 20 February 2027.",
     "source": "opportunitiesinfo.com",
     "sourceUrl": "https://opportunitiesinfo.com/turkiye-burslari-scholarships-in-turkey-2026/",
     "benefits": [
@@ -1395,6 +1449,12 @@
       "A Chinese language or English language course is required.",
       "An acceptance letter is also required.",
       "A valid passport is required."
+    ],
+    "about": "Türkiye Bursları (Türkiye Scholarships) is the Turkish government's national international scholarship programme, administered by the Presidency for Turks Abroad and Related Communities (YTB), funding undergraduate, master's and PhD study at Turkish universities for students from across the world. It's one of the largest government-funded international scholarship programmes globally by number of countries reached, and includes a mandatory year of Turkish language preparation for most award holders before their degree begins.",
+    "howToApply": [
+      "Check your eligibility and the specific university/programme quotas for your country on the official Türkiye Bursları portal, since available programmes and slots vary by country and year.",
+      "Complete the online application entirely through the official turkiyeburslari.gov.tr portal — Türkiye Bursları does not accept applications through any other channel or intermediary.",
+      "Prepare for a mandatory Turkish language preparation year if you're not already proficient, since most scholarship tracks require this before your actual degree programme starts."
     ]
   },
   {
@@ -1520,6 +1580,12 @@
       "A concise resume/CV is required.",
       "Statement of purpose or motivational letter.",
       "Two letters of recommendation."
+    ],
+    "about": "Open Doors is a Russian government-backed scholarship and olympiad programme that gives international students a route to fully funded study at Russian universities, run in partnership with a large network of participating Russian higher education institutions. Selection for many Open Doors tracks runs through an academic olympiad-style competition rather than a conventional application and interview process, a distinctive feature compared to most other government scholarship programmes.",
+    "howToApply": [
+      "Register on the official Open Doors platform and review which of its scholarship tracks (bachelor's, master's, PhD) match your current academic level.",
+      "Complete the programme's olympiad-style selection stage where applicable, since many Open Doors tracks are decided through this competitive academic assessment rather than a standard application review.",
+      "Select your preferred participating Russian universities and programmes as part of the platform's process, since final placement depends on both your result and available university slots."
     ]
   },
   {
@@ -1562,6 +1628,12 @@
       "A valid Passport or ID card",
       "Recent Photograph",
       "Two Recommendation Letters"
+    ],
+    "about": "The Lester B. Pearson International Scholarship is the University of Toronto's most prestigious undergraduate entrance scholarship for international students, covering full tuition, books and residence fees for the full four years of an undergraduate degree. It's awarded to students identified through the university's regular admissions process — there's no separate scholarship application form to fill out.",
+    "howToApply": [
+      "Apply for undergraduate admission to the University of Toronto in the normal way, since Pearson Scholars are identified from within the general applicant pool rather than through a separate application.",
+      "Check whether your school participates in the scholarship's nomination process, since some entry routes depend on a school-level nomination rather than self-application.",
+      "Submit a strong, complete application with any required supplementary essays by the University of Toronto's international application deadline, since consideration depends on the strength of your regular admissions file."
     ]
   },
   {
@@ -1599,6 +1671,12 @@
       "Passport for international Students.",
       "Two Recommendation letters from the Last institution.",
       "English Test Score if Your Mother Language is not English."
+    ],
+    "about": "The Clarendon Scholarship is the University of Oxford's own flagship graduate scholarship scheme, funded by Oxford University Press and covering full tuition and a living stipend for graduate study across every division of the university. Unlike college-specific or subject-specific Oxford scholarships, Clarendon is university-wide and considers every eligible graduate applicant automatically as part of the standard admissions process.",
+    "howToApply": [
+      "Apply for a graduate course at the University of Oxford through the standard graduate admissions system, ensuring you meet the relevant funding deadline for your course.",
+      "No separate Clarendon application is needed — eligible applicants are automatically considered for the scholarship based on their graduate admissions application.",
+      "Submit a strong, complete graduate application (references, transcripts, personal statement), since Clarendon award decisions are based entirely on the strength of that same admissions file."
     ]
   },
   {
@@ -1678,6 +1756,12 @@
       "Two letters of recommendation.",
       "An English proficiency certificate from the previous institute.",
       "IELTS score if your last education was not in English."
+    ],
+    "about": "The Gates Scholarship is a highly selective, fully funded undergraduate scholarship funded by the Bill & Melinda Gates Foundation for outstanding, Pell-eligible minority high school seniors in the United States. It's distinct from the Gates Cambridge Scholarship (which funds graduate study at Cambridge) — this programme instead funds a full undergraduate degree at any US college or university the student is admitted to.",
+    "howToApply": [
+      "Confirm you meet the programme's specific eligibility criteria, including being a Pell-eligible, minority high school senior in the United States with U.S. citizenship or permanent residency.",
+      "Complete the online Gates Scholarship application, including required essays and letters of recommendation, ahead of its published annual deadline.",
+      "Apply for and gain admission to an accredited US college or university independently, since the Gates Scholarship funds your attendance rather than handling admissions itself."
     ]
   },
   {
@@ -1771,6 +1855,12 @@
       "Two Recommendation Letters.",
       "Verification of Identity (Passport or National ID).",
       "Proof of effective English skills."
+    ],
+    "about": "This scholarship is part of DAAD's EPOS (Development-Related Postgraduate Courses) programme, which funds students from developing countries pursuing specific master's programmes at German universities explicitly designed with development-policy relevance — in this case, a postgraduate programme at Heidelberg University. EPOS scholarships are tied to particular pre-approved programmes rather than any degree at the university, so eligibility depends on being accepted into the specific listed course.",
+    "howToApply": [
+      "Confirm the specific Heidelberg University postgraduate programme this EPOS scholarship applies to, since EPOS funds particular pre-approved courses rather than any Heidelberg master's degree.",
+      "Apply for admission to that specific programme directly with the university, as EPOS scholarship consideration is generally handled alongside the programme's own admissions process.",
+      "Check DAAD's EPOS programme page for the country-of-origin and professional-experience requirements, since EPOS scholarships specifically target applicants from developing countries with relevant prior work experience."
     ]
   },
   {
@@ -2008,6 +2098,12 @@
       "Short Resume/CV. Tips to Write a Powerful CV to Get a Scholarship or a Job",
       "Copy of passport.",
       "Previous academic transcripts."
+    ],
+    "about": "Yale University is a private Ivy League research university that meets 100% of demonstrated financial need for every admitted undergraduate student, without requiring a separate scholarship application — Yale's financial aid is need-based rather than merit-based, and international students are evaluated under the same need-blind admissions policy as domestic applicants.",
+    "howToApply": [
+      "Apply for undergraduate admission to Yale through the Common Application or Coalition Application, since financial aid consideration is built into the standard admissions process rather than a separate scholarship application.",
+      "Submit the CSS Profile (and any Yale-specific financial aid forms) alongside your admissions application so your demonstrated financial need can be assessed.",
+      "Meet Yale's financial aid application deadlines, which generally align closely with its admissions deadlines rather than running on a separate later timeline."
     ]
   },
   {
