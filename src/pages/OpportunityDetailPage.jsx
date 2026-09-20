@@ -153,6 +153,21 @@ export default function OpportunityDetailPage() {
     // relevant to go next.
     const related = dataset.filter((other) => other.id !== item.id).slice(0, 4);
 
+    // Most listings don't carry a hand-curated benefits/requirements/documents
+    // array (those are reserved for richer categories like government-jobs).
+    // Previously the missing case fell back to the same hardcoded, often
+    // untrue filler text ("Official certification & guidance upon
+    // completion", a fixed 4-item document list) on every such page —
+    // identical boilerplate repeated across hundreds of listings, which is
+    // exactly the kind of thin/duplicate content that gets a site flagged.
+    // Deriving from fields every listing actually has (funding/salary,
+    // level) keeps the fallback both truthful and listing-specific; when
+    // there's nothing real to show (documents), the section is omitted
+    // instead of inventing one.
+    const benefitsList = item.benefits?.length > 0 ? item.benefits : item.funding || item.salary ? [item.funding || item.salary] : null;
+    const requirementsList = item.requirements?.length > 0 ? item.requirements : item.level ? [`Target level: ${item.level}`] : null;
+    const documentsList = item.documents?.length > 0 ? item.documents : null;
+
     return (
         <div className="min-h-screen bg-slate-50 text-slate-800 pb-12">
             <SEO
@@ -251,56 +266,55 @@ export default function OpportunityDetailPage() {
 
                         <hr className="my-6 border-slate-200" />
 
-                        <section>
-                            <h2 className="text-2xl font-bold text-slate-900 mb-4">
-                                {categoryKey === "jobs" || categoryKey === "internships" ? "Benefits & Compensation" : "Coverage & Financial Benefits"}
-                            </h2>
-                            <ul className="space-y-3">
-                                {(item.benefits || [
-                                    item.funding || item.salary || "Fully Supported / Verified",
-                                    "Comprehensive support coverage provided",
-                                    "Official certification & guidance upon completion",
-                                ]).map((benefit, i) => (
-                                    <li key={i} className="flex items-start gap-3 text-slate-700">
-                                        <CheckCircle2 size={20} className="text-green-600 shrink-0 mt-0.5" />
-                                        <span>{benefit}</span>
-                                    </li>
-                                ))}
-                            </ul>
-                        </section>
+                        {benefitsList && (
+                            <>
+                                <section>
+                                    <h2 className="text-2xl font-bold text-slate-900 mb-4">
+                                        {categoryKey === "jobs" || categoryKey === "internships" ? "Benefits & Compensation" : "Coverage & Financial Benefits"}
+                                    </h2>
+                                    <ul className="space-y-3">
+                                        {benefitsList.map((benefit, i) => (
+                                            <li key={i} className="flex items-start gap-3 text-slate-700">
+                                                <CheckCircle2 size={20} className="text-green-600 shrink-0 mt-0.5" />
+                                                <span>{benefit}</span>
+                                            </li>
+                                        ))}
+                                    </ul>
+                                </section>
+                                <hr className="my-6 border-slate-200" />
+                            </>
+                        )}
 
-                        <hr className="my-6 border-slate-200" />
+                        {requirementsList && (
+                            <>
+                                <section>
+                                    <h2 className="text-2xl font-bold text-slate-900 mb-4">Requirements & Eligibility</h2>
+                                    <ul className="space-y-3">
+                                        {requirementsList.map((req, i) => (
+                                            <li key={i} className="flex items-start gap-3 text-slate-700">
+                                                <BadgeCheck size={20} className="text-blue-600 shrink-0 mt-0.5" />
+                                                <span>{req}</span>
+                                            </li>
+                                        ))}
+                                    </ul>
+                                </section>
+                                <hr className="my-6 border-slate-200" />
+                            </>
+                        )}
 
-                        <section>
-                            <h2 className="text-2xl font-bold text-slate-900 mb-4">Requirements & Eligibility</h2>
-                            <ul className="space-y-3">
-                                {(item.requirements || [
-                                    "Open to eligible candidates globally or specified regions",
-                                    `Target Level: ${item.level || "All Experience Levels / Students"}`,
-                                ]).map((req, i) => (
-                                    <li key={i} className="flex items-start gap-3 text-slate-700">
-                                        <BadgeCheck size={20} className="text-blue-600 shrink-0 mt-0.5" />
-                                        <span>{req}</span>
-                                    </li>
-                                ))}
-                            </ul>
-                        </section>
-
-                        <hr className="my-6 border-slate-200" />
-
-                        <section>
-                            <h2 className="text-2xl font-bold text-slate-900 mb-4">Required Documents</h2>
-                            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm text-slate-700">
-                                {(item.documents || ["Resume / CV", "Identification / Passport", "Transcripts / Certificates", "Recommendation / Cover Letter"]).map(
-                                    (doc, i) => (
+                        {documentsList && (
+                            <section>
+                                <h2 className="text-2xl font-bold text-slate-900 mb-4">Required Documents</h2>
+                                <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm text-slate-700">
+                                    {documentsList.map((doc, i) => (
                                         <div key={i} className="flex items-center gap-2 p-3 bg-slate-50 rounded-xl border border-slate-200">
                                             <FileText size={16} className="text-blue-600" />
                                             {doc}
                                         </div>
-                                    )
-                                )}
-                            </div>
-                        </section>
+                                    ))}
+                                </div>
+                            </section>
+                        )}
                     </div>
 
                     <div className="space-y-6">

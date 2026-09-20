@@ -4,6 +4,7 @@ import OpportunityGrid from "../components/common/OpportunityGrid";
 import SearchBar from "../components/common/SearchBar";
 import FilterBar from "../components/common/FilterBar";
 import UniversityFinder from "../components/common/UniversityFinder";
+import CategoryIntro from "../components/common/CategoryIntro";
 import FAQSection from "../components/common/FAQSection";
 import SEO from "../components/seo/SEO";
 import useOpportunities from "../hooks/useOpportunities";
@@ -31,6 +32,20 @@ export default function Admissions() {
         <h1 className="text-3xl font-extrabold text-slate-900">University Admissions</h1>
         <p className="text-slate-600">Find open admissions and degree intakes globally.</p>
       </div>
+
+      <CategoryIntro>
+        <p>
+          Admissions listings here are open application windows into a degree program itself — the process of getting accepted, as distinct
+          from the funding covered on our Scholarships page. Many students apply to a matching pair from both pages at once, since a funded
+          scholarship offer usually still requires you to hold or be actively pursuing an admission place at the same institution.
+        </p>
+        <p>
+          Across almost every listing you'll need academic transcripts (often requiring official translation), a statement of purpose,
+          reference letters, and standardized test scores where the program requires them — gathering these once, in digital form, before you
+          start any single application saves real time. There's no rule against applying to multiple countries in the same cycle, and hedging
+          across 2-3 is standard practice; just track each university's specific document formatting requirements separately.
+        </p>
+      </CategoryIntro>
 
       <UniversityFinder />
 

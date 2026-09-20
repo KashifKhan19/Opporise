@@ -5,6 +5,7 @@ import OpportunityGrid from "../components/common/OpportunityGrid";
 import EventsFeed from "../components/common/EventsFeed";
 import SearchBar from "../components/common/SearchBar";
 import FilterBar from "../components/common/FilterBar";
+import CategoryIntro from "../components/common/CategoryIntro";
 import FAQSection from "../components/common/FAQSection";
 import SEO from "../components/seo/SEO";
 import useOpportunities from "../hooks/useOpportunities";
@@ -44,6 +45,19 @@ export default function Events() {
       </section>
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12 mt-12">
+        <CategoryIntro>
+          <p>
+            We keep the bar for what counts as an "event" here deliberately narrow: academic conferences, hackathons, case competitions,
+            workshops and fellowship info sessions with a real, dated registration deadline. Generic recurring webinars or meetups without a
+            clear start date don't fit the deadline-driven format the rest of this site uses, so we leave those out.
+          </p>
+          <p>
+            What an event is actually worth to your applications varies by type — a hackathon or case competition gives you a concrete project
+            to cite, an academic conference is genuinely valuable if you're presenting research, and a fellowship info session is mostly useful
+            for direct access to program officers and alumni. Weigh that against the time cost before committing.
+          </p>
+        </CategoryIntro>
+
         <section>
           <div className="mb-6">
             <h2 className="text-2xl font-bold text-slate-900">Featured Events</h2>
