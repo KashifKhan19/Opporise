@@ -1,6 +1,7 @@
 import { Link } from "react-router-dom";
 import { ArrowUpRight } from "lucide-react";
 import pakistanJobs from "../data/pakistan-jobs.json";
+import CategoryIntro from "../components/common/CategoryIntro";
 import FAQSection from "../components/common/FAQSection";
 import SEO from "../components/seo/SEO";
 import { getCategoryFaq, buildFaqJsonLd } from "../data/faq";
@@ -44,6 +45,38 @@ export default function PakistanJobs() {
           each with a real closing date pulled from the official advertisement. Pick an organization
           below to see its current open posts.
         </p>
+
+        <div className="mt-10">
+          <CategoryIntro>
+            <h2 className="text-xl font-bold text-slate-900">How Pakistan's Public Service Commissions Work</h2>
+            <p>
+              Pakistan's government recruitment runs through a two-tier structure: FPSC (the Federal Public Service Commission) hires for
+              federal ministries and departments, while BPSC (Balochistan), PPSC (Punjab), SPSC (Sindh) and KPPSC (Khyber Pakhtunkhwa) each
+              recruit separately for their own provincial government. A vacancy advertised by one commission doesn't apply to jobs in another
+              province or at the federal level — the organization shown on each listing here tells you exactly which one issued it.
+            </p>
+            <p>
+              Almost every post requires a domicile certificate matching the zone or district you're applying under, since provincial
+              commissions allocate vacancies by zone under each province's own recruitment policy. Most posts also require both a written
+              screening test and an interview, though a minority of specialist or senior posts — particularly ones reserved for already-serving
+              or retired officers being absorbed into a new cadre — are sometimes filled by interview alone. The "mode of test" detail in each
+              official advertisement is the definitive source on which path a given post follows.
+            </p>
+            <p>
+              Application fees are typically paid through the commission's own online banking channels — 1Link, mobile banking apps like
+              JazzCash or Easypaisa, or over-the-counter at a member bank — tied to a PSID generated on that commission's own website. A
+              departmental posting advertised outside a commission sometimes uses a bank draft or postal order instead. Whatever method a
+              specific advertisement states is the one to follow; there's no single universal payment process across all of Pakistan's
+              commissions.
+            </p>
+            <p>
+              Closing dates in Pakistani government recruitment are treated strictly — postal delays are not grounds for a late submission,
+              and applications received after the advertised closing date are not accepted under any circumstances. If you miss one cycle,
+              similar posts are typically re-advertised in a future consolidated advertisement, so a listing marked "Deadline passed" here is
+              worth checking back on rather than writing off permanently.
+            </p>
+          </CategoryIntro>
+        </div>
 
         <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {organizations.map(({ organization, slug, entries }) => (

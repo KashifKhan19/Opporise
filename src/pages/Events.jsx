@@ -46,6 +46,7 @@ export default function Events() {
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12 mt-12">
         <CategoryIntro>
+          <h2 className="text-xl font-bold text-slate-900">What Counts as an Event Here, and Why It's Worth Your Time</h2>
           <p>
             We keep the bar for what counts as an "event" here deliberately narrow: academic conferences, hackathons, case competitions,
             workshops and fellowship info sessions with a real, dated registration deadline. Generic recurring webinars or meetups without a
@@ -53,8 +54,15 @@ export default function Events() {
           </p>
           <p>
             What an event is actually worth to your applications varies by type — a hackathon or case competition gives you a concrete project
-            to cite, an academic conference is genuinely valuable if you're presenting research, and a fellowship info session is mostly useful
-            for direct access to program officers and alumni. Weigh that against the time cost before committing.
+            to cite, an academic conference is genuinely valuable if you're presenting research (less so if you're only attending), and a
+            fellowship info session is mostly useful for direct access to program officers and alumni. Weigh that against the time cost before
+            committing to one, especially for anything requiring travel.
+          </p>
+          <p>
+            Both in-person and virtual formats show up here, and we note when an event is fully virtual or hybrid, since that materially
+            changes whether travel funding or a visa is even a consideration. Some professional conferences do charge a registration fee even
+            for students — often with an early-bird discount for registering well before the event — while most student-focused hackathons and
+            organization-run summits are free; the funding/coverage field on each card tells you which before you commit.
           </p>
         </CategoryIntro>
 

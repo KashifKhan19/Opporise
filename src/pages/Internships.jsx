@@ -25,6 +25,7 @@ export default function Internships() {
         faq={<FAQSection title="Internship FAQs" items={faqItems} />}
       >
         <CategoryIntro>
+          <h2 className="text-xl font-bold text-slate-900">What to Know Before Applying to an Internship</h2>
           <p>
             Internships don't require prior full-time work experience by design — what actually moves the needle in most applications is
             relevant coursework, a personal project, or a portfolio, not a job history you haven't had the chance to build yet. The curated
@@ -35,6 +36,19 @@ export default function Internships() {
             Pay varies a lot by sector — corporate and larger-NGO internships are commonly paid, while research and public-sector placements
             (UN agencies, some university labs) are more often unpaid or stipend-only — and we show it explicitly wherever the posting states
             it. If nothing's shown, the official link is the place to confirm before you apply.
+          </p>
+          <p>
+            Visa sponsorship for an international internship is decided entirely by the employer, not by us or by any general rule — larger
+            multinational companies are more likely to sponsor a short-term work or training visa than a small local organization, and a fully
+            remote internship sidesteps the question entirely. For a competitive program at a large organization, expect roughly 4-8 weeks from
+            application to a final decision, often across one or two interview rounds; smaller organizations and rolling-basis internships can
+            move in under two weeks.
+          </p>
+          <p>
+            One pattern worth watching for regardless of how legitimate a listing looks: a real internship never asks you to pay a "placement
+            fee," a "training deposit," or a charge to "confirm your seat." That's the most common internship scam structure, particularly for
+            remote and study-abroad-adjacent programs — verify anything that asks for money directly with the organization's own published
+            contact details, not the ones on the offer itself.
           </p>
         </CategoryIntro>
         <LiveJobsFeed mode="internships" />
