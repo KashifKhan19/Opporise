@@ -167,6 +167,11 @@ export default function OpportunityDetailPage() {
     const benefitsList = item.benefits?.length > 0 ? item.benefits : item.funding || item.salary ? [item.funding || item.salary] : null;
     const requirementsList = item.requirements?.length > 0 ? item.requirements : item.level ? [`Target level: ${item.level}`] : null;
     const documentsList = item.documents?.length > 0 ? item.documents : null;
+    // Verified, listing-specific background and application-process detail —
+    // deliberately opt-in (only added where researched against the official
+    // source) rather than derived/guessed, unlike the fields above.
+    const aboutOrganization = item.about || null;
+    const howToApplySteps = item.howToApply?.length > 0 ? item.howToApply : null;
 
     return (
         <div className="min-h-screen bg-slate-50 text-slate-800 pb-12">
@@ -264,6 +269,16 @@ export default function OpportunityDetailPage() {
                             </p>
                         </section>
 
+                        {aboutOrganization && (
+                            <>
+                                <hr className="my-6 border-slate-200" />
+                                <section>
+                                    <h2 className="text-2xl font-bold text-slate-900 mb-4">About {item.organization || "the Organization"}</h2>
+                                    <p className="text-slate-600 leading-relaxed">{aboutOrganization}</p>
+                                </section>
+                            </>
+                        )}
+
                         <hr className="my-6 border-slate-200" />
 
                         {benefitsList && (
@@ -303,16 +318,35 @@ export default function OpportunityDetailPage() {
                         )}
 
                         {documentsList && (
+                            <>
+                                <section>
+                                    <h2 className="text-2xl font-bold text-slate-900 mb-4">Required Documents</h2>
+                                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm text-slate-700">
+                                        {documentsList.map((doc, i) => (
+                                            <div key={i} className="flex items-center gap-2 p-3 bg-slate-50 rounded-xl border border-slate-200">
+                                                <FileText size={16} className="text-blue-600" />
+                                                {doc}
+                                            </div>
+                                        ))}
+                                    </div>
+                                </section>
+                                {howToApplySteps && <hr className="my-6 border-slate-200" />}
+                            </>
+                        )}
+
+                        {howToApplySteps && (
                             <section>
-                                <h2 className="text-2xl font-bold text-slate-900 mb-4">Required Documents</h2>
-                                <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm text-slate-700">
-                                    {documentsList.map((doc, i) => (
-                                        <div key={i} className="flex items-center gap-2 p-3 bg-slate-50 rounded-xl border border-slate-200">
-                                            <FileText size={16} className="text-blue-600" />
-                                            {doc}
-                                        </div>
+                                <h2 className="text-2xl font-bold text-slate-900 mb-4">How to Apply</h2>
+                                <ol className="space-y-3">
+                                    {howToApplySteps.map((step, i) => (
+                                        <li key={i} className="flex items-start gap-3 text-slate-700">
+                                            <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-blue-100 text-xs font-bold text-blue-700">
+                                                {i + 1}
+                                            </span>
+                                            <span>{step}</span>
+                                        </li>
                                     ))}
-                                </div>
+                                </ol>
                             </section>
                         )}
                     </div>

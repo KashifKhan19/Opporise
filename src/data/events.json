@@ -27,6 +27,12 @@
     "documents": [
       "NASA Space Apps account registration",
       "Project submission through the official platform by the end of the hackathon weekend"
+    ],
+    "about": "The NASA International Space Apps Challenge is an annual global hackathon where NASA, alongside partner space agencies, poses real challenge statements built around open NASA data, and teams worldwide build a project addressing one over a single weekend. It runs simultaneously across hundreds of local host locations as well as a virtual track, making it accessible regardless of whether there's an in-person event near you.",
+    "howToApply": [
+      "Register for a free account on the official Space Apps Challenge website ahead of the event weekend.",
+      "Choose a local host location near you, or select the fully virtual/global participation track if none is nearby.",
+      "Review the year's published challenge statements in advance so your team can plan an approach before the event weekend begins."
     ]
   },
   {

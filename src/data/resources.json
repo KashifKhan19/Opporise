@@ -24,7 +24,8 @@
     "documents": [
       "Test booking confirmation",
       "Valid photo ID matching your registration"
-    ]
+    ],
+    "about": "IELTS (the International English Language Testing System) is jointly owned and administered by the British Council, IDP and Cambridge English, and is one of the two most widely accepted English proficiency tests for university admission and immigration purposes worldwide, alongside TOEFL. It's offered in both paper-based and computer-delivered formats, and in both a General and an Academic version — the Academic version is the one generally required for university admission."
   },
   {
     "id": "toefl-official",
@@ -104,7 +105,8 @@
     ],
     "documents": [
       "None required to use the advising service"
-    ]
+    ],
+    "about": "EducationUSA is a U.S. Department of State network of over 400 international student advising centers worldwide, providing free, official guidance to students in other countries who are interested in studying at accredited U.S. institutions. Because it's a government-run advising network rather than a commercial agency, it doesn't charge fees or take a placement commission, and its advisors are specifically trained not to favor any particular U.S. institution."
   },
   {
     "id": "daad-scholarship-database",
@@ -130,7 +132,8 @@
     ],
     "documents": [
       "Varies by the specific scholarship selected"
-    ]
+    ],
+    "about": "The DAAD (German Academic Exchange Service) is Germany's national agency for the support of international academic exchange, and its scholarship database is the official, comprehensive listing of funding programmes DAAD itself administers alongside those from German universities and other funding bodies. It's the authoritative source for German-funded scholarship opportunities, since DAAD both runs many of the listed programmes and vets external ones before including them."
   },
   {
     "id": "profellow",

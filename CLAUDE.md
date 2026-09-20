@@ -39,6 +39,17 @@ Richer entries (resources, government-jobs, pakistan-jobs) also carry `benefits[
 a `salary` field. Look at a few existing entries in the target file before adding — match its exact
 shape.
 
+When `benefits`/`requirements`/`documents` are missing, the detail page derives a fallback from
+`funding`/`salary` and `level` instead of showing generic filler — don't add invented, non-specific
+values to these arrays just to fill them in; leave them out if there's nothing real and listing-specific
+to say.
+
+`featured` listings additionally carry optional `about` (2-4 sentences on the organization's real
+background/mandate — well-established facts, not invented specifics like exact rankings, dates or
+contact details you haven't verified) and `howToApply` (a real, verified string array of application
+steps). Both are opt-in and shown as extra detail-page sections only when present — add them for a
+featured listing only once you've verified the specifics against the organization's own site.
+
 ### Non-negotiable sourcing rules
 
 - **Never fabricate a listing, deadline, link, or requirement.** If a detail can't be verified from an

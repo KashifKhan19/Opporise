@@ -268,6 +268,12 @@
       "Local/domicile certificate for the applied zone",
       "Educational degree certificates and transcripts",
       "Downloaded Admission Certificate/Roll No. slip from bpsc.gob.pk"
+    ],
+    "about": "The Balochistan Public Service Commission (BPSC) is the provincial body responsible for merit-based recruitment into Balochistan's provincial government departments, running the written tests and interviews for gazetted and non-gazetted posts advertised by the province. Like Pakistan's other provincial commissions, BPSC recruits under Balochistan's own domicile and zone-based allocation rules rather than a nationwide open pool.",
+    "howToApply": [
+      "Check the official BPSC advertisement for the post's specific eligibility, domicile/zone requirement and required qualifications before applying.",
+      "Submit your application and pay the prescribed fee through BPSC's stated online banking channel within the advertised closing date.",
+      "Prepare for the post's stated mode of test — most BPSC posts require a written screening test followed by an interview, though this varies by post."
     ]
   },
   {
@@ -328,6 +334,12 @@
       "Local/domicile certificate for the applied zone",
       "Educational degree certificates and transcripts",
       "Downloaded Admission Certificate/Roll No. slip from bpsc.gob.pk"
+    ],
+    "about": "The Balochistan Public Service Commission (BPSC) is the provincial body responsible for merit-based recruitment into Balochistan's provincial government departments, running the written tests and interviews for gazetted and non-gazetted posts advertised by the province. Like Pakistan's other provincial commissions, BPSC recruits under Balochistan's own domicile and zone-based allocation rules rather than a nationwide open pool.",
+    "howToApply": [
+      "Check the official BPSC advertisement for the post's specific eligibility, domicile/zone requirement and required qualifications before applying.",
+      "Submit your application and pay the prescribed fee through BPSC's stated online banking channel within the advertised closing date.",
+      "Prepare for the post's stated mode of test, which for legal posts often includes a written law-focused component alongside an interview."
     ]
   },
   {
@@ -390,6 +402,12 @@
       "Relevant educational/professional certificates and testimonials",
       "NOC from current department (for candidates already in government service)",
       "Bank/postal order for the Rs. 1,500 processing fee"
+    ],
+    "about": "Pakistan Railways is the state-owned national railway operator, and recruits for a range of technical, administrative, legal and judicial posts directly through its own departments — including the Directorate of Land Management for roles related to railway land and legal affairs — rather than exclusively through the federal or provincial public service commissions. Departmental postings like this often follow their own recruitment rules distinct from FPSC or provincial commission processes.",
+    "howToApply": [
+      "Check the specific departmental advertisement (published in national newspapers and on Pakistan Railways' official channels) for the post's exact eligibility and required qualifications.",
+      "Submit your application by the stated closing date through the method specified in that advertisement, since departmental postings don't always follow the same online-banking fee process used by BPSC or other commissions.",
+      "Prepare for the post's specific selection process, which for legal postings typically includes an interview and may include a written law-focused test."
     ]
   },
   {
@@ -607,6 +625,12 @@
       "Relevant educational/professional certificates and testimonials",
       "NOC from current department (for candidates already in government service)",
       "Bank/postal order for the Rs. 1,500 processing fee"
+    ],
+    "about": "Pakistan Railways is the state-owned national railway operator, and recruits for a range of technical, administrative, legal and judicial posts directly through its own departments — including the Directorate of Land Management for roles related to railway land and legal affairs — rather than exclusively through the federal or provincial public service commissions. Departmental postings like this often follow their own recruitment rules distinct from FPSC or provincial commission processes.",
+    "howToApply": [
+      "Check the specific departmental advertisement (published in national newspapers and on Pakistan Railways' official channels) for the post's exact eligibility and required qualifications.",
+      "Submit your application by the stated closing date through the method specified in that advertisement.",
+      "Prepare for the post's judicial-focused selection process, which typically includes a written law test and an interview."
     ]
   },
   {

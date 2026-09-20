@@ -31,6 +31,13 @@
       "Two professional or academic references",
       "Degree certificate and transcripts",
       "Valid passport"
+    ],
+    "about": "Chevening is the UK government's flagship international scholarships programme, run by the Foreign, Commonwealth & Development Office (FCDO) and funded through the UK's official development assistance budget. It's designed to build a global network of future leaders with links to the UK, rather than to fund study for its own sake — alumni are expected to return home and apply what they've learned. Chevening funds one-year taught master's degrees at any UK university, and is open to citizens of more than 160 eligible countries and territories.",
+    "howToApply": [
+      "Check your eligibility on the official Chevening website for your specific country, since some criteria (work experience, English requirements) can vary slightly by country.",
+      "Complete the online Chevening application, including the required essays, before the country-specific deadline.",
+      "Apply separately to three different eligible UK university courses that admit Chevening Scholars.",
+      "If shortlisted, attend an interview at the British Embassy or High Commission in your country."
     ]
   },
   {
@@ -64,6 +71,12 @@
       "Research proposal",
       "Academic transcripts and degree certificates",
       "References as required by your nominating agency"
+    ],
+    "about": "The Commonwealth Scholarship Commission in the UK administers scholarships funded by the UK government specifically for citizens of other Commonwealth countries, with a mandate that prioritizes candidates who can demonstrate their study will contribute to development back home. PhD Scholarships are one of several Commonwealth Scholarship categories (alongside Master's and Split-Site awards), and are among the most competitive routes into a fully funded doctorate at a UK university for candidates from developing Commonwealth countries.",
+    "howToApply": [
+      "Confirm your country is eligible and check whether it's classified as a 'developing' or 'high-income' Commonwealth country, since eligibility and funding rules differ.",
+      "Secure conditional or unconditional admission to a UK university's PhD programme, as most Commonwealth Scholarship categories require this before or alongside applying.",
+      "Submit your application through the Commonwealth Scholarship Commission's official online portal by the published deadline."
     ]
   },
   {
@@ -130,6 +143,12 @@
       "Gates Cambridge Statement (approx. 500 words)",
       "Two academic references plus one Gates Cambridge-specific reference",
       "Research proposal (for research degrees)"
+    ],
+    "about": "The Gates Cambridge Scholarship is funded by a donation from the Bill & Melinda Gates Foundation to the University of Cambridge, and funds full-time postgraduate study (master's or PhD) at Cambridge for outstanding applicants from outside the UK. Beyond academic excellence, selection places significant weight on a candidate's potential for leadership and a demonstrated commitment to improving the lives of others — one of the few scholarships built explicitly around that dual criterion.",
+    "howToApply": [
+      "Apply for admission to a postgraduate course at the University of Cambridge through the university's own graduate admissions system, selecting Gates Cambridge as a funding option.",
+      "Complete the Gates Cambridge Scholarship application within the same system, including its specific personal statement on leadership and commitment to improving others' lives.",
+      "Meet the round-specific deadline for your citizenship group — the US-citizens round runs on a separate, earlier timeline from the general international round."
     ]
   },
   {
@@ -163,6 +182,12 @@
       "Letter of support from Swiss academic supervisor",
       "Degree certificates and transcripts",
       "CV and publication list"
+    ],
+    "about": "The Swiss Government Excellence Scholarships are awarded by the Swiss Confederation through the Federal Commission for Scholarships for Foreign Students (FCS), intended to promote international exchange and research cooperation between Switzerland and partner countries. They fund postdoctoral research and, in some cases, PhD study at Swiss universities, and are allocated on a country-by-country quota basis — which is why the application runs through your home country's Swiss embassy rather than one central portal.",
+    "howToApply": [
+      "Contact the Swiss Embassy or the designated national scholarship office in your own country to confirm the country-specific application procedure and deadline.",
+      "Secure a letter of acceptance or agreement to supervise from a professor at a Swiss host university before submitting your application.",
+      "Submit the complete application package through your national selection committee, since Switzerland does not accept direct applications from individuals outside this national-quota process."
     ]
   },
   {
@@ -254,6 +279,12 @@
       "Knight-Hennessy Scholars application",
       "Separate Stanford graduate degree programme application (by 1 December 2026 or the programme's earlier deadline)",
       "Video statement (by invitation)"
+    ],
+    "about": "Knight-Hennessy Scholars is Stanford University's flagship graduate scholarship programme, funding any graduate degree at Stanford (law, medicine, business, engineering or any other school) alongside a structured leadership-development curriculum specific to the programme's own cohort. It was established through a major gift from Nike co-founder Phil Knight and named for him and former Stanford president John Hennessy, and selects a cohort intended to be interdisciplinary and international by design.",
+    "howToApply": [
+      "Apply for admission to your chosen graduate programme at Stanford University, since Knight-Hennessy candidates must also be independently admissible to a Stanford graduate school.",
+      "Submit the separate Knight-Hennessy Scholars application, including its specific essays on leadership and independent thought, by the programme's own deadline.",
+      "If selected as a finalist, take part in the programme's in-person interview process ('Discovery Weekend') held on Stanford's campus."
     ]
   },
   {
@@ -287,6 +318,12 @@
       "Academic transcripts",
       "4-5 letters of recommendation",
       "Proof of citizenship / constituency eligibility"
+    ],
+    "about": "The Rhodes Scholarship, administered by the Rhodes Trust, is one of the oldest international graduate scholarships in the world, funding full-time postgraduate study at the University of Oxford. It's awarded through separate national and regional constituency committees rather than one global pool — the US constituency alone selects Scholars through its own state-level and at-large district selection process, distinct from how candidates from other countries are selected.",
+    "howToApply": [
+      "Confirm which constituency you're eligible to apply through — for US applicants, this means your state of legal residence or the university where you're currently enrolled.",
+      "Request an official endorsement from your undergraduate institution, which most Rhodes constituencies require as part of a complete application.",
+      "Submit your application through the Rhodes Trust's official portal by the constituency-specific deadline, then attend the district/regional interview if shortlisted."
     ]
   },
   {

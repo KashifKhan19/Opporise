@@ -26,6 +26,12 @@
       "USAJOBS federal-format résumé",
       "Proof of citizenship/eligibility to work",
       "Any occupation-specific certifications or transcripts requested"
+    ],
+    "about": "USAJOBS is the official job site of the U.S. federal government, operated by the U.S. Office of Personnel Management (OPM), and is the single required portal through which nearly all federal civilian positions are advertised and applied for. Unlike a private-sector job board, most federal positions require a detailed federal-style resume and responses to job-specific questionnaires, and hiring can involve additional steps like security clearance processing depending on the agency and role.",
+    "howToApply": [
+      "Create a free USAJOBS account and complete your federal resume using the site's own resume builder, which differs in format from a typical private-sector resume.",
+      "Search and apply to specific vacancy announcements, paying close attention to each announcement's stated eligibility (open to the public, current federal employees only, veterans, etc.).",
+      "Complete any required assessment questionnaires as part of the application, since these are used directly in how USAJOBS ranks applicants for many federal positions."
     ]
   },
   {
@@ -55,6 +61,12 @@
       "CV / application form via Civil Service Jobs",
       "Proof of nationality/right to work in the UK",
       "References covering recent employment"
+    ],
+    "about": "Civil Service Jobs is the official recruitment site for the UK's civil service, covering roles across government departments and agencies at every grade from administrative assistant to senior civil service. Recruitment standards are overseen by the independent Civil Service Commission, which exists specifically to ensure appointments are made on merit through fair and open competition rather than political appointment.",
+    "howToApply": [
+      "Create an account on the Civil Service Jobs website and search current vacancies by department, location and grade.",
+      "Prepare your application around the specific Success Profiles criteria (behaviours, strengths, experience) stated in the vacancy, since UK civil service applications are assessed against this structured framework.",
+      "Complete any required online tests (situational judgement or numerical/verbal reasoning) as part of the application process for that specific role."
     ]
   },
   {
@@ -113,6 +125,12 @@
       "Updated CV/resume",
       "Emirates ID and passport copy",
       "Educational certificates (attested, where required)"
+    ],
+    "about": "The Federal Authority for Government Human Resources (FAHR) oversees human resources policy and recruitment standards across UAE federal government entities, though individual federal ministries and authorities typically advertise and manage their own specific vacancies. It plays a coordinating and policy role for federal government employment in the UAE, similar in spirit to a national civil service commission.",
+    "howToApply": [
+      "Check FAHR's official portal and individual federal entities' own career pages, since vacancies are often posted directly by the hiring ministry or authority.",
+      "Confirm the specific entity's eligibility requirements, since UAE federal government roles frequently have citizenship, language and qualification requirements set independently by each entity.",
+      "Submit your application through the specific vacancy's stated channel, following that entity's own application process."
     ]
   },
   {
@@ -258,6 +276,12 @@
       "Unformatted résumé formatted for GC Jobs",
       "Proof of citizenship/status in Canada",
       "Any language (English/French) test results required for bilingual positions"
+    ],
+    "about": "The Public Service Commission of Canada safeguards merit-based, non-partisan hiring into Canada's federal public service, while GC Jobs (jobs.gc.ca) is the actual portal where federal departments and agencies post their current vacancies. Many federal postings are open only to Canadian citizens or specific internal employee pools, so checking a posting's stated 'area of selection' before applying saves time on roles you may not be eligible for.",
+    "howToApply": [
+      "Create an account on the GC Jobs website and search current postings by department, location and job category.",
+      "Check each posting's 'area of selection' carefully, since some federal vacancies are restricted to Canadian citizens, permanent residents, or existing public servants only.",
+      "Submit your application through the posting, including any required screening questions, which are used directly in the initial assessment of candidates."
     ]
   },
   {
@@ -316,6 +340,12 @@
       "Valid photo ID and educational certificates",
       "Category/reservation certificate, if applicable",
       "Admit card generated after successful registration"
+    ],
+    "about": "The Union Public Service Commission (UPSC) conducts India's central government recruitment exams, most famously the Civil Services Examination for the Indian Administrative Service, Indian Foreign Service and other elite central services, alongside numerous other technical and specialist recruitment exams. Its exams run in structured stages — typically a preliminary objective exam, a main written exam and a personal interview — over a multi-month annual cycle rather than a single test date.",
+    "howToApply": [
+      "Confirm the specific exam and post you're eligible for, since UPSC runs numerous distinct exams beyond the well-known Civil Services Examination, each with its own eligibility criteria.",
+      "Register and apply online through UPSC's official portal within that exam's specific application window, published on UPSC's own fixed annual calendar.",
+      "Prepare for the exam's full multi-stage structure (preliminary, main, interview where applicable), since UPSC's process runs over several months rather than a single sitting."
     ]
   },
   {

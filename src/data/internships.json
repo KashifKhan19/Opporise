@@ -11,7 +11,13 @@
     "verified": true,
     "level": "Students and recent graduates",
     "link": "https://careers.un.org/jobopenings",
-    "description": "Search official UN internship openings across departments and duty stations."
+    "description": "Search official UN internship openings across departments and duty stations.",
+    "about": "United Nations internships place students and recent graduates directly within UN Secretariat departments and offices worldwide, giving firsthand exposure to how the UN's day-to-day policy, research and administrative work happens. Most are unpaid (a long-standing point of criticism of the programme), typically last two to six months, and are commonly used as a stepping stone toward the UN's more competitive entry-level recruitment tracks like the Young Professionals Programme.",
+    "howToApply": [
+      "Create a profile on the UN careers portal (careers.un.org) and browse internship postings by department, duty station and academic field.",
+      "Confirm you meet the academic requirement — typically enrollment in or recent completion of a relevant graduate-level degree program.",
+      "Apply directly to specific internship postings that match your field, since the UN does not run one general internship pool covering every department."
+    ]
   },
   {
     "id": "undp-internships",
@@ -25,7 +31,13 @@
     "verified": true,
     "level": "Students and recent graduates",
     "link": "https://www.undp.org/careers",
-    "description": "Official UNDP careers portal with current internship and early-career opportunities."
+    "description": "Official UNDP careers portal with current internship and early-career opportunities.",
+    "about": "UNDP's internship programme places students and recent graduates within its country offices and headquarters units working on development programming — governance, poverty reduction, climate and crisis response are common placement areas. Internships typically run for a minimum of six weeks and up to six months, and unlike core UN Secretariat internships, some UNDP country offices do provide a modest stipend, though this varies by office and duty station.",
+    "howToApply": [
+      "Search current internship postings on UNDP's own careers site, filtering by country office or headquarters unit and field of interest.",
+      "Confirm your academic eligibility — UNDP generally requires current enrollment in, or recent completion of, a relevant graduate program.",
+      "Apply directly through the specific posting rather than a general application, since placements are tied to a particular office's stated need."
+    ]
   },
   {
     "id": "unicef-internships",
@@ -39,7 +51,13 @@
     "verified": true,
     "level": "Undergraduate, graduate and recent graduates",
     "link": "https://www.unicef.org/careers/internships",
-    "description": "Official UNICEF internship programme and current vacancies."
+    "description": "Official UNICEF internship programme and current vacancies.",
+    "about": "UNICEF's Internship Programme places students in its country offices, regional offices or New York/Geneva headquarters, working on child-focused programming across areas like health, education, child protection and emergency response. Placements are typically full-time for a minimum of six weeks, and — similar to UNDP — some duty stations provide a stipend, though this isn't uniform across every UNICEF office.",
+    "howToApply": [
+      "Browse current internship vacancies on UNICEF's official careers site, since postings are tied to specific offices and functional areas rather than a general applicant pool.",
+      "Confirm you meet UNICEF's academic requirement, generally current enrollment in a graduate degree program (or having graduated within the past two years, depending on the specific posting).",
+      "Submit your application, including a cover letter tailored to the specific office and role, directly through the posting."
+    ]
   },
   {
     "id": "world-bank-internships",
@@ -53,7 +71,13 @@
     "verified": true,
     "level": "Graduate students",
     "link": "https://www.worldbank.org/en/about/careers/programs-and-internships",
-    "description": "Official World Bank Group programmes and internships information."
+    "description": "Official World Bank Group programmes and internships information.",
+    "about": "The World Bank Group Internship Program places graduate students within its operational and research units in Washington, D.C. and select country offices, working alongside economists and development specialists on real project and analytical work. It runs on two structured intake cycles each year (typically summer and winter) rather than year-round rolling admission, and is highly competitive relative to its cohort size.",
+    "howToApply": [
+      "Check which of the two annual intake cycles (summer or winter) is currently open, since the program doesn't accept applications year-round.",
+      "Confirm your academic eligibility — enrollment in a full-time graduate degree program relevant to development economics, finance, public policy or a related field is generally required.",
+      "Submit your application, including academic transcripts and a resume, through the World Bank's official careers portal within the specific cycle's application window."
+    ]
   },
   {
     "id": "imf-fip",
@@ -95,7 +119,13 @@
     "verified": true,
     "level": "Undergraduate to PhD",
     "link": "https://careers.cern/students",
-    "description": "Technical, administrative and research student opportunities at CERN."
+    "description": "Technical, administrative and research student opportunities at CERN.",
+    "about": "CERN, the European Organization for Nuclear Research, runs several distinct programmes for students rather than one single internship track — including its well-known Summer Student Programme and technical/administrative student programmes for those studying physics, engineering, computer science and related fields. Based at the Swiss-French border near Geneva, CERN gives student participants direct exposure to the experiments and infrastructure behind some of the world's largest particle physics research.",
+    "howToApply": [
+      "Identify which specific CERN student programme fits your field and study level, since eligibility, duration and application windows differ across CERN's several student tracks.",
+      "Submit your application, including academic transcripts and, for research-track programmes, a statement of interest in a specific area of CERN's work, through CERN's official recruitment portal.",
+      "Watch programme-specific deadlines closely — CERN's Summer Student Programme in particular runs on a fixed annual application window months before the programme itself begins."
+    ]
   },
   {
     "id": "esa-internships",

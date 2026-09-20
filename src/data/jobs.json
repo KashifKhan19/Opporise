@@ -12,7 +12,13 @@
     "verified": true,
     "level": "Entry-level to experienced",
     "link": "https://careers.un.org/jobopenings",
-    "description": "The United Nations recruits directly through this portal for Secretariat roles worldwide — professional, general-service and field positions — plus the competitive Young Professionals Programme exam for early-career applicants."
+    "description": "The United Nations recruits directly through this portal for Secretariat roles worldwide — professional, general-service and field positions — plus the competitive Young Professionals Programme exam for early-career applicants.",
+    "about": "The United Nations Secretariat recruits staff through its own careers portal for professional (P), field and general-service positions across duty stations worldwide. Its best-known entry point for early-career candidates is the Young Professionals Programme (YPP), a competitive annual exam-based recruitment exercise for candidates without an internal UN track record, though the Secretariat also recruits directly against posted vacancies at every level.",
+    "howToApply": [
+      "Create a profile on the UN careers portal (careers.un.org) and search vacancies by duty station, department and job network.",
+      "If applying through the Young Professionals Programme, check whether your nationality's country is included in that year's exam cycle, since YPP runs on a rotating national-quota basis.",
+      "For a direct vacancy application, tailor your application to the posted job opening's stated competencies, since UN Secretariat recruitment is evaluated against a structured competency framework."
+    ]
   },
   {
     "id": "undp-jobs",
@@ -27,7 +33,13 @@
     "verified": true,
     "level": "Early-career to experienced",
     "link": "https://www.undp.org/careers",
-    "description": "UNDP, the UN's lead development agency operating in roughly 170 countries, lists its country-office and headquarters vacancies here, alongside fellowship and early-career routes."
+    "description": "UNDP, the UN's lead development agency operating in roughly 170 countries, lists its country-office and headquarters vacancies here, alongside fellowship and early-career routes.",
+    "about": "UNDP recruits both internationally and locally across its roughly 170 country offices, spanning technical, programme and operations roles supporting governance, poverty reduction, climate and crisis-response work. Many UNDP positions are recruited at the country-office level for that specific location, which is why browsing by duty station on its careers site typically surfaces more relevant openings than a broad keyword search.",
+    "howToApply": [
+      "Search current vacancies on UNDP's official careers site, filtering by duty station and job family to find roles matching your background.",
+      "Review the specific vacancy's required qualifications closely, since UNDP roles are evaluated against a structured competency and experience framework.",
+      "Submit your application directly through the posting, including a cover letter addressing the vacancy's specific stated requirements."
+    ]
   },
   {
     "id": "unicef-careers",
@@ -42,7 +54,13 @@
     "verified": true,
     "level": "Entry-level to experienced",
     "link": "https://jobs.unicef.org/",
-    "description": "UNICEF's own recruitment site for its child-focused humanitarian and development mandate, covering headquarters roles and country-office vacancies across more than 190 countries and territories."
+    "description": "UNICEF's own recruitment site for its child-focused humanitarian and development mandate, covering headquarters roles and country-office vacancies across more than 190 countries and territories.",
+    "about": "UNICEF recruits internationally and nationally across its headquarters, regional and country offices for roles supporting its child-focused humanitarian and development mandate. Field-based roles — often in challenging or hardship duty stations — make up a substantial share of UNICEF's workforce, and postings typically specify the hardship classification and any specific conditions of the duty station upfront.",
+    "howToApply": [
+      "Search current vacancies on UNICEF's official careers site, filtering by duty station, contract type and functional area.",
+      "Check the specific vacancy's stated hardship classification and duty-station conditions, since UNICEF field roles vary considerably in this respect.",
+      "Submit your application directly through the posting, tailored to the vacancy's specific stated requirements and competencies."
+    ]
   },
   {
     "id": "world-bank-jobs",
@@ -57,7 +75,13 @@
     "verified": true,
     "level": "Students to experienced professionals",
     "link": "https://www.worldbank.org/en/about/careers",
-    "description": "The World Bank Group's careers hub spans its constituent institutions (including IBRD and IFC), with a well-known Young Professionals Program alongside standard experienced-hire vacancies."
+    "description": "The World Bank Group's careers hub spans its constituent institutions (including IBRD and IFC), with a well-known Young Professionals Program alongside standard experienced-hire vacancies.",
+    "about": "The World Bank Group recruits across its constituent institutions — including IBRD, IFC and MIGA — for roles spanning economics, finance, operations and sector-specific development expertise, based mainly at its Washington, D.C. headquarters and in country offices worldwide. Its well-known Young Professionals Program is a highly competitive, structured two-year track for early-career candidates with an advanced degree, distinct from its regular experienced-hire vacancy postings.",
+    "howToApply": [
+      "Search current vacancies on the World Bank Group's official careers site, noting which of its institutions (World Bank, IFC, MIGA) the role sits under, since processes can differ slightly.",
+      "If applying to the Young Professionals Program, check the annual application window closely, since it runs on a single yearly cycle rather than rolling recruitment.",
+      "For a regular vacancy, tailor your application directly to the posting's specific stated qualifications and submit through the official portal."
+    ]
   },
   {
     "id": "who-jobs",
@@ -102,7 +126,13 @@
     "verified": true,
     "level": "Graduates and professionals",
     "link": "https://eu-careers.europa.eu/en",
-    "description": "EPSO, the European Personnel Selection Office, runs recruitment for the European Commission and other EU institutions through this portal — competitive entrance exams (concours) are the standard route into permanent roles."
+    "description": "EPSO, the European Personnel Selection Office, runs recruitment for the European Commission and other EU institutions through this portal — competitive entrance exams (concours) are the standard route into permanent roles.",
+    "about": "EPSO (the European Personnel Selection Office) is the body responsible for recruiting staff into the European Commission, European Parliament, Council of the EU and other EU institutions. Unlike most employers, EPSO recruitment for permanent civil-service roles runs through structured, competitive selection procedures known as concours (competitions) — passing one adds you to a reserve list that EU institutions then recruit from, rather than guaranteeing an immediate job offer.",
+    "howToApply": [
+      "Check EPSO's official site for currently open competitions matching your field and qualification level, since competitions run on their own periodic schedule.",
+      "Register and complete the initial computer-based admission tests (verbal, numerical and abstract reasoning, plus field-specific tests for specialist competitions).",
+      "If successful, proceed through the competition's later stages (an assessment centre and/or interview); passing adds you to a reserve list that EU institutions recruit from directly."
+    ]
   },
   {
     "id": "nato-careers",

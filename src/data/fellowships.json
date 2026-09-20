@@ -11,7 +11,13 @@
     "verified": true,
     "level": "Young African leaders",
     "link": "https://www.mandelawashingtonfellowship.org/apply/",
-    "description": "Leadership programme for young African professionals with academic coursework, leadership training and networking."
+    "description": "Leadership programme for young African professionals with academic coursework, leadership training and networking.",
+    "about": "The Mandela Washington Fellowship is the flagship programme of the U.S. Department of State's Young African Leaders Initiative (YALI), bringing young African leaders to the United States for a six-week academic and leadership institute at a U.S. university, followed by a professional development experience. It's aimed specifically at early-to-mid-career leaders in business, civic engagement or public management, rather than students seeking a traditional academic credential.",
+    "howToApply": [
+      "Confirm your eligibility — the Fellowship is open to citizens of eligible Sub-Saharan African countries, generally aged 25-35, with a demonstrated leadership track record.",
+      "Complete the official online application, including its required essays on leadership experience and future plans, entirely in English.",
+      "Submit before the published annual deadline — the Fellowship runs on a single yearly application cycle, not rolling admission."
+    ]
   },
   {
     "id": "humphrey",
@@ -25,7 +31,13 @@
     "verified": true,
     "level": "Mid-career professionals",
     "link": "https://www.humphreyfellowship.org/",
-    "description": "Non-degree professional enrichment programme for accomplished professionals from eligible countries."
+    "description": "Non-degree professional enrichment programme for accomplished professionals from eligible countries.",
+    "about": "The Hubert H. Humphrey Fellowship Program, funded by the U.S. Department of State, brings accomplished, early-to-mid-career professionals to the United States for a year of non-degree graduate-level study and professional collaboration at one of a set list of host U.S. universities. It's not aimed at students — candidates are expected to already hold substantial professional experience and a demonstrated record of leadership and public service in their home country.",
+    "howToApply": [
+      "Check your country's eligibility and apply through the U.S. Embassy or Fulbright Commission in your home country, since the Humphrey Program is administered through country-level Fulbright offices, not a single central US portal.",
+      "Prepare a professional development plan describing what you intend to achieve during the fellowship year, since this is central to the Humphrey selection process.",
+      "Submit your complete application to your local competent authority well ahead of that country's specific deadline, as timelines vary by country."
+    ]
   },
   {
     "id": "schwarzman",
@@ -39,7 +51,13 @@
     "verified": true,
     "level": "One-year Master's degree",
     "link": "https://www.schwarzmanscholars.org/admissions/",
-    "description": "Fully funded one-year master's programme in global affairs at Tsinghua University."
+    "description": "Fully funded one-year master's programme in global affairs at Tsinghua University.",
+    "about": "Schwarzman Scholars is a one-year master's programme in global affairs based at Tsinghua University in Beijing, funded through a major gift from Blackstone co-founder Stephen A. Schwarzman and modeled explicitly on the Rhodes Scholarship's ambition to shape future leaders' understanding of China. All coursework is conducted in English, and the cohort is intentionally drawn from the US, China and the rest of the world in roughly equal thirds.",
+    "howToApply": [
+      "Confirm you meet the programme's age and undergraduate-degree requirements, since Schwarzman Scholars is aimed at a fairly specific early-career window.",
+      "Submit your application, including required essays and a video statement, through the Schwarzman Scholars online application system by the published deadline.",
+      "If shortlisted, attend an in-person interview at one of the programme's interview locations (held in several cities worldwide, not only Beijing)."
+    ]
   },
   {
     "id": "yenching",
@@ -53,7 +71,13 @@
     "verified": true,
     "level": "Master's degree",
     "link": "https://yenchingacademy.pku.edu.cn/ADMISSIONS.htm",
-    "description": "Interdisciplinary master's programme in China Studies for international students at Peking University."
+    "description": "Interdisciplinary master's programme in China Studies for international students at Peking University.",
+    "about": "The Yenching Academy is Peking University's flagship interdisciplinary master's programme for international and Chinese students, focused on China studies across economics, politics, history, philosophy, law and related fields. It's fully funded for all admitted scholars regardless of nationality, and — similar to Schwarzman Scholars — is explicitly designed to build a global cohort with a shared grounding in contemporary China.",
+    "howToApply": [
+      "Confirm your eligibility — a completed bachelor's degree by the programme's start date, with no restriction on your undergraduate major.",
+      "Submit your application, including academic transcripts, recommendation letters and a statement of purpose, through the Yenching Academy's official online application system.",
+      "Note the programme's own application deadline carefully, since it runs on its own timeline separate from Peking University's general graduate admissions cycle."
+    ]
   },
   {
     "id": "knight-hennessy",
@@ -67,7 +91,13 @@
     "verified": true,
     "level": "Graduate degree",
     "link": "https://knight-hennessy.stanford.edu/admission",
-    "description": "Graduate fellowship for students who separately apply to eligible Stanford graduate programmes."
+    "description": "Graduate fellowship for students who separately apply to eligible Stanford graduate programmes.",
+    "about": "Knight-Hennessy Scholars is Stanford University's flagship graduate scholarship programme, funding any graduate degree at Stanford (law, medicine, business, engineering or any other school) alongside a structured leadership-development curriculum specific to the programme's own cohort. It was established through a major gift from Nike co-founder Phil Knight and named for him and former Stanford president John Hennessy, and selects a cohort intended to be interdisciplinary and international by design.",
+    "howToApply": [
+      "Apply for admission to your chosen graduate programme at Stanford University, since Knight-Hennessy candidates must also be independently admissible to a Stanford graduate school.",
+      "Submit the separate Knight-Hennessy Scholars application, including its specific essays on leadership and independent thought, by the programme's own deadline.",
+      "If selected as a finalist, take part in the programme's in-person interview process ('Discovery Weekend') held on Stanford's campus."
+    ]
   },
   {
     "id": "mccall-macbain",

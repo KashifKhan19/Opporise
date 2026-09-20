@@ -28,6 +28,12 @@
       "Statement of Purpose (SOP)",
       "Language proficiency certificate",
       "uni-assist VPD (if applicable)"
+    ],
+    "about": "The Technical University of Munich (TUM) is one of Germany's leading technical universities, consistently ranked among the top public universities in continental Europe for engineering, natural sciences and technology-focused programmes. Like most German public universities, TUM charges little to no tuition fee for its master's programmes (a small per-semester administrative fee applies), which is part of why German admissions remain a common, cost-effective route for international students pursuing a technical degree.",
+    "howToApply": [
+      "Check the specific master's programme's own admission requirements on TUM's website, since requirements vary significantly by department.",
+      "Submit your application through uni-assist (for most international applicants) or directly through TUMonline, depending on the programme.",
+      "Provide proof of German or English proficiency matching the programme's language of instruction, along with certified transcripts and any programme-specific documents."
     ]
   },
   {
@@ -59,6 +65,12 @@
       "Official transcripts",
       "English proficiency test results",
       "Supplementary application materials (programme-dependent)"
+    ],
+    "about": "The University of Toronto is Canada's largest university and consistently ranks among the top universities globally and the top public university in Canada. Its undergraduate admissions process is direct-entry into a specific faculty (Arts & Science, Engineering, etc.) rather than a general university application, meaning the exact prerequisite courses and required grades vary depending on which program and campus (St. George, Mississauga or Scarborough) you're applying to.",
+    "howToApply": [
+      "Apply through the Ontario Universities' Application Centre (OUAC) if applying from a Canadian high school, or the university's direct international application system otherwise.",
+      "Check the specific program's prerequisite courses and minimum grade requirements, since these differ by faculty and can be competitive for high-demand programs like Computer Science or Commerce.",
+      "Submit supplementary application material where required — some University of Toronto programs require an additional profile or personal statement beyond the base application."
     ]
   },
   {
@@ -120,6 +132,12 @@
       "Academic reference",
       "Written work sample (course-dependent, due 10 November)",
       "Admissions test registration (where applicable)"
+    ],
+    "about": "The University of Oxford is one of the world's oldest universities and admits undergraduates through a college system — applicants apply to the university as a whole but are also assigned to or choose one of its constituent colleges, which becomes their primary academic and social community. Oxford's undergraduate admissions process is notably more involved than most UK universities, commonly including a subject-specific written admissions test and an interview conducted by the college(s) considering the application.",
+    "howToApply": [
+      "Apply through UCAS by Oxford's own earlier deadline (mid-October), significantly earlier than the general UCAS deadline for most other UK universities.",
+      "Register for and sit any admissions test required for your specific course, since many Oxford courses (Law, Medicine, most sciences) require one.",
+      "If shortlisted, attend an interview (in-person or online) with your chosen or allocated college, typically held in December."
     ]
   },
   {
@@ -310,6 +328,12 @@
       "CV and motivation letter",
       "Language proficiency certificate",
       "CHF 150 application fee payment confirmation"
+    ],
+    "about": "ETH Zurich is Switzerland's leading science and technology university and is consistently ranked among the top universities in the world for engineering and natural sciences, alongside its sister institution EPFL. Like most Swiss public universities, ETH Zurich charges a comparatively low tuition fee even for international students, though admission — particularly at master's level — is competitive and often requires a bachelor's degree from a closely related field.",
+    "howToApply": [
+      "Check your bachelor's degree's subject-area fit against the specific master's programme's admission requirements, since ETH Zurich evaluates prior coursework closely for direct relevance.",
+      "Submit your application through ETH Zurich's own online application portal within the published autumn-semester application window.",
+      "Provide certified transcripts, a CV, and proof of English or German proficiency as required by the specific programme."
     ]
   },
   {
@@ -392,6 +416,12 @@
       "Academic transcripts and secondary school certificate",
       "Recommendation letter",
       "Language proficiency certificate"
+    ],
+    "about": "KAIST (the Korea Advanced Institute of Science and Technology) is South Korea's leading science and engineering-focused research university, and is unusual among Korean universities in conducting almost all of its undergraduate instruction in English. It offers substantial scholarship support to admitted international undergraduates by default rather than as a separate competitive award, part of why it draws a comparatively large international undergraduate cohort.",
+    "howToApply": [
+      "Confirm your eligibility under KAIST's international admission track, generally open to non-Korean citizens who completed secondary education outside Korea.",
+      "Submit your application, including transcripts, standardized test scores where required, and a personal statement, through KAIST's official international admissions portal.",
+      "Provide proof of English proficiency (TOEFL/IELTS) unless exempted, since the great majority of KAIST's undergraduate courses are taught in English."
     ]
   },
   {
