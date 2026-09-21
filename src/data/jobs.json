@@ -96,7 +96,8 @@
     "verified": true,
     "level": "Entry-level to experienced",
     "link": "https://www.who.int/careers",
-    "description": "WHO's official careers portal for the UN's specialized health agency, listing technical, medical and administrative vacancies at its Geneva headquarters and regional and country offices."
+    "description": "WHO's official careers portal for the UN's specialized health agency, listing technical, medical and administrative vacancies at its Geneva headquarters and regional and country offices.",
+    "about": "The World Health Organization is the United Nations' specialized agency for international public health, headquartered in Geneva with regional and country offices worldwide, coordinating global health emergency response and setting international health standards and norms."
   },
   {
     "id": "iom-careers",
@@ -111,7 +112,8 @@
     "verified": true,
     "level": "Entry-level to experienced",
     "link": "https://www.iom.int/careers",
-    "description": "The International Organization for Migration's recruitment portal, covering field-heavy roles in migration management, emergency response and displacement support across its worldwide mission network."
+    "description": "The International Organization for Migration's recruitment portal, covering field-heavy roles in migration management, emergency response and displacement support across its worldwide mission network.",
+    "about": "IOM is the UN's migration agency, coordinating on migration policy, humanitarian assistance for displaced populations, and migration-related development programmes across its worldwide network of field offices."
   },
   {
     "id": "eu-careers",
@@ -147,7 +149,8 @@
     "verified": true,
     "level": "Graduates and professionals",
     "link": "https://www.nato.int/cps/en/natohq/recruit-wide.htm",
-    "description": "NATO's international staff recruitment portal, covering civilian roles supporting the alliance's political and military coordination work at its Brussels headquarters and other NATO bodies."
+    "description": "NATO's international staff recruitment portal, covering civilian roles supporting the alliance's political and military coordination work at its Brussels headquarters and other NATO bodies.",
+    "about": "NATO is a political and military alliance of North American and European member states, headquartered in Brussels, coordinating collective defence and security policy among its members through its International Staff and International Military Staff."
   },
   {
     "id": "oecd-jobs",
@@ -162,7 +165,8 @@
     "verified": true,
     "level": "Graduates and professionals",
     "link": "https://www.oecd.org/en/about/careers.html",
-    "description": "The OECD's careers site for its Paris headquarters, with a Young Associates Programme aimed at early-career economists and policy analysts alongside standard professional vacancies."
+    "description": "The OECD's careers site for its Paris headquarters, with a Young Associates Programme aimed at early-career economists and policy analysts alongside standard professional vacancies.",
+    "about": "The OECD is an intergovernmental organization of mostly high-income market economies, based in Paris, producing economic research, policy analysis and comparative statistics used by governments worldwide."
   },
   {
     "id": "unesco-careers",
@@ -177,7 +181,8 @@
     "verified": true,
     "level": "Graduates and professionals",
     "link": "https://careers.unesco.org/",
-    "description": "UNESCO's recruitment portal for its education, science, culture and communication mandate, based primarily at its Paris headquarters with field-office roles worldwide."
+    "description": "UNESCO's recruitment portal for its education, science, culture and communication mandate, based primarily at its Paris headquarters with field-office roles worldwide.",
+    "about": "UNESCO is the UN's agency for education, science, culture and communication, headquartered in Paris, known for its World Heritage Sites programme alongside its broader work on education policy and press freedom."
   },
   {
     "id": "google-students",
@@ -192,7 +197,8 @@
     "verified": true,
     "level": "Students and graduates",
     "link": "https://www.google.com/about/careers/applications/students/",
-    "description": "Official Google entry-level, internship and graduate opportunity portal."
+    "description": "Official Google entry-level, internship and graduate opportunity portal.",
+    "about": "Google is a multinational technology company and Alphabet subsidiary best known for its search engine, and one of the largest employers of software engineers and technical staff globally, with graduate and student programmes recruiting across its worldwide offices."
   },
   {
     "id": "microsoft-students",
@@ -207,7 +213,8 @@
     "verified": true,
     "level": "Students and graduates",
     "link": "https://careers.microsoft.com/v2/global/en/universityinternship",
-    "description": "Microsoft's dedicated student and new-graduate hiring site, covering its software engineering internship programme and full-time early-in-career roles across its global offices."
+    "description": "Microsoft's dedicated student and new-graduate hiring site, covering its software engineering internship programme and full-time early-in-career roles across its global offices.",
+    "about": "Microsoft is a multinational technology company known for Windows, Office and Azure cloud services, running structured university recruiting programmes for students and new graduates across its global offices."
   },
   {
     "id": "unhcr-careers",
@@ -222,7 +229,8 @@
     "verified": true,
     "level": "Entry-level to experienced",
     "link": "https://www.unhcr.org/careers.html",
-    "description": "Official UNHCR careers portal for field and headquarters roles supporting refugees and displaced people worldwide."
+    "description": "Official UNHCR careers portal for field and headquarters roles supporting refugees and displaced people worldwide.",
+    "about": "UNHCR is the UN's agency mandated to protect refugees, forcibly displaced communities and stateless people, operating field offices in crisis and host countries worldwide alongside its Geneva headquarters."
   },
   {
     "id": "wfp-careers",
@@ -237,7 +245,8 @@
     "verified": true,
     "level": "Entry-level to experienced",
     "link": "https://www.wfp.org/careers",
-    "description": "Official WFP recruitment portal for humanitarian logistics, programme and support roles."
+    "description": "Official WFP recruitment portal for humanitarian logistics, programme and support roles.",
+    "about": "WFP is the UN's food-assistance agency and the world's largest humanitarian organization addressing hunger, delivering emergency food aid and longer-term food-security programmes primarily through field offices in crisis-affected countries."
   },
   {
     "id": "fao-careers",
@@ -252,7 +261,8 @@
     "verified": true,
     "level": "Graduates and professionals",
     "link": "https://www.fao.org/employment/en/",
-    "description": "FAO's employment portal for the UN's food and agriculture agency, covering professional, general-service and consultancy roles focused on food security and sustainable agriculture worldwide."
+    "description": "FAO's employment portal for the UN's food and agriculture agency, covering professional, general-service and consultancy roles focused on food security and sustainable agriculture worldwide.",
+    "about": "FAO is the UN's agency for food security and sustainable agriculture, headquartered in Rome, working on agricultural policy, rural development and combating hunger through country offices and technical programmes worldwide."
   },
   {
     "id": "ilo-careers",
@@ -267,7 +277,8 @@
     "verified": true,
     "level": "Graduates and professionals",
     "link": "https://www.ilo.org/careers",
-    "description": "The International Labour Organization's recruitment portal for its tripartite mandate spanning governments, employers and workers, with headquarters and field-office vacancy listings."
+    "description": "The International Labour Organization's recruitment portal for its tripartite mandate spanning governments, employers and workers, with headquarters and field-office vacancy listings.",
+    "about": "The ILO is the UN's agency for labour standards and workers' rights, uniquely structured as a tripartite body representing governments, employers and workers, headquartered in Geneva."
   },
   {
     "id": "adb-careers",
@@ -282,7 +293,8 @@
     "verified": true,
     "level": "Graduates and professionals",
     "link": "https://www.adb.org/work-with-us/careers",
-    "description": "The Asian Development Bank's careers hub, headquartered in Manila, with a Young Professionals Program alongside standard vacancies focused on poverty reduction and infrastructure financing across Asia-Pacific."
+    "description": "The Asian Development Bank's careers hub, headquartered in Manila, with a Young Professionals Program alongside standard vacancies focused on poverty reduction and infrastructure financing across Asia-Pacific.",
+    "about": "The Asian Development Bank is a regional development bank headquartered in Manila, financing infrastructure and development projects across Asia and the Pacific through loans, grants and technical assistance to member governments."
   },
   {
     "id": "afdb-careers",
@@ -297,7 +309,8 @@
     "verified": true,
     "level": "Graduates and professionals",
     "link": "https://www.afdb.org/en/about/careers",
-    "description": "The African Development Bank's recruitment portal, headquartered in Abidjan, with its own Young Professionals Program and vacancies centred on infrastructure and development financing across Africa."
+    "description": "The African Development Bank's recruitment portal, headquartered in Abidjan, with its own Young Professionals Program and vacancies centred on infrastructure and development financing across Africa.",
+    "about": "The African Development Bank is a regional development bank headquartered in Abidjan, Côte d'Ivoire, financing infrastructure and development projects across African member countries through loans, grants and technical assistance."
   },
   {
     "id": "iadb-careers",
@@ -312,7 +325,8 @@
     "verified": true,
     "level": "Graduates and professionals",
     "link": "https://www.iadb.org/en/careers",
-    "description": "Official IDB careers portal for headquarters and country-office roles across Latin America and the Caribbean."
+    "description": "Official IDB careers portal for headquarters and country-office roles across Latin America and the Caribbean.",
+    "about": "The Inter-American Development Bank is a regional development bank based in Washington, D.C., financing infrastructure and development projects across Latin America and the Caribbean."
   },
   {
     "id": "deloitte-careers",
@@ -342,7 +356,8 @@
     "verified": true,
     "level": "Graduates and experienced professionals",
     "link": "https://www.pwc.com/gx/en/careers.html",
-    "description": "PwC's global careers hub — another of the 'Big Four' — for graduate schemes and experienced-hire roles across audit, tax and consulting by territory."
+    "description": "PwC's global careers hub — another of the 'Big Four' — for graduate schemes and experienced-hire roles across audit, tax and consulting by territory.",
+    "about": "PwC (PricewaterhouseCoopers) is one of the 'Big Four' global professional-services networks, providing audit, tax and consulting services through independently operating member firms across most countries worldwide."
   },
   {
     "id": "ey-careers",
@@ -357,7 +372,8 @@
     "verified": true,
     "level": "Graduates and experienced professionals",
     "link": "https://www.ey.com/en_gl/careers",
-    "description": "EY's global careers portal, covering its graduate programmes and experienced-hire vacancies across assurance, tax, strategy and consulting worldwide."
+    "description": "EY's global careers portal, covering its graduate programmes and experienced-hire vacancies across assurance, tax, strategy and consulting worldwide.",
+    "about": "EY (Ernst & Young) is one of the 'Big Four' global professional-services networks, providing assurance, tax, strategy and consulting services through member firms operating across most countries worldwide."
   },
   {
     "id": "kpmg-careers",
@@ -372,7 +388,8 @@
     "verified": true,
     "level": "Graduates and experienced professionals",
     "link": "https://home.kpmg/xx/en/home/careers.html",
-    "description": "KPMG's global careers hub, the fourth of the 'Big Four' accounting networks, linking to member-firm graduate and professional vacancies by country."
+    "description": "KPMG's global careers hub, the fourth of the 'Big Four' accounting networks, linking to member-firm graduate and professional vacancies by country.",
+    "about": "KPMG is one of the 'Big Four' global professional-services networks, providing audit, tax and advisory services through independently operating member firms across most countries worldwide."
   },
   {
     "id": "mckinsey-careers",
@@ -387,7 +404,8 @@
     "verified": true,
     "level": "Graduates and experienced professionals",
     "link": "https://www.mckinsey.com/careers",
-    "description": "McKinsey & Company's own recruiting site for its management consulting practice, covering business analyst, associate and specialist hiring tracks worldwide."
+    "description": "McKinsey & Company's own recruiting site for its management consulting practice, covering business analyst, associate and specialist hiring tracks worldwide.",
+    "about": "McKinsey & Company is a global management consulting firm advising corporations, governments and institutions on strategy and operations, recruiting extensively from top universities and business schools worldwide."
   },
   {
     "id": "imf-careers",
@@ -402,7 +420,8 @@
     "verified": true,
     "level": "Entry-level (Economist Program) to experienced professionals",
     "link": "https://www.imf.org/en/about/recruitment/working-at-the-imf",
-    "description": "Official IMF recruitment portal covering the entry-level Economist Program, research-analyst and internship routes, plus experienced-hire roles in economics, law, IT and administration."
+    "description": "Official IMF recruitment portal covering the entry-level Economist Program, research-analyst and internship routes, plus experienced-hire roles in economics, law, IT and administration.",
+    "about": "The IMF is an international financial institution headquartered in Washington, D.C. that works to ensure global monetary cooperation and financial stability, providing policy advice, financing and technical assistance to member countries."
   },
   {
     "id": "wto-careers",
@@ -417,7 +436,8 @@
     "verified": true,
     "level": "Graduates to experienced professionals (nationals of a WTO member)",
     "link": "https://www.wto.org/english/thewto_e/vacan_e/vacan_e.htm",
-    "description": "Official WTO vacancies page listing Secretariat openings in trade policy, law, economics, statistics and administration at its Geneva headquarters."
+    "description": "Official WTO vacancies page listing Secretariat openings in trade policy, law, economics, statistics and administration at its Geneva headquarters.",
+    "about": "The WTO is the international body regulating trade rules between nations, headquartered in Geneva, administering trade agreements and resolving trade disputes between its member states."
   },
   {
     "id": "icrc-careers",
@@ -432,7 +452,8 @@
     "verified": true,
     "level": "Entry-level to experienced professionals",
     "link": "https://careers.icrc.org/",
-    "description": "Official ICRC careers portal for field and headquarters roles across protection, medical, logistics, finance and administration in humanitarian operations worldwide."
+    "description": "Official ICRC careers portal for field and headquarters roles across protection, medical, logistics, finance and administration in humanitarian operations worldwide.",
+    "about": "The ICRC is a neutral, independent humanitarian organization mandated under the Geneva Conventions to protect victims of armed conflict, operating in conflict zones worldwide from its Geneva headquarters."
   },
   {
     "id": "msf-careers",
@@ -447,7 +468,8 @@
     "verified": true,
     "level": "Medical, paramedical and non-medical professionals",
     "link": "https://www.msf.org/work-msf",
-    "description": "Official MSF portal for international field positions and headquarters roles in medicine, logistics, finance, HR and communications across its humanitarian projects worldwide."
+    "description": "Official MSF portal for international field positions and headquarters roles in medicine, logistics, finance, HR and communications across its humanitarian projects worldwide.",
+    "about": "MSF (Doctors Without Borders) is an international medical humanitarian organization providing emergency medical care in conflict zones, disease outbreaks and natural disasters, staffed by medical and non-medical professionals worldwide."
   },
   {
     "id": "deloitte-cyber-fullstack-engineer-350393",
