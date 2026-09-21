@@ -6009,7 +6009,7 @@
     "verified": true,
     "level": "Master’s and PhD Degrees",
     "link": "https://research.unsw.edu.au/international-research-scholarships",
-    "description": "Hosted by University of New South Wales, UNSW Scholarships 2026-27 in Australia is open to Master’s and PhD Degrees applicants, offered on a fully funded basis. Deadlines vary by round — check the official page for the current one.",
+    "description": "UNSW's international research scholarship is open to master's and PhD applicants worldwide who hold a bachelor's degree with first- or second-class honours from UNSW or another approved institution.",
     "source": "opportunitiesinfo.com",
     "sourceUrl": "https://opportunitiesinfo.com/unsw-scholarships-in-australia-2025/",
     "requirements": [
@@ -6032,36 +6032,6 @@
     ]
   },
   {
-    "id": "university-of-eastern-finland-scholarships",
-    "title": "University of Eastern Finland Scholarships 2026-27 | Study abroad in Europe",
-    "organization": "University of Eastern Finland",
-    "category": "scholarships",
-    "country": "Finland",
-    "funding": "Funded",
-    "deadline": "Ongoing",
-    "featured": false,
-    "verified": true,
-    "level": "Undergraduate and Master’s Degrees",
-    "link": "https://opportunitiespedia.com/university-of-eastern-finland-scholarships-2026/",
-    "description": "University of Eastern Finland is inviting Undergraduate and Master’s Degrees applicants to apply for University of Eastern Finland Scholarships 2026-27, offered on a funded basis. This one accepts applications on an ongoing basis — check the official page for the current cycle.",
-    "source": "opportunitiesinfo.com",
-    "sourceUrl": "https://opportunitiesinfo.com/university-of-eastern-finland-scholarships/",
-    "requirements": [
-      "International applicants from all countries of the world can apply.",
-      "Students can get enrolled in English-taught Bachelor’s or Master’s programs",
-      "Applicants must have tuition fee status.",
-      "Applicants will be awarded scholarships purely on a merit basis based on their application scores.",
-      "Students must have temporary protection in Finland to be eligible for Humanitarian Scholarships."
-    ],
-    "documents": [
-      "Application Form.",
-      "Academic Transcripts.",
-      "Two Recommendation Letters.",
-      "Motivational letter or Statement of Purpose.",
-      "English language proficiency."
-    ]
-  },
-  {
     "id": "uct-entrance-scholarships-2025-south-africa",
     "title": "UCT Entrance Scholarships 2025-26 in South Africa | Apply Online",
     "organization": "University of Cape Town (UCT)",
@@ -6073,7 +6043,7 @@
     "verified": true,
     "level": "Undergraduate Degree Programs",
     "link": "https://uct.ac.za/students/applications-apply-undergraduate-qualifications/application-procedure",
-    "description": "University of Cape Town (UCT) is inviting Undergraduate Degree Programs applicants to apply for UCT Entrance Scholarships 2025-26 in South Africa, offered on a r100,000 per annum basis. Deadlines vary by round — check the official page for the current one.",
+    "description": "The University of Cape Town's Entrance Scholarship provides up to R100,000 a year toward undergraduate tuition for local and international applicants with a strong academic record and the required high school certificate.",
     "source": "opportunitiesinfo.com",
     "sourceUrl": "https://opportunitiesinfo.com/uct-entrance-scholarships-2025-south-africa/",
     "benefits": [
@@ -6111,7 +6081,7 @@
     "verified": true,
     "level": "Undergraduate and Graduate Degrees",
     "link": "https://www.daemen.edu/admissions/financing-your-education/scholarships-grants",
-    "description": "Daemen University has opened Daemen University Scholarships 2026-27 For International Students to Undergraduate and Graduate Degrees applicants, offered on a fully funded and partially funded basis. It's based in USA. Deadlines vary by round — check the official page for the current one.",
+    "description": "Daemen University's scholarship, fully or partially funded depending on the award, is open to international undergraduate and graduate applicants who already hold an offer of admission.",
     "source": "opportunitiesinfo.com",
     "sourceUrl": "https://opportunitiesinfo.com/daemen-university-scholarships-2025-in-usa/",
     "requirements": [
@@ -6142,7 +6112,7 @@
     "verified": true,
     "level": "Undergraduate and Postgraduate Degrees",
     "link": "https://www.dundee.ac.uk/scholarships",
-    "description": "Hosted by University of Dundee in Scotland, UK, University of Dundee Scholarships 2026-27 in Scotland is open to Undergraduate and Postgraduate Degrees applicants, offered on a partially funded basis. Deadlines vary by round — check the official page for the current one.",
+    "description": "The University of Dundee's partially funded scholarship covers a tuition discount and living allowance for undergraduate and postgraduate applicants, with Scottish residents needing SQA Highers, UK residents needing three A-levels or equivalent, and other international applicants needing an equivalent recognized qualification.",
     "source": "opportunitiesinfo.com",
     "sourceUrl": "https://opportunitiesinfo.com/university-of-dundee-scholarship-in-scotland/",
     "benefits": [
@@ -6181,7 +6151,7 @@
     "verified": true,
     "level": "Masters Degrees",
     "link": "https://www.uwe.ac.uk/courses/funding/scholarships-and-bursaries/millennium-scholarship",
-    "description": "Hosted by University of the West of England (UWE) in United Kingdom (UK), UWE Bristol Scholarships 2026-27 in UK at University of the West of England is open to Masters Degrees applicants, offered on a funded basis. Deadlines vary by round — check the official page for the current one.",
+    "description": "UWE Bristol's Millennium Scholarship for master's study is open to incoming international students with a first-class undergraduate degree who haven't previously studied in the UK.",
     "source": "opportunitiesinfo.com",
     "sourceUrl": "https://opportunitiesinfo.com/uwe-bristol-scholarships-in-uk-2025/",
     "requirements": [
@@ -6212,7 +6182,7 @@
     "verified": true,
     "level": "BS, Master’s and PhD Degrees",
     "link": "https://www.ulaval.ca/en/future-students/plan-your-studies/scholarships-and-financial-aid",
-    "description": "Laval University is inviting BS, Master’s and PhD Degrees applicants to apply for Laval University Scholarships 2025-26 in Canada, offered on a fully funded basis. This one accepts applications on an ongoing basis — check the official page for the current cycle.",
+    "description": "Université Laval's fully funded scholarship is open to bachelor's, master's and PhD applicants worldwide who already hold an unconditional offer of admission, with awards assessed on academic merit and financial need.",
     "source": "opportunitiesinfo.com",
     "sourceUrl": "https://opportunitiesinfo.com/laval-university-scholarships-in-canada-2025/",
     "requirements": [
@@ -6245,7 +6215,7 @@
     "verified": true,
     "level": "Undergraduate and Master’s Degrees",
     "link": "https://www.alqasimia.ac.ae/en/AdmissionRegistration/Pages/TuitionScholarships.aspx",
-    "description": "Now open: Al Qasimia University Scholarships 2026-27 in UAE, run by Al Qasimia University for Undergraduate and Master’s Degrees applicants with ties in United Arab Emirates (UAE), offered on a fully funded basis. Deadlines vary by round — check the official page for the current one.",
+    "description": "Al Qasimia University's fully funded scholarship covers tuition, a monthly stipend and return flights for undergraduate and master's applicants of any nationality other than the UAE.",
     "source": "opportunitiesinfo.com",
     "sourceUrl": "https://opportunitiesinfo.com/al-qasimia-university-scholarships-in-uae/",
     "benefits": [
@@ -6290,7 +6260,7 @@
     "verified": true,
     "level": "Bachelor’s and Master’s Degrees",
     "link": "https://bau.edu.tr/content/16313-scholarships",
-    "description": "Hosted by Bahçeşehir University (BAU), BAU Istanbul Scholarships 2025-26 in Turkey is open to Bachelor’s and Master’s Degrees applicants, offered on a funded basis. This one accepts applications on an ongoing basis — check the official page for the current cycle.",
+    "description": "Bahçeşehir University offers scholarships covering roughly 50% of undergraduate and 25% of master's tuition, including the option to complete part of the degree at its Berlin campus, open to applicants with at least a 60% high school score (undergraduate) or a 2.3 GPA undergraduate degree (master's).",
     "source": "opportunitiesinfo.com",
     "sourceUrl": "https://opportunitiesinfo.com/bau-istanbul-scholarships-in-turkey-2025/",
     "benefits": [
@@ -6329,7 +6299,7 @@
     "verified": true,
     "level": "PhD Degree Programs",
     "link": "https://www.otago.ac.nz/study/scholarships/database/search/otago014687.html",
-    "description": "University of Otago has opened University of Otago Scholarships 2026-27 in New Zealand to PhD Degree Programs applicants, offered on a funded basis. This one accepts applications on an ongoing basis — check the official page for the current cycle.",
+    "description": "The University of Otago's doctoral scholarship pays an annual stipend of NZ$33,624 plus a tuition fee waiver for up to three years, open to domestic and international applicants who hold a master's degree with at least 0.75 EFTS of advanced coursework.",
     "source": "opportunitiesinfo.com",
     "sourceUrl": "https://opportunitiesinfo.com/university-of-otago-scholarships-2025/",
     "benefits": [
@@ -6372,7 +6342,7 @@
     "verified": true,
     "level": "Bachelor’s, Master’s and PhD Degrees",
     "link": "https://www2.uottawa.ca/study/undergraduate-studies",
-    "description": "University of Ottawa has opened Ottawa University Scholarships 2025-26 in Canada to Bachelor’s, Master’s and PhD Degrees applicants, offered on a funded basis. Deadlines vary by round — check the official page for the current one.",
+    "description": "The University of Ottawa's scholarship is open to international undergraduate, master's and PhD applicants.",
     "source": "opportunitiesinfo.com",
     "sourceUrl": "https://opportunitiesinfo.com/ottawa-university-scholarship-in-canada-2025/",
     "requirements": [
@@ -6390,7 +6360,7 @@
   {
     "id": "scotland-scholarships-in-scotland-2025",
     "title": "Scotland Scholarships 2026-27 For International Students in Scotland | Apply Online",
-    "organization": "University of Ottawa",
+    "organization": "Scottish Government — Saltire Scholarships",
     "category": "scholarships",
     "country": "Scotland",
     "funding": "Funded",
@@ -6399,7 +6369,7 @@
     "verified": true,
     "level": "Master’s Degrees",
     "link": "https://www.scotland.org/study/scholarships",
-    "description": "Scotland Scholarships 2026-27 For International Students in Scotland is currently open through University of Ottawa, for Master’s Degrees applicants, offered on a funded basis. Deadlines vary by round — check the official page for the current one.",
+    "description": "Scotland's national scholarship scheme funds master's study for applicants from Canada, India, Japan, the US, Pakistan or Hong Kong who hold an offer from a Scottish university and aren't already enrolled in a full degree there.",
     "source": "opportunitiesinfo.com",
     "sourceUrl": "https://opportunitiesinfo.com/scotland-scholarships-in-scotland-2025/",
     "requirements": [
@@ -6432,7 +6402,7 @@
     "verified": true,
     "level": "Undergraduate and Master’s Degree Programs",
     "link": "https://www.sdu.dk/en/uddannelse/fees_and_funding/scholarships",
-    "description": "University of Southern Denmark is inviting Undergraduate and Master’s Degree Programs applicants to apply for University of Southern Denmark Scholarships 2026-27, offered on a fully funded basis. Deadlines vary by round — check the official page for the current one.",
+    "description": "The Danish Government Scholarship at the University of Southern Denmark waives full tuition and pays DKK 3,000 a month before tax, awarded to the strongest bachelor's-degree graduates who submit official transcripts in English, Danish, Swedish or Norwegian.",
     "source": "opportunitiesinfo.com",
     "sourceUrl": "https://opportunitiesinfo.com/university-of-southern-denmark-scholarships/",
     "benefits": [
@@ -6469,7 +6439,7 @@
     "verified": true,
     "level": "Undergraduate, Bachelor’s, Master’s, MPhil and PhD Degrees",
     "link": "https://student-bond.studylink.com/index.cfm?event=security.showLogin&amp;msg=eventsecured&amp;fr=sp&amp;en=default",
-    "description": "Multiple universities in Finland is inviting Undergraduate, Bachelor’s, Master’s, MPhil and PhD Degrees applicants to apply for Finland Government Scholarships 2026-27, offered on a fully funded basis. Deadlines vary by round — check the official page for the current one.",
+    "description": "Finland's government scholarship fully funds undergraduate through PhD study — tuition, a living allowance, transport, health insurance and accommodation — for applicants from developing countries who hold a bachelor's degree and can study in English.",
     "source": "opportunitiesinfo.com",
     "sourceUrl": "https://opportunitiesinfo.com/finland-government-scholarships-2025/",
     "benefits": [
@@ -6509,7 +6479,7 @@
     "verified": true,
     "level": "Undergraduate and Master’s Degrees",
     "link": "https://www.manchester.ac.uk/study/international/finance-and-scholarships/funding/global-futures-scholarship/index.htm",
-    "description": "University of Manchester has opened University of Manchester Scholarships 2026-27 in UK to Undergraduate and Master’s Degrees applicants, offered on a funded basis. It's based in United Kingdom (UK). Deadlines vary by round — check the official page for the current one.",
+    "description": "The University of Manchester's Global Futures Scholarship offers a £10,000 tuition discount for undergraduates and £8,000 for master's students, renewable in later years, drawn from a £2.9 million fund and targeted at applicants from a specific list of eligible countries.",
     "source": "opportunitiesinfo.com",
     "sourceUrl": "https://opportunitiesinfo.com/university-of-manchester-scholarships-2025/",
     "benefits": [
@@ -6563,7 +6533,7 @@
     "verified": true,
     "level": "PhD Degrees",
     "link": "https://www.mq.edu.au/research/phd-and-research-degrees/scholarships/scholarship-search/data/international-hdr-main-scholarship-round",
-    "description": "Macquarie University has opened Macquarie University Scholarships 2026-27 in Australia to PhD Degrees applicants, offered on a fully funded basis. Deadlines vary by round — check the official page for the current one.",
+    "description": "Macquarie University's fully funded PhD scholarship is open to applicants of any nationality under 40 who hold a master's degree transcript.",
     "source": "opportunitiesinfo.com",
     "sourceUrl": "https://opportunitiesinfo.com/macquarie-university-scholarships-2025/",
     "requirements": [
@@ -6596,7 +6566,7 @@
     "verified": true,
     "level": "Undergraduate, Masters & PhD Degrees",
     "link": "https://applykhas.force.com/s/",
-    "description": "Hosted by Kadir Has University, Kadir Has University Scholarships in Turkey 2026 is open to Undergraduate, Masters & PhD Degrees applicants, offered on a fully funded basis. This one accepts applications on an ongoing basis — check the official page for the current cycle.",
+    "description": "Kadir Has University's fully funded scholarship is open to international students across undergraduate (12 years of prior education) and master's study (16 years of education, under age 35).",
     "source": "opportunitiesinfo.com",
     "sourceUrl": "https://opportunitiesinfo.com/kadir-has-university-scholarships-in-turkey/",
     "requirements": [
@@ -6644,7 +6614,7 @@
     "verified": true,
     "level": "Bachelor’s, Master’s and PhD Degrees",
     "link": "https://studyindenmark.dk/study-options/scholarships",
-    "description": "Universities of Denmark has opened Denmark Government Scholarships For 2026-27 to Bachelor’s, Master’s and PhD Degrees applicants, offered on a fully funded basis. This one accepts applications on an ongoing basis — check the official page for the current cycle.",
+    "description": "Denmark's government scholarship funds full or partial tuition, accommodation and living costs — plus part-time work opportunities — for international students across bachelor's, master's and PhD study.",
     "source": "opportunitiesinfo.com",
     "sourceUrl": "https://opportunitiesinfo.com/denmark-government-scholarships-2026/",
     "benefits": [
@@ -6678,7 +6648,7 @@
     "verified": true,
     "level": "Bachelor’s, Master’s, and PhD Degrees",
     "link": "https://www.uc.pt/en/",
-    "description": "Now open: University of Coimbra Scholarships 2025-26 in Portugal, run by University of Coimbra for Bachelor’s, Master’s, and PhD Degrees applicants, offered on a fully funded/partially funded basis. Deadlines vary by round — check the official page for the current one.",
+    "description": "The University of Coimbra's Merit Scholarship offers roughly 200 awards worth €1,000-2,000 to newly admitted undergraduate and graduate students scoring 160+ points on Portugal's grading scale, plus separate first-year awards of up to €2,000 for specific programmes — though living costs and other personal expenses aren't covered.",
     "source": "opportunitiesinfo.com",
     "sourceUrl": "https://opportunitiesinfo.com/university-of-coimbra-scholarships-2025/",
     "benefits": [
@@ -6715,7 +6685,7 @@
     "verified": true,
     "level": "Undergraduate Master’s and PhD Degrees",
     "link": "https://studyinchina.csc.edu.cn/",
-    "description": "Hosted by 130+ Chinese Universities in China, 130+ Chinese Universities Scholarships 2026 without IELTS is open to Undergraduate Master’s and PhD Degrees applicants, offered on a fully funded basis. Deadlines vary by round — check the official page for the current one.",
+    "description": "A network of over 130 Chinese universities offers fully funded scholarships, with no IELTS required, for undergraduate, master's and PhD study, open to non-Chinese international applicants in good health who haven't previously studied in China.",
     "source": "opportunitiesinfo.com",
     "sourceUrl": "https://opportunitiesinfo.com/130chinese-universities-scholarships-2025/",
     "requirements": [
@@ -6745,7 +6715,7 @@
     "verified": true,
     "level": "Undergraduate Degrees",
     "link": "https://admission.tulane.edu/tuition-aid/merit-scholarships",
-    "description": "Hosted by Tulane University, USA in United States (USA), Tulane University Scholarships 2026-27 in USA is open to Undergraduate Degrees applicants, offered on a fully funded basis. Deadlines vary by round — check the official page for the current one.",
+    "description": "Tulane University's fully funded merit scholarship for undergraduates requires a distinguished academic record and an IELTS, TOEFL, ACT or SAT score demonstrating English proficiency.",
     "source": "opportunitiesinfo.com",
     "sourceUrl": "https://opportunitiesinfo.com/tulane-university-scholarships-in-usa-2025/",
     "requirements": [
@@ -6776,7 +6746,7 @@
     "verified": true,
     "level": "Undergraduate and Graduate Degrees",
     "link": "https://calbaptist.edu/admissions/international/finances/scholarships",
-    "description": "Hosted by California Baptist University in United States (USA), California Baptist University Scholarships in USA 2026-27 is open to Undergraduate and Graduate Degrees applicants, offered on a fully funded basis. This one accepts applications on an ongoing basis — check the official page for the current cycle.",
+    "description": "California Baptist University's fully funded scholarship is open to international undergraduate and graduate applicants who hold the required secondary school qualification and a strong academic record.",
     "source": "opportunitiesinfo.com",
     "sourceUrl": "https://opportunitiesinfo.com/california-baptist-university-scholarship/",
     "requirements": [
@@ -6799,7 +6769,7 @@
   {
     "id": "british-council-scholarships-in-uk-2025",
     "title": "British Council Scholarships in UK without IELTS 2026-27 | Apply Online",
-    "organization": "Top Universities of the UK",
+    "organization": "University of Bristol",
     "category": "scholarships",
     "country": "United Kingdom (UK)",
     "funding": "Fully Funded/Funded",
@@ -6808,7 +6778,7 @@
     "verified": true,
     "level": "Bachelor’s, Master’s and PhD Degrees",
     "link": "http://www.bristol.ac.uk/fees-funding/awards/think-big-undergraduate/",
-    "description": "Top Universities of the UK is inviting Bachelor’s, Master’s and PhD Degrees applicants to apply for British Council Scholarships in UK without IELTS 2026-27 in United Kingdom (UK), offered on a fully funded/funded basis. Deadlines vary by round — check the official page for the current one.",
+    "description": "The University of Bristol's Think Big Undergraduate Scholarship is open to international undergraduate, master's and PhD applicants, funded either fully or partially depending on the award.",
     "source": "opportunitiesinfo.com",
     "sourceUrl": "https://opportunitiesinfo.com/british-council-scholarships-in-uk-2025/",
     "requirements": [
@@ -6862,7 +6832,7 @@
     "verified": true,
     "level": "Master’s and PhD Degrees",
     "link": "https://www.ens-lyon.fr/en/studies/student-information/grants-and-scholarships#scholarships",
-    "description": "ENS De Lyon Scholarships 2026-27 in France is currently open through École Normale Supérieure De Lyon University, for Master’s and PhD Degrees applicants, offered on a fully funded basis. Deadlines vary by round — check the official page for the current one.",
+    "description": "École Normale Supérieure de Lyon's fully funded scholarship for master's and PhD study is open to non-French international applicants with a strong academic record who meet the programme's age requirement.",
     "source": "opportunitiesinfo.com",
     "sourceUrl": "https://opportunitiesinfo.com/ens-de-lyon-scholarships-in-france/",
     "requirements": [
@@ -6893,7 +6863,7 @@
     "verified": true,
     "level": "Bachelor’s, Master’s, and PhD Degrees",
     "link": "https://international.ku.edu.tr/turkish-scholarships/turkish-scholarships-program-at-koc-university/",
-    "description": "Hosted by KOC University in Turkey, KOC University Turkish Scholarships 2026-27 is open to Bachelor’s, Master’s, and PhD Degrees applicants, offered on a fully funded basis. This one accepts applications on an ongoing basis — check the official page for the current cycle.",
+    "description": "Koç University's Turkish Scholarships Program fully funds tuition, a monthly stipend, accommodation, meals, a laptop, medical insurance and travel grants for both Turkish citizens and international students across bachelor's, master's and PhD study.",
     "source": "opportunitiesinfo.com",
     "sourceUrl": "https://opportunitiesinfo.com/koc-university-turkish-scholarships-turkey/",
     "benefits": [
@@ -6938,7 +6908,7 @@
     "verified": true,
     "level": "Master’s degree",
     "link": "https://www.bradford.ac.uk/scholarships/",
-    "description": "Now open: Bradford University Scholarships 2026-27 in UK, run by University of Bradford for Master’s degree applicants with ties in United Kingdom (UK), offered on a partial funded basis. Deadlines vary by round — check the official page for the current one.",
+    "description": "The University of Bradford's partially funded master's scholarship covers tuition, accommodation and living costs for international applicants who meet the university's admission and language requirements.",
     "source": "opportunitiesinfo.com",
     "sourceUrl": "https://opportunitiesinfo.com/bradford-university-scholarships-in-uk-2025/",
     "benefits": [
@@ -6973,7 +6943,7 @@
     "verified": true,
     "level": "Undergraduate Programs",
     "link": "https://www.henley.ac.uk/scholarships/postgraduate-scholarships#accordion-collapse-5",
-    "description": "University of Reading Henley Scholarships 2026-27 in the UK is currently open through University of Reading Henley in United Kingdom (UK), for Undergraduate Programs applicants, offered on a £8,000 basis. This one accepts applications on an ongoing basis — check the official page for the current cycle.",
+    "description": "Henley Business School at the University of Reading offers an £8,000 postgraduate scholarship for applicants who hold a bachelor's degree or equivalent from a recognized institution.",
     "source": "opportunitiesinfo.com",
     "sourceUrl": "https://opportunitiesinfo.com/university-of-reading-henley-scholarships/",
     "requirements": [
@@ -7009,7 +6979,7 @@
     "verified": true,
     "level": "Bachelor’s, Master’s and PhD Degrees",
     "link": "https://ufonline.ufl.edu/admissions/how-to-apply/",
-    "description": "Hosted by University of Florida in United States (USA), University of Florida Scholarships 2026-27 in USA is open to Bachelor’s, Master’s and PhD Degrees applicants, offered on a fully funded basis. Deadlines vary by round — check the official page for the current one.",
+    "description": "The University of Florida offers a range of fully funded scholarships covering tuition and living expenses for domestic and international bachelor's, master's and PhD applicants with a strong academic record, awarded on a first-come, first-served basis.",
     "source": "opportunitiesinfo.com",
     "sourceUrl": "https://opportunitiesinfo.com/university-of-florida-scholarships-usa-2025/",
     "benefits": [
@@ -7051,7 +7021,7 @@
     "verified": true,
     "level": "Undergraduate Degrees",
     "link": "https://admissions.carleton.ca/scholarships/",
-    "description": "Carleton University Scholarships 2026-27 in Canada is currently open through Carleton University, for Undergraduate Degrees applicants, offered on a $16,000/year basis. Deadlines vary by round — check the official page for the current one.",
+    "description": "Carleton University's undergraduate entrance scholarship, worth $16,000 a year, is open to applicants who've completed high school or CÉGEP with a strong academic record and are paying international tuition fees.",
     "source": "opportunitiesinfo.com",
     "sourceUrl": "https://opportunitiesinfo.com/carleton-university-scholarships-2026-canada/",
     "requirements": [
@@ -7083,7 +7053,7 @@
     "verified": true,
     "level": "Master’s Degree Programs",
     "link": "https://royalhollowayacuk.elluciancrmrecruit.com/Apply/Account/Login#/login",
-    "description": "Royal Holloway University of London is inviting Master’s Degree Programs applicants to apply for Royal Holloway University of London Scholarships 2026-27 in UK in United Kingdom (UK), offered on a £10,000 tuition fees basis. Deadlines vary by round — check the official page for the current one.",
+    "description": "Royal Holloway, University of London offers a £10,000 tuition scholarship for postgraduate applicants, open to both UK and international students who meet all admission conditions.",
     "source": "opportunitiesinfo.com",
     "sourceUrl": "https://opportunitiesinfo.com/holloway-university-of-london-scholarship-25/",
     "requirements": [
@@ -7115,7 +7085,7 @@
     "verified": true,
     "level": "PhD Degrees",
     "link": "https://www.essex.ac.uk/subjects/computer-science",
-    "description": "Now open: University of Essex Studentships 2026-27 in UK For International Students, run by University of Essex for PhD Degrees applicants with ties in United Kingdom, offered on a fully funded basis. Deadlines vary by round — check the official page for the current one.",
+    "description": "The University of Essex's fully funded PhD studentships in computer science are open to domestic and international applicants who hold a master's degree and meet the university's English proficiency requirement.",
     "source": "opportunitiesinfo.com",
     "sourceUrl": "https://opportunitiesinfo.com/university-of-essex-studentships-in-uk-2026/",
     "requirements": [
@@ -7150,7 +7120,7 @@
     "verified": true,
     "level": "Undergraduate and Master’s Degrees",
     "link": "https://www.london.ac.uk/study/fees-funding/funding-study/scholarships-bursaries",
-    "description": "University of London has opened University of London Scholarships 2026-27 in UK to Undergraduate and Master’s Degrees applicants, offered on a funded basis. It's based in United Kingdom (UK). Deadlines vary by round — check the official page for the current one.",
+    "description": "University of London scholarships and bursaries are open to undergraduate and master's applicants worldwide who meet their chosen course's admission requirements — some awards require a confirmed offer of admission, others don't.",
     "source": "opportunitiesinfo.com",
     "sourceUrl": "https://opportunitiesinfo.com/university-of-london-scholarships-2026-in-uk/",
     "requirements": [
@@ -7183,7 +7153,7 @@
     "verified": true,
     "level": "Undergraduate, Master’s, and PhD Degrees",
     "link": "https://www.tsukuba.ac.jp/en/admissions/financial-scholarships/mext/",
-    "description": "Hosted by University of Tsukuba, University of Tsukuba MEXT Scholarships 2027-28 in Japan is open to Undergraduate, Master’s, and PhD Degrees applicants, offered on a fully funded basis. Deadlines vary by round — check the official page for the current one.",
+    "description": "The University of Tsukuba's MEXT Scholarship fully funds undergraduate, master's and PhD study for applicants from countries with diplomatic relations with Japan, under age 25 for undergraduate and under 35 for graduate applicants.",
     "source": "opportunitiesinfo.com",
     "sourceUrl": "https://opportunitiesinfo.com/university-of-tsukuba-mext-scholarships-2026/",
     "requirements": [
@@ -7265,7 +7235,7 @@
     "verified": true,
     "level": "Bachelor’s and Master’s Degrees",
     "link": "https://www.aud.edu/admissions/scholarships/",
-    "description": "AUD Scholarships in UAE 2026-27 is currently open through American University in Dubai (AUD), for Bachelor’s and Master’s Degrees applicants, offered on a fully funded basis. Deadlines vary by round — check the official page for the current one.",
+    "description": "The American University in Dubai's fully funded scholarship covers tuition, a monthly stipend, food, medical insurance, books and flights for international undergraduate and master's applicants.",
     "source": "opportunitiesinfo.com",
     "sourceUrl": "https://opportunitiesinfo.com/aud-scholarships-in-uae-2024/",
     "benefits": [
@@ -7362,7 +7332,7 @@
     "verified": true,
     "level": "Doctor of Philosophy (PhD), Professional Doctorate (DCA, DCR, or EdD), and Master of Philosophy (MPhil)",
     "link": "https://www.westernsydney.edu.au/future/why-western/scholarships",
-    "description": "Western Sydney University is inviting Doctor of Philosophy (PhD), Professional Doctorate (DCA, DCR, or EdD), and Master of Philosophy (MPhil) applicants to apply for Western Sydney University Scholarships 2026-27 in Australia, offered on a funded basis. Deadlines vary by round — check the official page for the current one.",
+    "description": "Western Sydney University's funded scholarships for PhD, professional doctorate and MPhil study are open to domestic and international applicants who hold a valid visa for the full programme duration and can be physically present in Australia from the start date.",
     "source": "opportunitiesinfo.com",
     "sourceUrl": "https://opportunitiesinfo.com/western-sydney-university-scholarships-2025/",
     "requirements": [
@@ -7440,7 +7410,7 @@
     "verified": true,
     "level": "Undergraduate Degree Programs",
     "link": "https://www.exeter.ac.uk/study/funding/",
-    "description": "The University of Exeter is inviting Undergraduate Degree Programs applicants to apply for University of Exeter Scholarships 2026-27 in UK in United Kingdom (UK), offered on a £1,500 per year basis. Deadlines vary by round — check the official page for the current one.",
+    "description": "The University of Exeter's undergraduate scholarship, worth £1,500 a year, is aimed at academically strong applicants from the UK or continental Europe who couldn't otherwise afford to study, requiring IELTS 7.0 (no section below 6.0) for non-native English speakers.",
     "source": "opportunitiesinfo.com",
     "sourceUrl": "https://opportunitiesinfo.com/university-of-exeter-scholarships-in-uk-2026/",
     "requirements": [
@@ -7471,7 +7441,7 @@
     "verified": true,
     "level": "Bachelor’s, Master’s and PhD Degrees",
     "link": "https://www.lancaster.ac.uk/study/undergraduate/how-to-apply/",
-    "description": "Hosted by Lancaster University in United Kingdom (UK), Lancaster University Scholarships 2026-27 in UK is open to Bachelor’s, Master’s and PhD Degrees applicants, offered on a fully funded basis. Deadlines vary by round — check the official page for the current one.",
+    "description": "Lancaster University's fully funded scholarship, worth £5,000 plus accommodation, health insurance, rent compensation and travel allowance, is open to international undergraduate (12 years of prior education) and master's (bachelor's degree required) applicants.",
     "source": "opportunitiesinfo.com",
     "sourceUrl": "https://opportunitiesinfo.com/lancaster-university-scholarships-in-uk-2026/",
     "benefits": [
@@ -7513,7 +7483,7 @@
     "verified": true,
     "level": "Master’s Degrees",
     "link": "https://www.ilo.k.u-tokyo.ac.jp/prospective_en/degree_seeking_en/adb-jsp_en",
-    "description": "Hosted by University of Tokyo, University of Tokyo ADB Scholarships 2027-28 in Japan is open to Master’s Degrees applicants, offered on a fully funded basis. The deadline to apply is 10 December 2026.",
+    "description": "The University of Tokyo's ADB Scholarship fully funds master's study for citizens of Asian Development Bank member countries who hold a bachelor's degree and at least two years of full-time professional work experience. Applications close 10 December 2026.",
     "source": "opportunitiesinfo.com",
     "sourceUrl": "https://opportunitiesinfo.com/university-of-tokyo-adb-scholarships-2026/",
     "requirements": [
@@ -7543,7 +7513,7 @@
     "verified": true,
     "level": "Undergraduate, Master’s, and PhD",
     "link": "https://oia.nycu.edu.tw/oia/en/app/data/list?module=nycu0012&amp;id=792",
-    "description": "Now open: NYCU/NCTU International Scholarships 2027-28 in Taiwan, run by NYCU/NCTU for Undergraduate, Master’s, and PhD applicants, offered on a fully funded basis. The deadline to apply is 15 March 2027.",
+    "description": "NYCU/NCTU's fully funded scholarship for undergraduate, master's and PhD study is open to non-Taiwanese international applicants in good health who aren't already receiving another scholarship. Applications close 15 March 2027.",
     "source": "opportunitiesinfo.com",
     "sourceUrl": "https://opportunitiesinfo.com/nycu-nctu-international-scholarships-2026/",
     "requirements": [
@@ -7579,7 +7549,7 @@
     "verified": true,
     "level": "Undergraduate, Master’s & PhD Degrees",
     "link": "https://www.sunykorea.ac.kr/adm/html/sub01/0104.html",
-    "description": "SUNY Korea has opened Shared Prosperity Korea Scholarships 2027-28 in South Korea to Undergraduate, Master’s & PhD Degrees applicants, offered on a fully funded basis. The deadline to apply is 24 June 2027.",
+    "description": "SUNY Korea's Shared Prosperity Korea Scholarship funds full or partial tuition and on-campus accommodation for undergraduate applicants from developing countries with a strong high school academic record. Applications close 24 June 2027.",
     "source": "opportunitiesinfo.com",
     "sourceUrl": "https://opportunitiesinfo.com/shared-prosperity-korea-scholarships-2026/",
     "benefits": [
@@ -7614,7 +7584,7 @@
     "verified": true,
     "level": "Master’s Degrees",
     "link": "https://www.maastrichtuniversity.nl/support/your-studies-begin/coming-maastricht-university-abroad/scholarships/maastricht-university",
-    "description": "Maastricht University Scholarships 2027-28 in Netherlands is currently open through Maastricht University in Holland/Netherlands, for Master’s Degrees applicants, offered on a fully funded basis. The deadline to apply is 1 February 2027.",
+    "description": "Maastricht University's fully funded master's scholarship is open to applicants from outside the EU/EEA, Suriname and Switzerland who can obtain the necessary Dutch residence authorization, with specific requirements varying by programme. Applications close 1 February 2027.",
     "source": "opportunitiesinfo.com",
     "sourceUrl": "https://opportunitiesinfo.com/maastricht-university-scholarships-2027/",
     "requirements": [
@@ -7649,7 +7619,7 @@
     "verified": true,
     "level": "Master’s and PhD Degrees",
     "link": "https://apply.mbzuai.ac.ae/ApplicantPortal/s/login/?ec=302&amp;startURL=%2FApplicantPortal%2Fs%2F",
-    "description": "MBZUAI Scholarships in UAE for 2027-28 is currently open through Muhammad Bin Zayed University of Artificial Intelligence (MBZUAI) in UAE (United Arab Emirates), for Master’s and PhD Degrees applicants, offered on a fully funded basis. The deadline to apply is 15 December 2026.",
+    "description": "MBZUAI's fully funded scholarship pays a monthly stipend to both domestic and international master's and PhD applicants throughout their programme. Applications close 15 December 2026.",
     "source": "opportunitiesinfo.com",
     "sourceUrl": "https://opportunitiesinfo.com/mbzuai-scholarships-in-uae-2026/",
     "benefits": [
@@ -7736,7 +7706,7 @@
     "verified": true,
     "level": "Undergraduate, Postgraduate and Research Programs",
     "link": "https://www.hw.ac.uk/study/fees-and-funding/scholarships-and-bursaries",
-    "description": "Hosted by Heriot-Watt University in United Kingdom (UK), Heriot-Watt University Scholarships 2026-27 in UK is open to Undergraduate, Postgraduate and Research Programs applicants, offered on a funded basis. Deadlines vary by round — check the official page for the current one.",
+    "description": "Heriot-Watt University's merit-based scholarship discounts tuition by £1,000 to £5,000 for international applicants across its degree programmes who hold a strong academic record and meet the course's admission requirements.",
     "source": "opportunitiesinfo.com",
     "sourceUrl": "https://opportunitiesinfo.com/heriot-watt-university-scholarships-in-uk/",
     "benefits": [
@@ -7781,7 +7751,7 @@
     "verified": true,
     "level": "Bachelor’s, Master’s and PhD Degrees",
     "link": "https://www.fus.edu/admissions-and-aid/scholarships-and-financial-aid/undergraduate-scholarships",
-    "description": "Hosted by Franklin University, Franklin University Scholarships 2026-27 in Switzerland is open to Bachelor’s, Master’s and PhD Degrees applicants, offered on a fully funded basis. Deadlines vary by round — check the official page for the current one.",
+    "description": "Franklin University Switzerland's fully funded scholarship is open to international undergraduate, master's and PhD applicants with strong academic performance who meet their chosen programme's admission requirements.",
     "source": "opportunitiesinfo.com",
     "sourceUrl": "https://opportunitiesinfo.com/franklin-university-scholarships-switzerland/",
     "requirements": [
@@ -7812,7 +7782,7 @@
     "verified": true,
     "level": "Bachelor’s, Master’s, and PhD Degrees",
     "link": "https://www.anu.edu.au/study/apply/international-applications-undergraduate-and-postgraduate",
-    "description": "Australian National University has opened Australian National University Scholarships 2026-27 in Australia to Bachelor’s, Master’s, and PhD Degrees applicants, offered on a $25,000/year basis. Deadlines vary by round — check the official page for the current one.",
+    "description": "The Australian National University offers roughly 200 scholarships combining a 25-50% tuition waiver with a $15,000-25,000 annual stipend for international applicants who already hold an offer of admission to an eligible programme.",
     "source": "opportunitiesinfo.com",
     "sourceUrl": "https://opportunitiesinfo.com/australian-national-university-scholarship26/",
     "benefits": [
@@ -7877,7 +7847,7 @@
     "verified": true,
     "level": "Bachelor’s, Master’s and PhD Degrees",
     "link": "https://www.concordia.ca/admissions/undergraduate.html",
-    "description": "Hosted by Concordia University, Concordia University Scholarships 2026-27 in Canada is open to Bachelor’s, Master’s and PhD Degrees applicants, offered on a funded basis. This one accepts applications on an ongoing basis — check the official page for the current cycle.",
+    "description": "Concordia University runs several distinct international scholarship tracks — a $10,000 New Entrance Award, a $14,000/year Doctoral award renewable for four years, a Tuition Award of Excellence at the Quebec domestic rate (worth $39,280), and a $10,000 Merit scholarship — open to applicants who haven't previously studied in the relevant faculty.",
     "source": "opportunitiesinfo.com",
     "sourceUrl": "https://opportunitiesinfo.com/concordia-university-scholarships-2026/",
     "benefits": [
@@ -7922,7 +7892,7 @@
     "verified": true,
     "level": "Bachelor’s, Master’s and PhD Degrees",
     "link": "https://www.canberra.edu.au/",
-    "description": "Hosted by University of Canberra (UC), University of Canberra Scholarships 2026-27 in Australia is open to Bachelor’s, Master’s and PhD Degrees applicants, offered on a fully funded basis. This one accepts applications on an ongoing basis — check the official page for the current cycle.",
+    "description": "The University of Canberra's fully funded scholarship pays $50,000 a year in tuition plus a $10,000 stipend, accommodation, health insurance, rent compensation and travel allowance, with preference given to applicants from Latin America, Southeast Asia, Africa and South Asia who haven't yet started their programme and average 80% or higher academically.",
     "source": "opportunitiesinfo.com",
     "sourceUrl": "https://opportunitiesinfo.com/university-of-canberra-scholarships-2026/",
     "benefits": [
@@ -7967,7 +7937,7 @@
     "verified": true,
     "level": "Undergraduate and Master’s Degrees",
     "link": "https://keycloak.stepex.co/realms/borrower-portal-realm/protocol/openid-connect/auth?client_id=borrower-portal-react&amp;redirect_uri=https%3A%2F%2Fmy.stepex.co%2Fapplication%3Fmars%3DV2Vic3RlciBVbml2ZXJzaXR5IFZpZW5uYQ&amp;response_type=code&amp;scope=openid&amp;state=99e7ffecc9fc44f7bf6c930022984952&amp;code_challenge=ePLjBZQ4_-rHx0lG4b6jQfmTaKXE2KoGzoyF-cVlNNU&amp;code_challenge_method=S256&amp;response_mode=query&amp;mars=V2Vic3RlciBVbml2ZXJzaXR5IFZpZW5uYQ",
-    "description": "Webster University Scholarships 2026-27 in Austria is currently open through Webster Vienna Private University (WVPU), for Undergraduate and Master’s Degrees applicants, offered on a 12,000 euros basis. Deadlines vary by round — check the official page for the current one.",
+    "description": "Webster Vienna Private University's scholarship, worth €12,000, is open to undergraduate and master's applicants over 18 who hold an offer of admission and no criminal record.",
     "source": "opportunitiesinfo.com",
     "sourceUrl": "https://opportunitiesinfo.com/webster-university-scholarships-austria-2025/",
     "requirements": [
@@ -8001,7 +7971,7 @@
     "verified": true,
     "level": "Undergraduate Master’s and PhD Degrees",
     "link": "https://www.marian.edu/admissions/financial-aid-at-marian-university/first-year-scholarships",
-    "description": "Marian University has opened Marian University Scholarships 2026-27 in USA to Undergraduate Master’s and PhD Degrees applicants, offered on a partially funded / fully funded basis. It's based in United States (USA). Deadlines vary by round — check the official page for the current one.",
+    "description": "Marian University's scholarship, partially or fully funded depending on the award, is open to international undergraduate applicants with a GPA between 3.0 and 3.9+, the exact threshold varying by specific scholarship.",
     "source": "opportunitiesinfo.com",
     "sourceUrl": "https://opportunitiesinfo.com/marian-university-scholarships-in-usa-2025/",
     "requirements": [
@@ -8063,7 +8033,7 @@
     "verified": true,
     "level": "Master’s and PhD Degrees",
     "link": "https://www.lincoln.ac.uk/studywithus/scholarshipsandbursaries/",
-    "description": "Hosted by University of Lincoln in United Kingdom (UK), University of Lincoln Scholarships 2026-27 in UK is open to Master’s and PhD Degrees applicants, offered on a fully funded basis. Deadlines vary by round — check the official page for the current one.",
+    "description": "The University of Lincoln's fully funded scholarships for master's and PhD study are awarded on academic merit, with some restricted to specific subjects (engineering, business or social sciences) or specific countries/regions.",
     "source": "opportunitiesinfo.com",
     "sourceUrl": "https://opportunitiesinfo.com/university-of-lincoln-scholarship-in-uk-2025/",
     "requirements": [
@@ -8093,7 +8063,7 @@
     "verified": true,
     "level": "Bachelor’s and Master’s Degrees",
     "link": "https://www.biola.edu/financial-aid/scholarships-and-aid/international",
-    "description": "Now open: Biola University Scholarships 2026-27 in USA, run by Biola University for Bachelor’s and Master’s Degrees applicants with ties in United States (USA), offered on a fully funded basis. Deadlines vary by round — check the official page for the current one.",
+    "description": "Biola University's fully funded scholarship for bachelor's and master's study is open to international applicants with a strong academic record who meet the university's English-language requirements.",
     "source": "opportunitiesinfo.com",
     "sourceUrl": "https://opportunitiesinfo.com/biola-university-scholarships-in-usa-2025/",
     "requirements": [
@@ -8127,7 +8097,7 @@
     "verified": true,
     "level": "Undergraduate / PGDE (Professional Graduate Diploma in Education)",
     "link": "https://www.abdn.ac.uk/study/funding/411#:~:text=Scholarship%20payments%20close%20each%20academic,close%20on%2030%20June%202025.",
-    "description": "Hosted by University of Aberdeen in United Kingdom (UK), University of Aberdeen Scholarships 2026-27 in UK is open to Undergraduate / PGDE (Professional Graduate Diploma in Education) applicants, offered on a funded basis. This one accepts applications on an ongoing basis — check the official page for the current cycle.",
+    "description": "The University of Aberdeen's scholarship pays up to £12,000 for a four-year degree or £15,000 for a five-year degree, open to applicants from specific EU countries, who must list the award on their UCAS offer and Certificate of Acceptance to Study to secure their visa.",
     "source": "opportunitiesinfo.com",
     "sourceUrl": "https://opportunitiesinfo.com/university-of-aberdeen-scholarships-in-uk-25/",
     "benefits": [
@@ -8193,7 +8163,7 @@
     "verified": true,
     "level": "Undergraduate, Master’s & PhD Degrees",
     "link": "https://admissions.usask.ca/money/scholarships.php",
-    "description": "University of Saskatchewan is inviting Undergraduate, Master’s & PhD Degrees applicants to apply for University of Saskatchewan Scholarships 2026-27 in Canada, offered on a $10,000 basis. Deadlines vary by round — check the official page for the current one.",
+    "description": "The University of Saskatchewan's international scholarship provides $10,000 CDN toward tuition and other costs for applicants (excluding Canadian citizens) with at least an 80% admission average who meet the university's English-language requirements.",
     "source": "opportunitiesinfo.com",
     "sourceUrl": "https://opportunitiesinfo.com/university-of-saskatchewan-scholarships-2025/",
     "benefits": [
@@ -8230,7 +8200,7 @@
     "verified": true,
     "level": "Bachelor’s, Master’s, and PhD Degrees",
     "link": "https://umanitoba.ca/admissions",
-    "description": "Hosted by University of Manitoba (UM), University of Manitoba Scholarships 2026-27 in Canada is open to Bachelor’s, Master’s, and PhD Degrees applicants, offered on a fully funded basis. Deadlines vary by round — check the official page for the current one.",
+    "description": "The University of Manitoba's fully funded scholarship covers tuition and accommodation, plus a stipend and partial health insurance, for applicants of any nationality who hold a high school diploma for undergraduate entry and complete at least 60% of their coursework each term.",
     "source": "opportunitiesinfo.com",
     "sourceUrl": "https://opportunitiesinfo.com/university-of-manitoba-scholarships-2025/",
     "benefits": [
@@ -8269,7 +8239,7 @@
     "verified": true,
     "level": "Undergraduate, Master’s & PhD Degrees",
     "link": "https://www.auckland.ac.nz/en/study/international-students/scholarships-loans-and-funding.html",
-    "description": "Now open: University of Auckland ADB Scholarships 2026-27 in New Zealand, run by The University of Auckland for Undergraduate, Master’s & PhD Degrees applicants, offered on a funded basis. Deadlines vary by round — check the official page for the current one.",
+    "description": "The University of Auckland runs several distinct scholarships for new international students — up to $10,000 through its International Student Excellence Scholarship, up to $10,000 for ASEAN applicants, and up to $20,000 for Indian applicants — plus flights, accommodation and health insurance, open to citizens of Asian Development Bank member countries who hold a bachelor's degree for master's-level entry.",
     "source": "opportunitiesinfo.com",
     "sourceUrl": "https://opportunitiesinfo.com/university-of-auckland-adb-scholarships-2025/",
     "benefits": [
@@ -8316,7 +8286,7 @@
     "verified": true,
     "level": "Undergraduate Degrees",
     "link": "https://collegeadmissions.uchicago.edu/financial-support/scholarships",
-    "description": "University of Chicago has opened University of Chicago Scholarships 2026-27 in USA to Undergraduate Degrees applicants, offered on a funded basis. It's based in United States (USA). This one accepts applications on an ongoing basis — check the official page for the current cycle.",
+    "description": "The University of Chicago's scholarship for undergraduate study is open to non-US citizens with a strong prior academic record.",
     "source": "opportunitiesinfo.com",
     "sourceUrl": "https://opportunitiesinfo.com/university-of-chicago-scholarships-in-usa-25/",
     "requirements": [
@@ -8348,7 +8318,7 @@
     "verified": true,
     "level": "Bachelor’s and Master’s Degrees",
     "link": "https://www.sfu.ca/students/financialaid/undergrad/scholarships.html",
-    "description": "Simon Fraser University Scholarships 2026-27 in Canada is currently open through Simon Fraser University, for Bachelor’s and Master’s Degrees applicants, offered on a fully funded basis. Deadlines vary by round — check the official page for the current one.",
+    "description": "Simon Fraser University's fully funded scholarship for bachelor's and master's study requires 12 years of prior education for undergraduate entry, a minimum 12.0-unit course load, and at least a 3.5 GPA at SFU.",
     "source": "opportunitiesinfo.com",
     "sourceUrl": "https://opportunitiesinfo.com/simon-fraser-university-scholarships-2025/",
     "requirements": [
@@ -8381,7 +8351,7 @@
     "verified": true,
     "level": "Undergraduate Programs",
     "link": "https://www.uis.edu/financial-aid/types-aid/scholarships",
-    "description": "Now open: University of Illinois Springfield Scholarships 2026-27 in the USA, run by University of Illinois Springfield for Undergraduate Programs applicants with ties in United States (USA), offered on a funded basis. Deadlines vary by round — check the official page for the current one.",
+    "description": "The University of Illinois Springfield's scholarship for international undergraduate students requires a strong academic record and includes medical coverage.",
     "source": "opportunitiesinfo.com",
     "sourceUrl": "https://opportunitiesinfo.com/university-of-illinois-springfield-scholarships-in-usa/",
     "requirements": [
@@ -8451,7 +8421,7 @@
     "verified": true,
     "level": "Undergraduate, Masters & PhD Degrees",
     "link": "https://www.unibocconi.it/en/current-students/funding/funding-bachelor-science-and-law-programs",
-    "description": "Bocconi University Scholarships in Italy 2026-27 is currently open through Bocconi University, for Undergraduate, Masters & PhD Degrees applicants, offered on a fully funded basis. Deadlines vary by round — check the official page for the current one.",
+    "description": "Bocconi University's fully funded scholarship for undergraduate, master's and PhD study is open to applicants from any country with an outstanding academic record, with priority given to students demonstrating genuine financial need.",
     "source": "opportunitiesinfo.com",
     "sourceUrl": "https://opportunitiesinfo.com/bocconi-university-scholarship-in-italy-2025/",
     "requirements": [
@@ -8488,7 +8458,7 @@
     "verified": true,
     "level": "Undergraduate and Master’s Degrees",
     "link": "https://www.latrobe.edu.au/international/applying/fees",
-    "description": "La Trobe University has opened La Trobe University Scholarships in Australia 2026-27 to Undergraduate and Master’s Degrees applicants, offered on a funded basis. Deadlines vary by round — check the official page for the current one.",
+    "description": "La Trobe University's scholarship for undergraduate and master's study is open to Australian and New Zealand citizens or permanent residents enrolling full-time, provided they aren't already receiving another award covering more than 75% of the same stipend.",
     "source": "opportunitiesinfo.com",
     "sourceUrl": "https://opportunitiesinfo.com/la-trobe-university-scholarships-2025/",
     "requirements": [
@@ -8512,25 +8482,6 @@
     ]
   },
   {
-    "id": "study-in-germany-without-ielts-2024",
-    "title": "Study in Germany Without IELTS 2026-27 | German Universities Without IELTS",
-    "organization": "Top Universities in Germany",
-    "category": "scholarships",
-    "country": "Germany",
-    "funding": "Fully Funded",
-    "deadline": "Varies",
-    "featured": false,
-    "verified": true,
-    "level": "Undergraduate, Master’s & PhD Degrees",
-    "link": "https://www.tum.de/en/",
-    "description": "Top Universities in Germany has opened Study in Germany Without IELTS 2026-27 to Undergraduate, Master’s & PhD Degrees applicants, offered on a fully funded basis. Deadlines vary by round — check the official page for the current one.",
-    "source": "opportunitiesinfo.com",
-    "sourceUrl": "https://opportunitiesinfo.com/study-in-germany-without-ielts-2024/",
-    "requirements": [
-      "Open to: International Students"
-    ]
-  },
-  {
     "id": "sharda-university-scholarships-in-india-2026",
     "title": "Sharda University Scholarships in India 2026-27 [Fully Funded] | Free study in India",
     "organization": "Sharda University",
@@ -8542,7 +8493,7 @@
     "verified": true,
     "level": "Undergraduate, Master’s & PhD Degrees",
     "link": "https://www.sharda.ac.in/apply/",
-    "description": "Sharda University Scholarships in India 2026-27 is currently open through Sharda University, for Undergraduate, Master’s & PhD Degrees applicants, offered on a fully funded basis. This one accepts applications on an ongoing basis — check the official page for the current cycle.",
+    "description": "Sharda University's fully funded scholarship is open to international applicants (not Indian NRIs/POIs) who completed Grade 12 with at least an 80% average for undergraduate entry, or hold a relevant bachelor's degree with at least 75% for master's entry.",
     "source": "opportunitiesinfo.com",
     "sourceUrl": "https://opportunitiesinfo.com/sharda-university-scholarships-in-india-2026/",
     "requirements": [
@@ -8624,7 +8575,7 @@
     "verified": true,
     "level": "Undergraduates and Master’s Degrees",
     "link": "https://www.law.nihon-u.ac.jp/english/affairs/scholarships.html",
-    "description": "Nihon University Centennial Scholarships in Japan 2026-27 is currently open through Nihon University College of Law, for Undergraduates and Master’s Degrees applicants, offered on a fully funded basis. This one accepts applications on an ongoing basis — check the official page for the current cycle.",
+    "description": "Nihon University College of Law's fully funded Centennial Scholarship is open to undergraduate and master's applicants who pass the university's own admission exam and complete 12 years of prior education, provided they aren't already sponsored by another government to study abroad.",
     "source": "opportunitiesinfo.com",
     "sourceUrl": "https://opportunitiesinfo.com/nihon-university-centennial-scholarships/",
     "requirements": [
