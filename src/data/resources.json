@@ -52,7 +52,8 @@
     "documents": [
       "Test booking confirmation",
       "Valid photo ID matching your registration"
-    ]
+    ],
+    "about": "ETS (Educational Testing Service) administers TOEFL iBT, one of the two most widely accepted English proficiency tests for university admission and immigration purposes worldwide, alongside IELTS. It's delivered as an internet-based test measuring reading, listening, speaking and writing."
   },
   {
     "id": "duolingo-english-test",
@@ -79,7 +80,8 @@
     ],
     "documents": [
       "Government-issued photo ID for identity verification"
-    ]
+    ],
+    "about": "The Duolingo English Test is a shorter, fully online, AI-proctored English proficiency test that's gained wide acceptance among universities as a faster and cheaper alternative to IELTS or TOEFL — results are typically available within 48 hours rather than the 1-2 weeks common with traditional tests."
   },
   {
     "id": "educationusa",
@@ -159,7 +161,8 @@
     ],
     "documents": [
       "Varies by the specific fellowship selected"
-    ]
+    ],
+    "about": "ProFellow is a fellowship-focused directory and community founded to help students and professionals discover funded fellowship, grant and scholarship opportunities beyond the most well-known programs, alongside application advice specific to fellowship-style awards."
   },
   {
     "id": "overleaf",
@@ -185,7 +188,8 @@
     ],
     "documents": [
       "None — it's the tool used to produce your documents"
-    ]
+    ],
+    "about": "Overleaf is a free, collaborative online LaTeX editor widely used in academia for writing CVs, papers and theses with precise formatting control, particularly common in STEM fields where LaTeX is the standard document format for research submissions."
   },
   {
     "id": "canva-resume",
@@ -211,7 +215,8 @@
     ],
     "documents": [
       "None — it's the tool used to produce your documents"
-    ]
+    ],
+    "about": "Canva provides free, customizable resume and CV templates through its online design platform, letting users build a visually structured document without design software experience — useful for applications where visual presentation matters alongside content."
   },
   {
     "id": "coursera",
@@ -237,7 +242,8 @@
     ],
     "documents": [
       "Financial aid application form (only if requesting fee assistance)"
-    ]
+    ],
+    "about": "Coursera hosts university- and industry-partnered online courses, offering free auditing of most course content and a financial aid application for learners who want a verified certificate but can't afford the fee."
   },
   {
     "id": "edx",
@@ -263,7 +269,8 @@
     ],
     "documents": [
       "None to audit a course"
-    ]
+    ],
+    "about": "edX (now part of 2U) offers free university-level courses from partner institutions including Harvard and MIT, letting learners audit course content at no cost with an optional paid track for a verified certificate."
   },
   {
     "id": "khan-academy",
@@ -289,7 +296,8 @@
     ],
     "documents": [
       "None"
-    ]
+    ],
+    "about": "Khan Academy is a free, non-profit education platform offering practice exercises and instructional videos across school subjects and standardized test prep, including official free SAT practice built in partnership with the College Board."
   },
   {
     "id": "linkedin-learning",
@@ -315,7 +323,8 @@
     ],
     "documents": [
       "None"
-    ]
+    ],
+    "about": "LinkedIn Learning is a subscription-based platform (accessible free with some library card systems) offering professional-development video courses on business, technology and creative skills, with completed courses shown directly on a user's LinkedIn profile."
   },
   {
     "id": "harvard-college-essay-guide",
@@ -341,7 +350,8 @@
     ],
     "documents": [
       "None"
-    ]
+    ],
+    "about": "Harvard College's Writing Center publishes free, official guidance on writing a personal statement, maintained by the university's own academic writing support office rather than a commercial test-prep or admissions-consulting company."
   },
   {
     "id": "grammarly",
@@ -367,7 +377,8 @@
     ],
     "documents": [
       "None"
-    ]
+    ],
+    "about": "Grammarly is a writing-assistant tool that checks grammar, spelling, tone and clarity in real time as you write, with a free tier covering core grammar and spelling correction and a paid tier adding more advanced style and tone suggestions."
   },
   {
     "id": "who-global-health-careers",
@@ -393,6 +404,7 @@
     ],
     "documents": [
       "Varies by the specific role or programme"
-    ]
+    ],
+    "about": "The World Health Organization's Careers page is the official portal for its own internship, consultancy and staff vacancies, and a useful reference for understanding what qualifications and experience WHO looks for across public health, medical and administrative roles."
   }
 ]

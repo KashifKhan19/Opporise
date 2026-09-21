@@ -96,6 +96,12 @@
       "Tabular CV (Lebenslauf) and cover letter (Anschreiben) in German",
       "Certified copies of degree/qualification certificates",
       "References (Arbeitszeugnisse) from previous employers"
+    ],
+    "about": "interamt.de is Germany's shared job portal for public-sector vacancies across federal, state (Länder) and municipal administrations, reflecting Germany's decentralized civil service structure where each level of government recruits somewhat independently rather than through one unified national commission.",
+    "howToApply": [
+      "Create a profile on interamt.de and search vacancies by administration level (federal, state or municipal), location and field.",
+      "Apply directly through the portal to the specific hiring administration's posted vacancy.",
+      "Prepare German-language application documents, since most German public-sector postings are conducted in German even when the role doesn't require public-facing language skills."
     ]
   },
   {
@@ -160,6 +166,12 @@
       "National ID card",
       "Educational degree certificates",
       "Admission ticket printed after successful registration"
+    ],
+    "about": "China's National Civil Service Administration runs the Guokao, the national civil service examination that's the standard entry route into central government and many local government positions — one of the most competitive public-sector recruitment exams in the world by applicant volume relative to available posts.",
+    "howToApply": [
+      "Register during the National Civil Service Administration's annual registration window and select the specific post(s) you're eligible for.",
+      "Sit the written examination, which typically covers general aptitude and, for many posts, a subject-specific test.",
+      "Advance to an interview stage if you pass the written exam, with final selection based on combined written and interview scores."
     ]
   },
   {
@@ -189,6 +201,12 @@
       "CV and cover letter (lettre de motivation)",
       "Diplomas/qualification certificates",
       "Concours registration confirmation"
+    ],
+    "about": "The DGAFP (Direction générale de l'administration et de la fonction publique) oversees France's civil service (fonction publique), which is organized into three distinct branches — state, territorial and hospital — each with its own recruitment processes typically built around a concours (competitive examination).",
+    "howToApply": [
+      "Identify which branch of the French civil service (state, territorial or hospital) and specific concours matches your target role.",
+      "Register for and sit the relevant concours, which combines written and oral examination stages depending on the post's category.",
+      "Passing the concours places you on an admissions list that hiring administrations then recruit from directly."
     ]
   },
   {
@@ -218,6 +236,12 @@
       "SPID or CIE digital identity for registration",
       "CV and qualification certificates",
       "Concorso-specific documents listed in each bando (vacancy announcement)"
+    ],
+    "about": "inPA is Italy's centralized recruitment portal, run by the Department of Public Administration, designed to consolidate public-sector job postings and competitive examinations (concorsi) that were previously scattered across individual administrations' own websites.",
+    "howToApply": [
+      "Create an account on inPA and complete your digital CV within the platform.",
+      "Search and apply to open concorsi (competitive examinations) posted by various Italian public administrations.",
+      "Sit any required written or oral examination stages specific to the concorso you've applied to."
     ]
   },
   {
@@ -247,6 +271,12 @@
       "Russian passport",
       "Educational certificates",
       "CV/employment history"
+    ],
+    "about": "Russia's Federal Civil Service portal (Gossluzhba) is the official recruitment channel for federal government positions, listing vacancies across ministries and federal agencies alongside eligibility and application information for civil service posts.",
+    "howToApply": [
+      "Search current vacancies on the Gossluzhba portal by ministry, region and position type.",
+      "Submit your application and required documents directly through the portal for the specific posted vacancy.",
+      "Prepare for any qualification exams or interviews specified in that vacancy's own posting."
     ]
   },
   {
@@ -311,6 +341,12 @@
       "CV and a statement addressing the role's selection criteria",
       "Proof of Australian citizenship",
       "Any security-clearance documentation required for the role"
+    ],
+    "about": "The Australian Public Service Commission (APSC) sets employment policy and standards for Australia's federal public service, while APSJobs is the actual portal where individual federal agencies post and manage their own vacancies.",
+    "howToApply": [
+      "Search current vacancies on APSJobs by agency, classification level and location.",
+      "Address the position's selection criteria directly in your application, since Australian public service applications are typically assessed against explicitly stated criteria rather than a general CV review.",
+      "Complete any additional assessments (online tests, interviews) specified by the hiring agency."
     ]
   },
   {
@@ -375,6 +411,12 @@
       "Application form submitted via the official exam portal",
       "Educational qualification certificates",
       "Photo ID for exam-day verification"
+    ],
+    "about": "Japan's National Personnel Authority (Jinji-in) administers the recruitment examinations for the country's national civil service, setting standards and running the exams that agencies then use to hire from resulting eligibility lists.",
+    "howToApply": [
+      "Register for the relevant National Personnel Authority examination matching your target position level and field.",
+      "Sit the written examination, which for many posts is followed by an interview stage.",
+      "Once you pass, individual ministries and agencies recruit directly from the resulting register of successful candidates."
     ]
   },
   {
@@ -404,6 +446,12 @@
       "Application submitted via the Cyber National Examination Center",
       "Photo ID and educational certificates",
       "Exam admission ticket"
+    ],
+    "about": "South Korea's Ministry of Personnel Management runs the Gosi, the national civil service examination system that's the standard route into government positions ranging from entry-level administrative grades through senior civil service ranks.",
+    "howToApply": [
+      "Check the Ministry of Personnel Management's exam schedule for the specific grade and field you're targeting.",
+      "Register for and sit the relevant Gosi examination, which typically includes a written test.",
+      "Successful candidates from the written stage proceed to an interview before final placement."
     ]
   },
   {
@@ -433,6 +481,12 @@
       "Academic transcripts and certificates",
       "National ID (NRIC) or passport",
       "Personal statement / interview as part of the scholarship or hiring process"
+    ],
+    "about": "Singapore's Public Service Commission (PSC) oversees appointments to the country's civil service and administers scholarships for future public officers, working alongside individual ministries and statutory boards that manage their own day-to-day recruitment.",
+    "howToApply": [
+      "Search current vacancies through individual ministries' and statutory boards' own career portals, since PSC sets policy but day-to-day recruitment happens at the agency level.",
+      "Submit your application directly to the hiring ministry or board for the specific posted vacancy.",
+      "Complete any required assessments or interviews as specified by that agency's recruitment process."
     ]
   },
   {
@@ -462,6 +516,12 @@
       "CV and cover letter",
       "Proof of citizenship/residency or right to work in New Zealand",
       "References from recent employers"
+    ],
+    "about": "Te Kawa Mataaho (the Public Service Commission) sets employment standards and provides leadership across New Zealand's public service, while individual government agencies manage and advertise their own specific vacancies.",
+    "howToApply": [
+      "Search current vacancies through individual New Zealand government agencies' own career pages, since Te Kawa Mataaho sets standards rather than running one central job board.",
+      "Submit your application directly to the hiring agency for the specific posted role.",
+      "Complete any assessments or interviews as specified by that agency's own recruitment process."
     ]
   },
   {
@@ -491,6 +551,12 @@
       "National ID (Iqama for eligible residents on private-sector postings)",
       "Educational certificates for qualification verification",
       "Updated CV/resume on the platform"
+    ],
+    "about": "Jadarat is Saudi Arabia's unified national employment platform, run by the Human Resources Development Fund (HRDF), connecting jobseekers with both public and private-sector vacancies as part of the country's broader Saudization employment initiatives.",
+    "howToApply": [
+      "Create a Jadarat account and complete your profile, including your qualifications and work history.",
+      "Search and apply to posted vacancies directly through the platform.",
+      "Complete any additional screening or interview steps specified by the individual hiring entity."
     ]
   },
   {
@@ -521,6 +587,12 @@
       "National ID / birth certificate",
       "Educational certificates and transcripts",
       "Online application submitted via bpsc.teletalk.com.bd with photo and signature"
+    ],
+    "about": "The Bangladesh Public Service Commission (BPSC) administers the Bangladesh Civil Service (BCS) examination, the country's primary route into senior government cadres (administration, foreign affairs, police and others), alongside separate job circulars for non-cadre public-sector posts.",
+    "howToApply": [
+      "Check current job circulars and the BCS examination schedule on the BPSC's official website.",
+      "Register for and sit the relevant examination, which for BCS posts includes preliminary, written and viva voce stages.",
+      "For non-cadre posts advertised through job circulars, apply directly according to that specific circular's instructions."
     ]
   },
   {
@@ -550,6 +622,12 @@
       "Z83 government employment application form",
       "Certified copies of ID and qualifications",
       "Updated CV with contactable references"
+    ],
+    "about": "South Africa's Department of Public Service and Administration (DPSA) publishes a weekly Public Service Vacancy Circular listing open positions across national and provincial government departments, serving as the central reference point for public-sector job seekers.",
+    "howToApply": [
+      "Review the current weekly Vacancy Circular published on the DPSA's website for open positions matching your field.",
+      "Apply directly to the specific hiring department using the contact details and process stated in that vacancy's circular listing.",
+      "Submit all required documents (a completed Z83 form and certified qualifications, typically) as specified in the circular."
     ]
   },
   {
@@ -580,6 +658,12 @@
       "National ID / means of identification",
       "Educational certificates and NYSC discharge/exemption certificate where applicable",
       "Updated CV and passport photograph for the online profile"
+    ],
+    "about": "Nigeria's Federal Civil Service Commission (FCSC) oversees appointments, promotions and discipline within the federal civil service, running its own online recruitment portal for advertised federal government vacancies.",
+    "howToApply": [
+      "Register on the FCSC recruitment portal and complete your profile with your qualifications and work history.",
+      "Apply to open vacancies directly through the portal within the stated application window.",
+      "Complete any required examinations or interviews as part of the FCSC's selection process."
     ]
   },
   {
@@ -609,6 +693,12 @@
       "MyKad (national identity card)",
       "Educational certificates/transcripts",
       "Online SPA9 application form"
+    ],
+    "about": "The Public Services Commission of Malaysia (Suruhanjaya Perkhidmatan Awam, SPA) is the constitutional body responsible for appointing personnel to the Malaysian federal public service, running its own recruitment portal for advertised vacancies.",
+    "howToApply": [
+      "Register on the SPA's official portal and search for open vacancies matching your qualifications.",
+      "Submit your application directly through the portal within the stated application period.",
+      "Complete any required examinations, tests or interviews as part of the SPA's selection process."
     ]
   }
 ]
