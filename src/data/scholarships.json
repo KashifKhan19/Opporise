@@ -394,7 +394,7 @@
     "verified": true,
     "level": "Master’s and PhD Degree Programs",
     "link": "https://www.eastwestcenter.org/education/ewc-graduate-degree-fellowship",
-    "description": "The East-West Center's Graduate Fellowship, hosted at the University of Hawaii, funds master's and PhD study for students from across the Asia-Pacific region — a broad eligible zone spanning the Pacific Islands, Southeast and South Asia, and beyond. Applications close 1 December 2026.",
+    "description": "The University of Hawaii's fully funded master's and PhD scholarship is open to applicants from the US and across South, Southeast and East Asia, requiring a bachelor's degree for master's entry and a master's degree for doctoral entry. Applications close 1 December 2026.",
     "source": "opportunitiesinfo.com",
     "sourceUrl": "https://opportunitiesinfo.com/ewc-graduate-fellowship-in-usa-2026/",
     "requirements": [
@@ -770,43 +770,6 @@
       "Recommendation Letters (two).",
       "Curriculum Vitae (C.V). Write a Powerful CV",
       "Personal Statement of the Student."
-    ]
-  },
-  {
-    "id": "university-of-hawaii-scholarship-in-usa-2026",
-    "title": "University of Hawaii Scholarships 2027-28 in USA [Fully Funded] | Study abroad in USA",
-    "organization": "University of Hawaii",
-    "category": "scholarships",
-    "country": "USA",
-    "funding": "Fully Funded",
-    "deadline": "2026-12-01",
-    "featured": false,
-    "verified": true,
-    "level": "Master’s and PhD Degrees",
-    "link": "https://www.eastwestcenter.org/education/ewc-graduate-degree-fellowship/gdf-award-details",
-    "description": "The University of Hawaii's fully funded master's and PhD scholarship is open to applicants from the US and across South, Southeast and East Asia, requiring a bachelor's degree for master's entry and a master's degree for doctoral entry. Applications close 1 December 2026.",
-    "source": "opportunitiesinfo.com",
-    "sourceUrl": "https://opportunitiesinfo.com/university-of-hawaii-scholarship-in-usa-2026/",
-    "requirements": [
-      "All national and international students from the US, South Asia, Southeast Asia, as well as students from East Asia, can apply for this Scholarship.",
-      "For Master’s Degree Programs, a BS degree is required.",
-      "For a Doctoral Degree, a Master’s is Required.",
-      "A Good Academic Record is necessary.",
-      "Experience in Research for Master’s and PhD programs.",
-      "The applicant must be 35 years old at the time of filling out the application.",
-      "In an exceptional case, the applicant must be 45 years old.",
-      "Good communication skills are required."
-    ],
-    "documents": [
-      "For the Master’s Degree program, a Transcript of a Bachelor’s degree is required.",
-      "Passport for International Students.",
-      "A Short Resume or CV is required. Write a Powerful CV",
-      "Motivational letter or Statement of purpose.",
-      "Study Plan or Research Proposal.",
-      "Two Recommendation Letters are necessary for this scholarship.",
-      "An English Proficiency Certificate from the last institute is required.",
-      "Medical Certificate.",
-      "No Criminal Record."
     ]
   },
   {
@@ -3527,70 +3490,6 @@
     ]
   },
   {
-    "id": "high-commission-scholarships-in-uk-2026",
-    "title": "High Commission Scholarships in UK For 2026-27 [Fully Funded] | Free Study in UK",
-    "organization": "Multiple Universities in the UK",
-    "category": "scholarships",
-    "country": "United Kingdom (UK)",
-    "funding": "Fully Funded",
-    "deadline": "Varies",
-    "featured": false,
-    "verified": true,
-    "level": "Bachelor’s, Master’s and PhD Degrees",
-    "link": "https://opportunitiesinfo.com/oxford-university-clarendon-scholarship-uk/",
-    "description": "Now open: High Commission Scholarships in UK For 2026-27, run by Multiple Universities in the UK for Bachelor’s, Master’s and PhD Degrees applicants with ties in United Kingdom (UK), offered on a fully funded basis. Deadlines vary by round — check the official page for the current one.",
-    "source": "opportunitiesinfo.com",
-    "sourceUrl": "https://opportunitiesinfo.com/high-commission-scholarships-in-uk-2026/",
-    "requirements": [
-      "Open to: International Students"
-    ],
-    "documents": [
-      "A completed online application form is required",
-      "Research Proposal. How to Write a Study Plan or Research Proposal",
-      "Official transcript",
-      "Curriculum Vitae (CV). How to Write a Powerful CV",
-      "English Proficiency Test Certificate",
-      "Personal Statement of the Applying Student. Write a Motivation Letter or Statement of Purpose",
-      "Plan of Study or Research. Write a Study Plan or Research Proposal",
-      "Letter of recommendation."
-    ]
-  },
-  {
-    "id": "high-commission-scholarships-in-canada-2026",
-    "title": "High Commission Scholarships 2026-27 in Canada [Fully Funded] | Free Study in Canada",
-    "organization": "Multiple Canadian Universities",
-    "category": "scholarships",
-    "country": "Canada",
-    "funding": "Fully Funded",
-    "deadline": "Varies",
-    "featured": false,
-    "verified": true,
-    "level": "Undergraduate, Master’s & PhD Degrees",
-    "link": "https://opportunitiesinfo.com/lester-b-pearson-scholarships-in-canada/",
-    "description": "Hosted by Multiple Canadian Universities, High Commission Scholarships 2026-27 in Canada is open to Undergraduate, Master’s & PhD Degrees applicants, offered on a fully funded basis. Deadlines vary by round — check the official page for the current one.",
-    "source": "opportunitiesinfo.com",
-    "sourceUrl": "https://opportunitiesinfo.com/high-commission-scholarships-in-canada-2026/",
-    "benefits": [
-      "Monthly Stipend",
-      "Accommodation and Messing",
-      "Health Insurance",
-      "Tuition Fee Covered."
-    ],
-    "requirements": [
-      "Open to: International Students"
-    ],
-    "documents": [
-      "A completed online application form is required",
-      "English Proficiency Test Certificate",
-      "Study Plan or Research Proposal",
-      "Curriculum Vitae (CV) Write a Powerful CV",
-      "Official transcript",
-      "Motivation Letter or Statement of Purpose",
-      "Diploma or Certificate of Enrolment",
-      "Letter of Recommendation"
-    ]
-  },
-  {
     "id": "brescia-university-scholarship-in-canada",
     "title": "Brescia University Scholarships 2026-27 in Canada [Fully Funded] | Free Study in Canada",
     "organization": "Brescia University College",
@@ -3615,41 +3514,6 @@
       "CV/Resume. How to Write a Powerful CV",
       "Academic Transcripts.",
       "Professional achievements certificates."
-    ]
-  },
-  {
-    "id": "oxford-university-scholarships-in-uk-2025",
-    "title": "Oxford University Scholarships 2025-26 in UK [Fully Funded]",
-    "organization": "Oxford University",
-    "category": "scholarships",
-    "country": "United Kingdom (UK)",
-    "funding": "Fully Funded",
-    "deadline": "Varies",
-    "featured": false,
-    "verified": true,
-    "level": "Undergraduate, Master’s and PhD Degrees",
-    "link": "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/fees-funding-and-scholarship-search",
-    "description": "Hosted by Oxford University in United Kingdom (UK), Oxford University Scholarships 2025-26 in UK is open to Undergraduate, Master’s and PhD Degrees applicants, offered on a fully funded basis. Deadlines vary by round — check the official page for the current one.",
-    "source": "opportunitiesinfo.com",
-    "sourceUrl": "https://opportunitiesinfo.com/oxford-university-scholarships-in-uk-2025/",
-    "benefits": [
-      "Full Course fee",
-      "Grant for Accommodation",
-      "One Return Air Ticket Per Year",
-      "Click here to see “Automatically Considered” Scholarships at Oxford University."
-    ],
-    "requirements": [
-      "Open to: International Students"
-    ],
-    "documents": [
-      "Completed online application form",
-      "Curriculum Vitae (CV)",
-      "Recommendation Letter (two)",
-      "Enrolment Certificate",
-      "Transcript",
-      "English Proficiency Test Certificate",
-      "Research Proposal",
-      "Personal Statement of the Student"
     ]
   },
   {
@@ -3721,25 +3585,6 @@
       "Two letters of recommendation.",
       "English proficiency certification from the previous university.",
       "If your current degree is not in English, you will have to take the IELTS exam."
-    ]
-  },
-  {
-    "id": "scholarships-in-canada-for-bs-ms-phd-2025",
-    "title": "Scholarships in Canada For BS, MS & PhD in 2025-26 [Fully Funded]",
-    "organization": "Top Universities in Canada",
-    "category": "scholarships",
-    "country": "Canada",
-    "funding": "Fully Funded",
-    "deadline": "Varies",
-    "featured": false,
-    "verified": true,
-    "level": "Undergraduate, Master’s & PhD Degrees",
-    "link": "https://www.ouac.on.ca/faq/financial-assistance-and-scholarships/",
-    "description": "Hosted by Top Universities in Canada, Scholarships in Canada For BS, MS & PhD in 2025-26 is open to Undergraduate, Master’s & PhD Degrees applicants, offered on a fully funded basis. Deadlines vary by round — check the official page for the current one.",
-    "source": "opportunitiesinfo.com",
-    "sourceUrl": "https://opportunitiesinfo.com/scholarships-in-canada-for-bs-ms-phd-2025/",
-    "requirements": [
-      "Open to: International Students"
     ]
   },
   {
@@ -4219,41 +4064,6 @@
       "Transcript",
       "Personal Statement of the student",
       "Recommendation Letter (two)"
-    ]
-  },
-  {
-    "id": "university-of-toronto-scholarship-in-canada",
-    "title": "University of Toronto Scholarships in Canada 2026-27 | Free Study in Canada",
-    "organization": "University of Toronto",
-    "category": "scholarships",
-    "country": "Canada",
-    "funding": "Funded",
-    "deadline": "Varies",
-    "featured": false,
-    "verified": true,
-    "level": "Bachelor’s, Master’s and PhD Degrees",
-    "link": "https://www.ouac.on.ca/apply/uoftint/en_CA/user/create",
-    "description": "Hosted by University of Toronto, University of Toronto Scholarships in Canada 2026-27 is open to Bachelor’s, Master’s and PhD Degrees applicants, offered on a funded basis. Deadlines vary by round — check the official page for the current one.",
-    "source": "opportunitiesinfo.com",
-    "sourceUrl": "https://opportunitiesinfo.com/university-of-toronto-scholarship-in-canada/",
-    "benefits": [
-      "The University of Toronto offers a wide range of scholarship awards for international students.",
-      "Every scholarship award has a different value of covered benefits.",
-      "You can check the Available Scholarships at the University of Toronto."
-    ],
-    "requirements": [
-      "All international and domestic students are eligible to apply.",
-      "The eligible student must have applied or applied to the University of Toronto.",
-      "The students must have the ability to write as well as speak the English language.",
-      "The applying candidate has to check and fulfil the admission requirements of the university. You can check here the admission requirements."
-    ],
-    "documents": [
-      "Online Application Form (completed)",
-      "Curriculum Vitae (C.V) Learn, How to Write a Good CV For a Scholarship",
-      "Transcript",
-      "Research proposal",
-      "Recommendation Letters (two)",
-      "Personal Statement of the Student Click Here to Learn"
     ]
   },
   {
@@ -5346,44 +5156,6 @@
       "Two letters of recommendation.",
       "A credential of speaking English from a prior institute.",
       "If your last degree was not in English, you will have to take the IELTS exam."
-    ]
-  },
-  {
-    "id": "british-scholarships-in-uk-2025",
-    "title": "British Scholarships in UK 2026-27 For Foreign Students [Fully Funded]",
-    "organization": "Multiple Universities (Listed below)",
-    "category": "scholarships",
-    "country": "United Kingdom (UK)",
-    "funding": "Fully Funded",
-    "deadline": "Varies",
-    "featured": false,
-    "verified": true,
-    "level": "Bachelor’s, Master’s & PhD Degrees",
-    "link": "https://opportunitiesinfo.com/university-of-manchester-scholarships-in-uk/",
-    "description": "Multiple Universities (Listed below) is inviting Bachelor’s, Master’s & PhD Degrees applicants to apply for British Scholarships in UK 2026-27 For Foreign Students in United Kingdom (UK), offered on a fully funded basis. Deadlines vary by round — check the official page for the current one.",
-    "source": "opportunitiesinfo.com",
-    "sourceUrl": "https://opportunitiesinfo.com/british-scholarships-in-uk-2025/",
-    "benefits": [
-      "Full expenses of Tuition fees",
-      "Complete Accommodation in the UK",
-      "Monthly Stipend",
-      "Books expenses",
-      "Health Insurance",
-      "Travel Tickets"
-    ],
-    "requirements": [
-      "Open to: International Students"
-    ],
-    "documents": [
-      "Certificate of Completed Education from High school, University or College",
-      "Passport",
-      "CV (Curriculum Vita)",
-      "Medical Fitness Certificate from any recognised hospital",
-      "Letters of Recommendation (Two)",
-      "Complete Academic Records",
-      "Statement of Purpose",
-      "Research Proposal",
-      "Language Certificate IELTS / TOEFL is Not Compulsory."
     ]
   },
   {
@@ -7073,34 +6845,6 @@
     ]
   },
   {
-    "id": "international-scholarships-in-usa-2025",
-    "title": "International Scholarships in USA 2026-27 [Fully Funded] | Free Study in USA",
-    "organization": "Top Universities in USA",
-    "category": "scholarships",
-    "country": "United States (USA)",
-    "funding": "Fully Funded",
-    "deadline": "Varies",
-    "featured": false,
-    "verified": true,
-    "level": "Bachelor’s, Master’s and PhD Degrees",
-    "link": "https://opportunitiesinfo.com/",
-    "description": "Hosted by Top Universities in USA in United States (USA), International Scholarships in USA 2026-27 is open to Bachelor’s, Master’s and PhD Degrees applicants, offered on a fully funded basis. Deadlines vary by round — check the official page for the current one.",
-    "source": "opportunitiesinfo.com",
-    "sourceUrl": "https://opportunitiesinfo.com/international-scholarships-in-usa-2025/",
-    "benefits": [
-      "Full Tuition Fee",
-      "Return Airfare Ticket",
-      "A living stipend",
-      "Health Insurance",
-      "Covered Visa Fees",
-      "A Computer and Settling-in allowance.",
-      "Textbooks Provided"
-    ],
-    "requirements": [
-      "Open to: International Students"
-    ]
-  },
-  {
     "id": "macquarie-university-scholarships-2025",
     "title": "Macquarie University Scholarships 2026-27 in Australia | Complete Application Details",
     "organization": "Macquarie University",
@@ -7900,30 +7644,6 @@
     ]
   },
   {
-    "id": "high-commission-scholarships-in-saudi-arabia",
-    "title": "High Commission Scholarships in Saudi Arabia 2026-27 [Fully Funded]",
-    "organization": "KSA Universities",
-    "category": "scholarships",
-    "country": "Saudi Arabia",
-    "funding": "Fully Funded",
-    "deadline": "Varies",
-    "featured": false,
-    "verified": true,
-    "level": "BS, MS, MBA and PhD Degrees",
-    "link": "https://opportunitiesinfo.com/king-abdulaziz-university-scholarships-2025/",
-    "description": "Hosted by KSA Universities, High Commission Scholarships in Saudi Arabia 2026-27 is open to BS, MS, MBA and PhD Degrees applicants, offered on a fully funded basis. Deadlines vary by round — check the official page for the current one.",
-    "source": "opportunitiesinfo.com",
-    "sourceUrl": "https://opportunitiesinfo.com/high-commission-scholarships-in-saudi-arabia/",
-    "requirements": [
-      "Open to: All Nationalities"
-    ],
-    "documents": [
-      "Transcript and Academic Certificates: Certificate of secondary education (for bachelor’s degree)",
-      "Bachelor’s degree and transcript (for master’s/PhD)",
-      "Master’s degree and transcript (for PhD)"
-    ]
-  },
-  {
     "id": "western-sydney-university-scholarships-2025",
     "title": "Western Sydney University Scholarships 2026-27 in Australia | Study in Australia",
     "organization": "Western Sydney University",
@@ -8173,46 +7893,6 @@
       "Documents Required: Applicants have to provide the following documents while giving the application for admission: A copy of their Passport, Pre-qualification Degree, Academic transcripts, A Statement, and an English Language Proficiency Certificate.",
       "Admission Requirements: To secure admission to SUNY Korea for a bachelor’s Degree Program, students must have a high-achieving high school record or equivalent.",
       "Language Proficiency: An English Language Proficiency Certificate is required to apply for admission. This requirement is different for every course."
-    ]
-  },
-  {
-    "id": "mcgill-university-scholarship-in-canada-2026",
-    "title": "McGill University Scholarships 2027-28 in Canada [Fully Funded] | Apply Now",
-    "organization": "McGill University",
-    "category": "scholarships",
-    "country": "Canada",
-    "funding": "Full Tuition Fee Waiver",
-    "deadline": "2026-10-01",
-    "featured": false,
-    "verified": true,
-    "level": "Master’s and PhD Degrees",
-    "link": "https://www.mcgill.ca/gradapplicants/apply-now",
-    "description": "Hosted by McGill University, McGill University Scholarships 2027-28 in Canada is open to Master’s and PhD Degrees applicants, offered on a full tuition fee waiver basis. The deadline to apply is 1 October 2026.",
-    "source": "opportunitiesinfo.com",
-    "sourceUrl": "https://opportunitiesinfo.com/mcgill-university-scholarship-in-canada-2026/",
-    "benefits": [
-      "A monthly stipend of up to 2,000 CAD will be provided to successful students.",
-      "Full Tuition Fee Coverage",
-      "Accommodation Expenses",
-      "In case of relocation to the Montreal campus, a relocation grant will be provided."
-    ],
-    "requirements": [
-      "Applications are accepted from all overseas students from all over the globe.",
-      "A bachelor’s degree is required to apply for a Master’s degree.",
-      "A Master’s degree is required to apply for a doctoral degree.",
-      "The subject for which applicants are applying must be closely related to the previous subjects studied.",
-      "The applicant students must have excellent academic records.",
-      "The students have to provide proof of English language proficiency.",
-      "The average CGPA of applicants must be 3.0 in the previous two years of education.",
-      "The academic transcripts provided by the applicants must be equivalent to those of McGill University."
-    ],
-    "documents": [
-      "Online Application Form.",
-      "Curriculum Vitae (C.V).",
-      "Academic Transcripts equivalent to those of McGill University.",
-      "Research Proposal for Doctoral Applicants.",
-      "Recommendation Letters (two).",
-      "Personal Statement."
     ]
   },
   {
@@ -9257,43 +8937,6 @@
       "Two letters of recommendation.",
       "Certificate of English Proficiency from the past school.",
       "If your former degree was not in English, you will also need to pass the IELTS exam."
-    ]
-  },
-  {
-    "id": "fully-funded-scholarships-in-germany-2024",
-    "title": "Fully Funded Scholarships in Germany 2026-27 | Free Study at German Universities",
-    "organization": "Top German Universities (Listed below)",
-    "category": "scholarships",
-    "country": "Germany",
-    "funding": "Fully Funded",
-    "deadline": "Varies",
-    "featured": false,
-    "verified": true,
-    "level": "Bachelor’s, Master’s, M Phil, MBA, LLM, PhD",
-    "link": "https://opportunitiesinfo.com/iu-scholarships-in-germany/",
-    "description": "Top German Universities (Listed below) is inviting Bachelor’s, Master’s, M Phil, MBA, LLM, PhD applicants to apply for Fully Funded Scholarships in Germany 2026-27, offered on a fully funded basis. Deadlines vary by round — check the official page for the current one.",
-    "source": "opportunitiesinfo.com",
-    "sourceUrl": "https://opportunitiesinfo.com/fully-funded-scholarships-in-germany-2024/",
-    "benefits": [
-      "Full Tuition Fee",
-      "Free Accommodation",
-      "Monthly Stipend for messing (720-850€)",
-      "Books Expenses",
-      "Health Insurance",
-      "Free Air Travel Tickets"
-    ],
-    "requirements": [
-      "Open to: International Students"
-    ],
-    "documents": [
-      "A completed online application form is required",
-      "Personal statement of the applying student",
-      "Research Proposal",
-      "Curriculum Vitae (CV)",
-      "Official Transcript",
-      "Diploma or Certificate of Enrolment",
-      "Letter of Recommendation (two copies)",
-      "English Proficiency Test Certificate"
     ]
   },
   {
