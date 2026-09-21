@@ -101,6 +101,12 @@
       "UCAS application (personal statement, reference, qualifications)",
       "English proficiency test results (international applicants)",
       "Portfolio (for relevant creative courses)"
+    ],
+    "about": "UCAS (the Universities and Colleges Admissions Service) is the single centralized application system for undergraduate admission to almost every UK university — applicants submit one application listing up to five course choices, and universities make offers directly through the UCAS system rather than requiring separate applications to each institution.",
+    "howToApply": [
+      "Register for a UCAS account and search for eligible undergraduate courses across UK universities.",
+      "Complete the single UCAS application, including your personal statement and reference, listing up to five course choices.",
+      "Submit before the relevant UCAS deadline for your chosen courses, since some competitive courses and universities (Oxford, Cambridge, most Medicine/Dentistry/Veterinary courses) have an earlier deadline than the general one."
     ]
   },
   {
@@ -169,6 +175,12 @@
       "School-specific supplemental essays",
       "Letters of recommendation",
       "Official transcripts"
+    ],
+    "about": "The Common Application is a shared undergraduate application platform accepted by more than 1,000 member colleges and universities across the US (and some international institutions), letting applicants complete one core application — personal essay, activities list, academic history — and submit it to multiple member schools rather than filling out each one separately.",
+    "howToApply": [
+      "Create a Common App account and add the colleges you're applying to from its member list.",
+      "Complete the Common App's core sections (personal essay, activities, academic history) once, since these are shared across every school you add.",
+      "Complete each individual college's supplemental questions and requirements separately, since these vary by institution even though the core application doesn't."
     ]
   },
   {
@@ -195,6 +207,12 @@
       "Language proficiency certificate",
       "Passport copy",
       "uni-assist application form and fee payment"
+    ],
+    "about": "uni-assist e.V. is a non-profit organization that pre-checks and processes international applications on behalf of over 180 German universities, verifying foreign qualifications and academic documents against German admission requirements before forwarding a completed application to the university itself for a final decision.",
+    "howToApply": [
+      "Check whether your target German university requires applications through uni-assist, since not all German universities use the service.",
+      "Submit your academic documents and application through uni-assist's online portal for the specific university and programme you're applying to.",
+      "Wait for uni-assist's document check and forwarding to the university, which then makes the actual admission decision independently."
     ]
   },
   {
@@ -221,6 +239,12 @@
       "Academic transcripts and diploma",
       "Language proficiency certificate",
       "Institution-specific supplementary application (where required)"
+    ],
+    "about": "Studielink is the Dutch government's shared national application portal, used to apply to nearly every degree programme at Dutch universities and universities of applied sciences — a single account lets you apply to multiple institutions and programmes rather than using each university's own separate system.",
+    "howToApply": [
+      "Create a DigiD or non-Dutch equivalent account and register on Studielink.",
+      "Add your chosen study programme(s) and institution(s) through the Studielink portal before the relevant deadline.",
+      "Complete any additional application steps the specific university requires directly with that institution, since Studielink handles the initial registration but not every university's full admissions process."
     ]
   },
   {
@@ -246,6 +270,12 @@
       "OUAC 105 (international) or 101 (Ontario high school) application",
       "Official transcripts",
       "English proficiency test results (if applicable)"
+    ],
+    "about": "The Ontario Universities' Application Centre (OUAC) is the shared application portal for undergraduate admission to Ontario's public universities, letting applicants submit one centralized application that's then distributed to their chosen Ontario institutions.",
+    "howToApply": [
+      "Determine which OUAC application (101 for current Ontario high school students, 105 for all other applicants) applies to you.",
+      "Complete the relevant OUAC application, listing your chosen Ontario universities and programmes.",
+      "Submit before the deadline and arrange for your official transcripts to be sent directly to OUAC or the university, as required."
     ]
   },
   {
@@ -271,6 +301,12 @@
       "VTAC application and course preferences",
       "Academic transcripts",
       "English proficiency test results (if applicable)"
+    ],
+    "about": "The Victorian Tertiary Admissions Centre (VTAC) processes undergraduate applications for universities and TAFEs across Victoria, Australia, letting applicants rank their course preferences on one application that VTAC then matches against available offers.",
+    "howToApply": [
+      "Register for a VTAC account and search for eligible courses across Victorian universities and TAFEs.",
+      "Rank your course preferences in order on the VTAC application, since offers are matched against your preference order and available places.",
+      "Submit any required supplementary documents (folios, auditions, personal statements) directly to the institution if the course requires them, alongside your VTAC application."
     ]
   },
   {
@@ -297,6 +333,12 @@
       "Academic transcripts",
       "Motivation statement per programme",
       "Language proficiency certificate (if applicable)"
+    ],
+    "about": "Parcoursup is the French Ministry of Higher Education's national platform for undergraduate admission to French universities and grandes écoles, requiring applicants to submit preferences across multiple programmes that are then matched through a centralized process rather than direct institution-by-institution applications.",
+    "howToApply": [
+      "Register on Parcoursup during its national registration window and search for eligible undergraduate programmes.",
+      "Submit your ranked list of programme preferences along with required supporting materials (transcripts, a personal statement) for each.",
+      "Respond to offers as they're released through Parcoursup's staged admission process, since offers are made in rounds rather than all at once."
     ]
   },
   {
@@ -360,6 +402,12 @@
       "Academic transcripts and diplomas",
       "English proficiency test results",
       "Application fee payment (non-EU/EEA applicants)"
+    ],
+    "about": "Universityadmissions.se is Sweden's national application portal for both undergraduate and postgraduate study at Swedish universities, letting applicants apply to multiple programmes across different institutions through one shared account and application fee.",
+    "howToApply": [
+      "Create an account on Universityadmissions.se and search for eligible programmes across Swedish universities.",
+      "Submit your application along with certified transcripts and any programme-specific documents before the national deadline.",
+      "Pay the application fee if required (EU/EEA and Swiss citizens are generally exempt), then track your application status and any offers through the same portal."
     ]
   },
   {
@@ -385,6 +433,12 @@
       "CAO online application with course preferences",
       "Academic transcripts/results",
       "Supplementary DARE/HEAR or mature-student documentation (if applicable)"
+    ],
+    "about": "The Central Applications Office (CAO) processes undergraduate applications for almost all Irish universities and colleges, letting applicants rank course preferences on one application that CAO matches against available places based on point requirements.",
+    "howToApply": [
+      "Register on the CAO website and search for eligible undergraduate courses across Irish institutions.",
+      "Rank your course preferences in order, since CAO offers are made based on your ranking and the points you achieve.",
+      "Submit any required supporting documentation and pay the CAO application fee before the relevant deadline."
     ]
   },
   {
@@ -453,6 +507,12 @@
       "Academic transcripts",
       "English proficiency test results (if applicable)",
       "Certified copies of identity documents"
+    ],
+    "about": "The University of Auckland is New Zealand's largest university, offering direct undergraduate application (rather than through a shared national portal) with published closing dates that vary by programme and applicant type — domestic New Zealand students generally have a later deadline than international applicants.",
+    "howToApply": [
+      "Check the specific closing date for your programme and applicant category on the University of Auckland's own admissions calendar, since these vary considerably.",
+      "Submit your application directly through the university's own online application system.",
+      "Provide certified transcripts and any programme-specific documents (portfolios, personal statements) as required by your chosen degree."
     ]
   },
   {
@@ -484,6 +544,12 @@
       "Official secondary school transcripts",
       "Standardized test scores (if required)",
       "English proficiency certificate (if applicable)"
+    ],
+    "about": "The American University in Cairo (AUC) is a private, English-language liberal arts university in Egypt accredited in both Egypt and the United States, offering an American-style undergraduate curriculum with direct application (not through a national portal) for its spring and fall intakes.",
+    "howToApply": [
+      "Submit your application directly through AUC's own online admissions portal ahead of the relevant intake's closing date.",
+      "Provide official transcripts and standardized test scores (SAT or equivalent) where required for your intended programme.",
+      "Submit any required supplementary materials, such as a personal statement, as specified by AUC's admissions office."
     ]
   }
 ]

@@ -100,20 +100,6 @@
     ]
   },
   {
-    "id": "mccall-macbain",
-    "title": "McCall MacBain Scholars",
-    "organization": "McGill University",
-    "category": "fellowships",
-    "country": "Canada",
-    "funding": "Fully Funded",
-    "deadline": "See official website",
-    "featured": false,
-    "verified": true,
-    "level": "Master's or professional degree",
-    "link": "https://mccallmacbainscholars.org/apply/",
-    "description": "Leadership-based scholarship for eligible master's and professional degree study at McGill University."
-  },
-  {
     "id": "eisenhower",
     "title": "Eisenhower Global Fellowship",
     "organization": "Eisenhower Fellowships",
@@ -125,7 +111,13 @@
     "verified": true,
     "level": "Mid-career leaders",
     "link": "https://www.efworld.org/apply/",
-    "description": "Professional leadership fellowship for established leaders working across sectors and countries."
+    "description": "Professional leadership fellowship for established leaders working across sectors and countries.",
+    "about": "Eisenhower Fellowships, established as a living memorial to President Dwight D. Eisenhower, selects accomplished mid-career professionals from around the world for a self-directed, several-week fellowship in the United States built around each fellow's own professional interests, paired with a curated network of American counterparts.",
+    "howToApply": [
+      "Confirm your country's eligibility, since Eisenhower Fellowships selects a limited number of fellows per participating country each year, often through a national nominating process.",
+      "Submit an application outlining your professional achievements and the specific goals you'd pursue during the fellowship.",
+      "If selected, work with the Eisenhower Fellowships team to design your individualized itinerary of meetings and site visits in the US."
+    ]
   },
   {
     "id": "obama-leaders",
@@ -139,7 +131,13 @@
     "verified": true,
     "level": "Emerging civic leaders",
     "link": "https://www.obama.org/programs/leaders/",
-    "description": "Leadership development programme for people addressing challenges in their communities."
+    "description": "Leadership development programme for people addressing challenges in their communities.",
+    "about": "The Obama Foundation's Leaders Program selects emerging civic, community and public leaders across Africa, Asia-Pacific, Europe and the Americas for a structured leadership-development curriculum combining in-person convenings with ongoing training, aimed at leaders already active in their communities rather than students seeking a first credential.",
+    "howToApply": [
+      "Confirm which regional Leaders Program (Africa, Asia-Pacific, Europe, or the Americas) matches your location, since the programme runs separate regional cohorts with their own timelines.",
+      "Complete the online application, including questions about your leadership work and impact to date.",
+      "If selected, take part in the programme's in-person convening(s) and ongoing virtual training as part of your cohort."
+    ]
   },
   {
     "id": "atlantic-fellows",
@@ -153,7 +151,13 @@
     "verified": true,
     "level": "Social change leaders",
     "link": "https://atlanticfellows.org/",
-    "description": "Network of fellowship programmes advancing equitable, sustainable and healthy communities."
+    "description": "Network of fellowship programmes advancing equitable, sustainable and healthy communities.",
+    "about": "Atlantic Fellows is a global network of fellowship programmes coordinated by the Atlantic Institute, each hosted by a different partner institution and focused on a specific equity-related theme — social and economic equity, health equity, racial justice and others — rather than being one single, uniform programme.",
+    "howToApply": [
+      "Identify which specific Atlantic Fellows programme (hosted at institutions like Oxford, Melbourne, or others) matches your field and region, since each runs its own distinct application and criteria.",
+      "Apply directly through that specific programme's own application portal and timeline, as the Atlantic Institute itself doesn't run one central application.",
+      "Review that programme's specific eligibility criteria closely, since career stage and geographic eligibility vary considerably between the different Atlantic Fellows programmes."
+    ]
   },
   {
     "id": "einstein-forum",
@@ -167,7 +171,13 @@
     "verified": true,
     "level": "Young researchers",
     "link": "https://www.einsteinforum.de/about/fellowship/",
-    "description": "Residential fellowship for outstanding young thinkers pursuing a project outside their established field."
+    "description": "Residential fellowship for outstanding young thinkers pursuing a project outside their established field.",
+    "about": "The Einstein Forum, based in Potsdam, Germany, offers a fellowship for scholars and public intellectuals to spend a period in residence pursuing independent work and engaging with the Forum's public lecture and discussion programme, in the tradition of Albert Einstein's own commitment to public intellectual life.",
+    "howToApply": [
+      "Review the Einstein Forum's current fellowship call for the specific theme or focus area of that cycle.",
+      "Submit a project proposal describing the independent work you'd pursue during the residency.",
+      "If selected, take up residence in Potsdam for the fellowship period and participate in the Forum's public programme alongside your own research."
+    ]
   },
   {
     "id": "iaea-marie-sklodowska-curie-fellowship-2026",
@@ -195,6 +205,12 @@
       "Tuition fee statement/confirmation of tuition expenses",
       "Photo of a person (resolution higher than 1000 x 1000 pixels)",
       "TWO referees must provide completed reference forms directly to MSCFP@iaea.org (get the form here)."
+    ],
+    "about": "The International Atomic Energy Agency's Marie Skłodowska-Curie Fellowship Programme is a global initiative to increase the number of women working in the nuclear field, funding master's study in a nuclear-related discipline at a partner university for female students specifically.",
+    "howToApply": [
+      "Confirm you meet the programme's eligibility — female, admitted to or enrolled in an eligible master's programme at a recognized university in a nuclear-related field.",
+      "Apply directly through the partner university hosting your chosen master's programme, since IAEA's fellowship is administered jointly with a specific list of partner institutions rather than through one central IAEA application.",
+      "Submit academic transcripts and proof of English proficiency if your prior education wasn't in English, alongside the standard application materials."
     ]
   },
   {
@@ -234,6 +250,12 @@
       "Reference Letter",
       "Leadership Experience Certificate",
       "Valid Passport"
+    ],
+    "about": "EPFL's Excellence Fellowship funds incoming master's students with outstanding prior academic records, one of several merit-based funding routes at EPFL (École Polytechnique Fédérale de Lausanne) — Switzerland's leading technology-focused university alongside ETH Zurich.",
+    "howToApply": [
+      "Apply for admission to an EPFL master's programme, since the Excellence Fellowship is awarded as part of the standard admissions process rather than a separate application.",
+      "Ensure your bachelor's transcript reflects strong academic performance, since selection is based primarily on prior academic record.",
+      "Await the fellowship decision alongside your admissions outcome, as EPFL evaluates both together."
     ]
   },
   {
@@ -264,6 +286,12 @@
       "Curriculum vitae (up to four pages)",
       "a one-page rough overview of the project’s structure (if the project is a book, provide an outline of chapters; otherwise, give an outline of the components of the project and their progress to date)",
       "In addition, applicants will be required to supply the names and contact information for three references."
+    ],
+    "about": "The University of Guelph hosts this fellowship for humanities-adjacent research, open to established, mid-career and emerging academics as well as practitioners from public life engaged in humanistic work — a broader eligibility net than many university-based fellowships that restrict themselves strictly to enrolled academics.",
+    "howToApply": [
+      "Prepare a proposal describing your intended research or project and how it connects to the humanities.",
+      "Submit your application along with evidence of your academic or professional track record (peer-reviewed work, prior projects, or equivalent).",
+      "Apply before the fellowship's published deadline, since the University of Guelph runs this on its own annual cycle."
     ]
   }
 ]

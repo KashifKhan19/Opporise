@@ -62,6 +62,12 @@
     "documents": [
       "Team registration on the Hult Prize platform",
       "Pitch deck or written submission for the campus/regional round"
+    ],
+    "about": "The Hult Prize is a global student startup competition run by the Hult Prize Foundation, challenging teams to build a social-impact venture around a different annual theme. It runs through campus-level qualifying rounds, regional finals, and a global final where the winning team receives seed funding to launch their venture.",
+    "howToApply": [
+      "Check whether your university already runs a Hult Prize campus programme, or register to start one, since the competition begins at the campus level.",
+      "Form a team and develop a venture pitch addressing that year's specific challenge theme.",
+      "Win your campus round to advance to regional finals, and ultimately the global final, where the top team receives startup funding."
     ]
   },
   {
@@ -91,6 +97,12 @@
     "documents": [
       "Team registration on the official Solution Challenge site",
       "Project submission (demo video and code repository) by the round deadline"
+    ],
+    "about": "The Google Solution Challenge, run through Google Developer Groups on Campus, invites university students to build a tech solution addressing one of the UN's Sustainable Development Goals using Google technology, with top teams mentored and showcased at a global demo day.",
+    "howToApply": [
+      "Join or start a Google Developer Group on Campus chapter at your university, since participation runs through GDG Campus.",
+      "Form a team and build a solution using Google technology (Firebase, Android, Google Cloud, etc.) addressing a chosen UN Sustainable Development Goal.",
+      "Submit your project by the challenge's published deadline, including a demo video, for review and potential advancement to the global top-100 and finals rounds."
     ]
   },
   {
@@ -121,6 +133,12 @@
       "Online entry form with project description",
       "Photos or renders of the invention",
       "A short video demonstrating how it works"
+    ],
+    "about": "The James Dyson Award, run by the James Dyson Foundation, is an international student and recent-graduate design and engineering competition that rewards inventions solving a real, everyday problem, with national winners advancing to an international judging round decided by James Dyson himself.",
+    "howToApply": [
+      "Check that you meet the eligibility criteria — currently studying or graduated within four years in a design, engineering or related field, depending on your country.",
+      "Submit your invention through the official entry portal, including a description, photos or a video, and how it works.",
+      "National winners are selected first, with those winners then progressing to the international round for final judging."
     ]
   },
   {
@@ -152,6 +170,12 @@
       "Team registration on the Conrad Challenge platform",
       "Activation Stage submission by the 30 October 2026 deadline",
       "Innovation Stage entry fee ($499/team) if advancing"
+    ],
+    "about": "The Conrad Challenge, run by Space Center Houston, is a global innovation competition for students that challenges teams to develop a product, service or process addressing a real-world problem across categories like aerospace, energy, health and cybertechnology, culminating in a final pitch event.",
+    "howToApply": [
+      "Register a team on the Conrad Challenge website and choose a category matching your project idea.",
+      "Submit your initial proposal (the Innovation Summary) by the stage-one deadline for review.",
+      "Advance through subsequent stages — including a detailed business plan and, for finalists, a live pitch — as the competition progresses toward its final event."
     ]
   },
   {
@@ -181,6 +205,12 @@
     "documents": [
       "Online delegation/individual application on the WorldMUN site",
       "Delegation registration and fee payment"
+    ],
+    "about": "Harvard WorldMUN is Harvard University's international Model United Nations conference, held in a different host city each year (Riga, Latvia for the 2027 edition), bringing together university students from around the world for several days of committee simulations on real global issues.",
+    "howToApply": [
+      "Register as an individual delegate or through your university's Model UN team, depending on how your institution participates.",
+      "Select your preferred committee assignments and complete any required position paper ahead of the conference.",
+      "Attend the conference in the host city (or virtually, if a hybrid option is offered) to participate in committee sessions."
     ]
   },
   {
@@ -212,6 +242,12 @@
     "documents": [
       "Proposal submission via the official NASA HERC submission link",
       "Design and readiness review deliverables throughout the season"
+    ],
+    "about": "NASA's Human Exploration Rover Challenge, run by Marshall Space Flight Center, invites international student teams to design, build and race a human-powered rover across a simulated extraterrestrial obstacle course, with team proposals open globally even though the final event is held in Huntsville, Alabama.",
+    "howToApply": [
+      "Register your team and submit a required proposal describing your rover design concept for review.",
+      "Build and test your rover according to the challenge's technical requirements once your proposal is accepted.",
+      "Travel to Huntsville, Alabama to compete in the final race event, where rovers are judged on speed, design and problem-solving."
     ]
   },
   {
@@ -241,6 +277,12 @@
     "documents": [
       "Delegation application via MUNager",
       "Non-refundable registration fee, then delegate/faculty advisor fees after acceptance"
+    ],
+    "about": "Harvard National Model United Nations (HNMUN) is one of the world's oldest and largest Model UN conferences, held annually in Boston and bringing together university delegations to simulate UN committees, historical crises and specialized agencies over several days.",
+    "howToApply": [
+      "Register your delegation through your university's Model UN team, since HNMUN participation is typically organized at the institutional level.",
+      "Select committee preferences and prepare a position paper on your assigned country or role ahead of the conference.",
+      "Attend the conference in Boston to take part in committee sessions and crisis simulations."
     ]
   },
   {
@@ -270,6 +312,12 @@
     "documents": [
       "Team registration and fee payment",
       "Student and guardian consent forms (for minors)"
+    ],
+    "about": "The World Scholar's Cup is a global academic competition for secondary and (in some divisions) university-age students, combining team-based debate, a written essay, a multi-subject quiz and a collaborative writing event, run through regional rounds before an international final held in the United States.",
+    "howToApply": [
+      "Register a team of three through your school or as an independent group for a Global Round in your region.",
+      "Prepare across the competition's announced curriculum themes, since questions and debate topics are drawn from a published resource guide.",
+      "Advance from your Global Round to the Tournament of Champions, held annually at a university in the United States, based on your team's performance."
     ]
   }
 ]

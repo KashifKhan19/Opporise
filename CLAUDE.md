@@ -7,6 +7,20 @@ deployed on Vercel at https://opporise.vercel.app. GitHub: KashifKhan19/Opporise
 No backend server — content lives in static JSON files under `src/data/`, and the whole site is
 prerendered to static HTML at build time (`scripts/prerender.js`) for SEO.
 
+## A chat loading this file isn't necessarily about Opporise
+
+This file is tied to the `opportunityhub` working directory, but a chat/session that starts here can
+end up working on a completely different project in a different directory (the user runs multiple
+projects and sometimes points a session elsewhere mid-conversation). Don't assume a chat is about
+Opporise just because this file loaded.
+
+The user's own organizing convention, so future chats can orient correctly: chats grouped together in
+the sidebar all belong to **one** project — read across the whole group for context, not just the
+current chat. An **ungrouped** chat is its own separate, standalone project, unrelated to any other
+ungrouped chat. When in doubt about which project a chat/session is actually for, look at what's
+actually being asked and which directory the conversation is operating in, not just which CLAUDE.md
+happened to load first.
+
 ## The main recurring task: adding new listings to a category
 
 This is the most common thing to ask a new chat to do — research a category (a specific commission,
